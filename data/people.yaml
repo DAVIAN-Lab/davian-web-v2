@@ -1,0 +1,1143 @@
+# 멤버 목록. 새 멤버는 맨 위에 추가하세요. 공개되는 정보만 적어 주세요.
+- id: 132
+  image: profile_132.jpg
+  name: Yoonsang Oh
+  degree: MS
+  semester_of_entry: 2026-2
+  interests: Robot Learning, Reinforcement Learning
+  email: 5yoondori@kaist.ac.kr
+  personal_url: https://yoonsangoh.github.io
+  linkedin_url: https://www.linkedin.com/in/%EC%9C%A4%EC%83%81-%EC%98%A4-364b84219/
+
+- id: 131
+  image: profile_131.png
+  name: Serin Chang
+  degree: MS
+  semester_of_entry: 2026-2
+  interests: LLM, Physical AI, Agentic AI
+  email: serinchang@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/%EB%A6%B0-%EC%84%B8-b125a22a9/
+
+- id: 130
+  image: profile_130.jpg
+  name: Seunghan Yang
+  degree: PhD
+  semester_of_entry: 2026-2
+  interests: Always-on AI, Agentic AI, Physical AI
+  email: seunghan@kaist.ac.kr
+  personal_url: https://sites.google.com/view/seunghanyang
+  linkedin_url: https://www.linkedin.com/in/seunghan-yang-0b0822212
+
+- id: 129
+  image: profile_129.jpg
+  name: Geon Tack Lee
+  degree: MS
+  semester_of_entry: 2026-2
+  interests: Efficient AI, CV
+  email: geontack@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/geon-tack-lee/
+
+- id: 128
+  image: profile_128.jpg
+  name: Jiheon Kim
+  degree: MS
+  semester_of_entry: 2026-2
+  interests: Large Language Model, Agentic AI, VLM
+  email: ben8169@kaist.ac.kr
+  personal_url: https://ben8169.github.io
+  linkedin_url: https://www.linkedin.com/in/jiheon-kim-13856825b
+
+- id: 127
+  image: profile_127.jpg
+  name: Seokju Yun
+  degree: PhD
+  semester_of_entry: 2026-1
+  interests: LLM, RL, 3D/4D Generation
+  email: sj_yun@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/seokju-yun-30ab75240
+
+- id: 126
+  image: profile_126.jpg
+  name: Junyeong Ahn
+  degree: MS
+  semester_of_entry: 2026-1
+  interests: Computer Vision, Generative Models, 3D Vision
+  email: justinahn@kaist.ac.kr
+  personal_url: https://justin4ai.github.io/
+  linkedin_url: https://www.linkedin.com/in/junyeong-ahn-804571204/
+
+- id: 125
+  image: profile_125.jpg
+  name: Minseo Jung
+  degree: MS
+  semester_of_entry: 2026-1
+  interests: LLM, Diffusion
+  email: minseo.jung@kaist.ac.kr
+  personal_url: https://sites.google.com/g.skku.edu/minseojung/
+  linkedin_url: https://www.linkedin.com/in/minseoj/
+
+- id: 124
+  image: profile_124.jpg
+  name: Sangjun Park
+  degree: PhD
+  semester_of_entry: 2026-1
+  interests: Medical AI, VLM, Generative Model
+  email: s_park@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/sang-jun-park-a82a28269/
+
+- id: 123
+  image: profile_123.jpg
+  name: Euijin Shin
+  degree: MS
+  semester_of_entry: 2026-1
+  interests: CV, Agentic AI, multimodal
+  email: ejshin0310@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/euijin-shin-920b45257
+
+- id: 122
+  image: profile_122.jpg
+  name: Jungwoo Ahn
+  degree: MS
+  semester_of_entry: 2026-1
+  interests: Generative Models, Computer Vision, Physical AI
+  email: jungwooahn@kaist.ac.kr
+  personal_url: https://jungwoo-ahn.github.io/jungwooahn/
+  linkedin_url: https://www.linkedin.com/in/jungwooahn/
+
+- id: 121
+  image: profile_121.jpg
+  name: Jintae Park
+  degree: MS
+  semester_of_entry: 2026-1
+  interests: Agentic AI, Multimodal
+  email: sonjt00@kaist.ac.kr
+  linkedin_url: ' https://www.linkedin.com/in/jintae-park-130417353/'
+
+- id: 120
+  name: Min-Cheol Sagong
+  degree: Alumni
+  semester_of_entry: 2025-2
+  semester_of_graduation: 2025-2
+  interests: Image Generation, GAN, Diffusion
+  email: mcsagong@kaist.ac.kr
+  note: PhD, Assistant Professor at Kangwon National University
+
+- id: 119
+  name: Sanghoon Lee
+  degree: Alumni
+  semester_of_entry: 2025-2
+  semester_of_graduation: 2026-1
+  interests: LLM Reasoning
+  email: sanghoon.lee@kaist.ac.kr
+  note: PostDoc, Postdoc at UNIST
+
+- id: 118
+  name: Kang Eun Jeon
+  degree: Alumni
+  semester_of_entry: 2025-2
+  interests: Efficient AI
+  email: kejeon@kaist.ac.kr
+  personal_url: https://linktr.ee/kejeon
+  linkedin_url: https://www.linkedin.com/in/kejeon/
+  note: Assistant Professor at DGIST
+
+- id: 117
+  image: profile_117.jpg
+  name: Hyeongjun Yun
+  degree: PhD
+  semester_of_entry: 2025-2
+  interests: Recommendation System
+  email: hj.yun@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/hyeongjun-yun-b093492b4/
+
+- id: 116
+  image: profile_116.jpg
+  name: Kyudan Jung
+  degree: MS
+  semester_of_entry: 2025-2
+  interests: Large Language Models, Audio Language Models, Knowledge Control
+  email: kyudan@kaist.ac.kr
+  personal_url: https://sites.google.com/view/kyudanjung/
+  linkedin_url: https://www.linkedin.com/in/kyudanjung/
+
+- id: 115
+  image: profile_115.jpg
+  name: Minwoo Lee
+  degree: MS
+  semester_of_entry: 2025-2
+  interests: Speech Representation Learning, Trustworthy AI
+  email: minwoo011015@kaist.ac.kr
+
+- id: 114
+  image: profile_114.png
+  name: Jaehyun Shim
+  degree: PhD
+  semester_of_entry: 2024-2
+  interests: Data Analysis, LLM, LLM Agents
+  email: jaehyunshim@kaist.ac.kr
+  personal_url: https://sites.google.com/view/jaehyunshim/
+  linkedin_url: https://www.linkedin.com/in/jaehyunshimai/
+
+- id: 113
+  image: profile_113.jpg
+  name: Sibeen Kim
+  degree: PhD
+  semester_of_entry: 2025-1
+  interests: Dexterous Manipulation
+  email: bioceo78@kaist.ac.kr
+  personal_url: https://sibisibi.github.io/
+  linkedin_url: https://www.linkedin.com/in/sibeen-kim-012206346
+  github_url: https://github.com/sibisibi
+
+- id: 112
+  image: profile_112.jpg
+  name: ChanHee Kang
+  degree: PhD
+  semester_of_entry: 2025-1
+  interests: Generative Model, Neural Rendering, Neural Differential Equations
+  email: ducati@kaist.ac.kr
+  linkedin_url: https://https://www.linkedin.com/in/%EC%B0%AC%ED%9D%AC-%EA%B0%95-6751ba243
+
+- id: 111
+  image: profile_111.png
+  name: Hyojin Jang
+  degree: PhD
+  semester_of_entry: 2025-1
+  interests: Computer Vision, Video Diffusion Models, 3D Vision
+  email: wkdgywlsrud@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/hyOjiN-J4NG
+
+- id: 110
+  image: profile_110.jpg
+  name: Yunseung Lee
+  degree: PhD
+  semester_of_entry: 2025-1
+  interests: Domain Generalization, Debiasing, Multimodal
+  email: yunseung_lee@kaist.ac.kr
+
+- id: 109
+  image: profile_109.jpg
+  name: Hoiyeong Jin
+  degree: PhD
+  semester_of_entry: 2025-1
+  interests: 'Computer Vision, Generative Models '
+  email: hy.jin@kaist.ac.kr
+  personal_url: https://myyzzzoooo.github.io/
+  linkedin_url: https://www.linkedin.com/in/hoiyeong-jin-91987026b
+
+- id: 108
+  image: profile_108.jpg
+  name: Dongjin Kim
+  degree: PhD
+  semester_of_entry: 2025-1
+  interests: VLA, Multimodal
+  email: dj_kim@kaist.ac.kr
+  personal_url: https://k00dj-19.github.io/
+  linkedin_url: https://www.linkedin.com/in/dongjin-kim-2447952a0/
+
+- id: 107
+  image: profile_107.jpg
+  name: Kinam Kim
+  degree: PhD
+  semester_of_entry: 2025-1
+  interests: Computer Vision, Video Diffusion Models
+  email: kinamplify@kaist.ac.kr
+  personal_url: https://kinam0252.github.io/
+  linkedin_url: https://www.linkedin.com/in/kinam-kim/
+
+- id: 106
+  image: profile_106.jpg
+  name: Jihwan Kim
+  degree: PhD
+  semester_of_entry: 2024-2
+  interests: Computer Vision, Generative Models, Multimodal
+  email: jihvvan.kim@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/jihwan-kim-0b455824a
+
+- id: 105
+  name: Youngdo Lee
+  degree: Alumni
+  semester_of_entry: 2024-2
+  semester_of_graduation: 2026-1
+  interests: Computer Vision, Generative Models, Reinforcement Learning
+  email: lyd0531@kaist.ac.kr
+  personal_url: https://leeyngdo.github.io/
+  linkedin_url: https://www.linkedin.com/in/youngdo-lee-6a7b55216/
+  note: MS
+
+- id: 104
+  image: profile_104.jpg
+  name: Seungbin Yang
+  degree: PhD
+  semester_of_entry: 2024-1
+  interests: Natural Language Processing
+  email: sby99@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/sbyang99/
+
+- id: 103
+  image: profile_103.jpg
+  name: Taewoong Kang
+  degree: PhD
+  semester_of_entry: 2024-1
+  interests: Computer Vision, Generative Models, 3D
+  email: keh0t0@kaist.ac.kr
+  personal_url: https://keh0t0.github.io/
+
+- id: 102
+  name: Donghu Kim
+  degree: Alumni
+  semester_of_entry: 2024-1
+  semester_of_graduation: 2025-2
+  interests: Reinforcement Learning
+  email: quagmire@kaist.ac.kr
+  personal_url: https://kimudomu.notion.site/About-Me-bb2fbf09cbe14b2aab174aeac5da936b
+  github_url: https://github.com/I-AM-PROTO
+  note: MS, Holiday Robotics
+
+- id: 101
+  name: Junha Song
+  degree: Alumni
+  semester_of_entry: 2023-2
+  semester_of_graduation: 2026-1
+  interests: Domain Adaptation, Semi-Supervised Learning, 3D Generation
+  email: sb020518@kaist.ac.kr
+  personal_url: https://www.junha.page/
+  linkedin_url: https://www.linkedin.com/in/junha-song-343411237/
+  github_url: https://github.com/junha1125
+  note: PhD
+
+- id: 100
+  image: profile_100.jpg
+  name: Dohyun Lee
+  degree: PhD
+  semester_of_entry: 2023-2
+  interests: Natural Language Processing, Large Language Model
+  email: aiclaudev@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/dohyun-lee-ba871b281/
+  github_url: https://github.com/aiclaudev
+
+- id: 99
+  image: profile_099.jpg
+  name: Hawon Jeong
+  degree: Staff
+  semester_of_entry: 2023-1
+  semester_of_graduation: 2024-2
+  interests: Natural Language Processing, Recommender Systems
+  email: hawon@kaist.ac.kr
+  note: MS, TBA
+
+- id: 98
+  image: profile_098.jpg
+  name: Saemee Choi
+  degree: Staff
+  semester_of_entry: 2023-1
+  semester_of_graduation: 2024-2
+  interests: Computer Vision, Medical AI
+  email: saemee99@kaist.ac.kr
+  note: MS, TBA
+
+- id: 97
+  name: Dongjae Lee
+  degree: Alumni
+  semester_of_entry: 2023-1
+  semester_of_graduation: 2024-2
+  interests: Computer Vision, Face Recognition, XAI
+  email: dj.lee@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/dong-jae-lee-3b271419b/
+  note: MS, Naver Corp.
+
+- id: 96
+  image: profile_096.jpg
+  name: Kyungmin Lee
+  degree: PhD
+  semester_of_entry: 2023-1
+  interests: GAN, Diffusion Model, Reinforcement Learning
+  email: kmlee@kaist.ac.kr
+
+- id: 95
+  name: Jeongho Kim
+  degree: Alumni
+  semester_of_entry: 2023-1
+  semester_of_graduation: 2025-2
+  interests: GAN, Knowledge Distillation, Diffusion Model
+  email: rlawjdghek@kaist.ac.kr
+  personal_url: https://rlawjdghek.github.io/
+  linkedin_url: https://www.linkedin.com/in/jeongho-kim-7686811ba/
+  note: PhD, Qualcomm AI Research
+
+- id: 94
+  name: Donghyun Kim
+  degree: Alumni
+  semester_of_entry: 2022-2
+  semester_of_graduation: 2024-1
+  interests: Classification, Multimodal, OCR
+  email: dong.hyun@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/donghyun-kim-0643a4158/
+  github_url: https://github.com/dhkim0225
+  note: MS, Naver Corp.
+
+- id: 93
+  image: profile_093.png
+  name: Sejik Park
+  degree: PhD
+  semester_of_entry: 2022-2
+  interests: Reinforcement Learning, Computer Vision, Natural Language Processing
+  email: sejik.park@kaist.ac.kr
+  github_url: https://github.com/Sejik
+
+- id: 92
+  image: profile_092.jpg
+  name: Sohyun Jeong
+  degree: Staff
+  semester_of_entry: 2022-2
+  semester_of_graduation: 2024-2
+  interests: Computer Vision, Generative Models
+  email: jsh0212@kaist.ac.kr
+  note: MS, TBA
+
+- id: 90
+  image: profile_090.jpeg
+  name: Jaeseong Lee
+  degree: PhD
+  semester_of_entry: 2022-1
+  interests: Computer Vision, Reenactment, Generative View Synthesis
+  email: wintermad1245@kaist.ac.kr
+  personal_url: https://leejesse.github.io/
+  linkedin_url: https://www.linkedin.com/in/jaeseong-lee-84595619a/
+  github_url: https://github.com/leejesse
+
+- id: 89
+  image: profile_089.jpg
+  name: Seungil Lee
+  degree: PhD
+  semester_of_entry: 2022-1
+  interests: Quantitative Trading, Natural Language Processing
+  email: silly5921@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/seungilchadlee/
+  github_url: https://github.com/ChoiIseungil
+
+- id: 88
+  image: profile_088.jpg
+  name: Youngjoo Jo
+  degree: PhD
+  semester_of_entry: 2022-1
+  interests: Computer Vision, GAN, Video Generation
+  email: ghjk7979@kaist.ac.kr
+  github_url: https://github.com/run-youngjoo
+
+- id: 87
+  name: Dongmin Choi
+  degree: Alumni
+  semester_of_entry: 2022-1
+  semester_of_graduation: 2023-2
+  interests: Computer Vision, Medical AI, Point Cloud
+  email: dmchoi@kaist.ac.kr
+  personal_url: https://www.notion.so/choidm/Dongmin-Choi-2317398dd8b742788aabc6786adec058
+  github_url: https://github.com/ChoiDM
+  note: MS, Saige Research
+
+- id: 86
+  name: Sungwon Hwang
+  degree: Alumni
+  semester_of_entry: 2022-1
+  semester_of_graduation: 2026-1
+  interests: Computer Vision, NeRF, 3D
+  email: shwang.14@kaist.ac.kr
+  personal_url: https://deepshwang.github.io/
+  github_url: https://github.com/deepshwang
+  note: PhD
+
+- id: 85
+  name: Koanho Lee
+  degree: Alumni
+  semester_of_entry: 2022-1
+  semester_of_graduation: 2023-2
+  interests: Natural Language Processing, Machine Translation, Reinforcement Learning
+  email: le5544@kaist.ac.kr
+  note: MS, Samsung Advanced Institute of Technology
+
+- id: 83
+  image: profile_083.jpeg
+  name: Beomsoo Kim
+  degree: MS
+  semester_of_entry: 2019-2
+  interests: Representation Learning, Natural Language Processing
+  email: bombskim@kaist.ac.kr
+  personal_url: http://www.bombskim.com/about/
+
+- id: 82
+  name: Junui Hong
+  degree: Alumni
+  semester_of_entry: 2020-2
+  semester_of_graduation: 2023-1
+  interests: Natural Language Processing, Graph Models
+  email: secondrun3@gmail.com
+  note: MS, SK Telecom
+
+- id: 81
+  name: Seohyun Back
+  degree: Alumni
+  semester_of_entry: 2020-2
+  semester_of_graduation: 2024-2
+  interests: Natural Language Processing, Vision Language, Neuro Symbolic
+  email: scv.back@samsung.com
+  personal_url: https://becxer.github.io/
+  note: PhD, Samsung Research
+
+- id: 80
+  name: Chung Park
+  degree: Alumni
+  semester_of_entry: 2020-2
+  semester_of_graduation: 2024-1
+  interests: Natural Language Processing
+  email: cpark88kr@gmail.com
+  note: PhD, SK Telecom
+
+- id: 79
+  name: Jihyeon Lee
+  degree: Alumni
+  semester_of_graduation: 2021-2
+  note: MS, Kakao Brain
+
+- id: 78
+  name: Eungyeup Kim
+  degree: Alumni
+  semester_of_graduation: 2021-1
+  note: MS, Carnegie Mellon University
+
+- id: 77
+  name: Yunwon Tae
+  degree: Alumni
+  semester_of_graduation: 2020-2
+  note: MS, Vuno Inc.
+
+- id: 76
+  name: Hyoungwoo Lee
+  degree: Alumni
+  semester_of_graduation: 2020-2
+  note: MS, Korea Telecom
+
+- id: 75
+  name: Junsoo Lee
+  degree: Alumni
+  semester_of_graduation: 2020-2
+  note: MS, Naver Webtoon
+
+- id: 74
+  name: Yonggyu Kim
+  degree: Alumni
+  semester_of_graduation: 2020-2
+  note: MS, Kakao Brain
+
+- id: 73
+  name: Kibeom Kim
+  degree: Alumni
+  semester_of_graduation: 2020-2
+  note: MS, Samsung Electronics
+
+- id: 72
+  name: Yongjang Jo
+  degree: Alumni
+  semester_of_graduation: 2020-2
+  note: MS, Mediaiplus Inc.
+
+- id: 71
+  name: Juntae Kim
+  degree: Alumni
+  semester_of_graduation: 2021-1
+  note: MS, Datarize
+
+- id: 70
+  name: SeungJoo Yoo
+  degree: Alumni
+  semester_of_graduation: 2020-1
+  note: MS, Carnegie Mellon University
+
+- id: 69
+  name: Wooyoung Kim
+  degree: Alumni
+  semester_of_graduation: 2020-2
+  note: MS, SK Telecom
+
+- id: 68
+  name: Sanghyeon Na
+  degree: Alumni
+  semester_of_graduation: 2020-1
+  note: MS, Kakao Brain
+
+- id: 67
+  name: Wonwoong Cho
+  degree: Alumni
+  semester_of_graduation: 2019-2
+  note: MS, Purdue University
+
+- id: 66
+  image: profile_066.png
+  name: Cheonbok Park
+  degree: PhD
+  semester_of_entry: 2024-2
+  interests: Large Language Models, Generative Models, Machine Translation
+  email: cbok.park@kaist.ac.kr
+  personal_url: https://cbokpark.github.io/
+  linkedin_url: https://www.linkedin.com/in/cheonbok-park-5711b4109/?originalSubdomain=kr
+  note: MS, Naver Corp.
+
+- id: 65
+  name: Hyojin Bahng
+  degree: Alumni
+  semester_of_graduation: 2019-2
+  note: MS, MIT
+
+- id: 64
+  name: Sungha Choi
+  degree: Alumni
+  semester_of_graduation: 2021-2
+  note: PhD, Assistant Professor at Kyung Hee University
+
+- id: 62
+  image: profile_062.jpg
+  name: Jinho Choi
+  degree: PhD
+  semester_of_entry: 2022-2
+  interests: Computer Vision, Multimodal
+  email: jinhochoi@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/jinhochoi94/
+  github_url: https://github.com/jjho-choi
+
+- id: 61
+  name: Sunghyo Chung
+  degree: Alumni
+  semester_of_graduation: 2019-1
+  note: MS, Kakao Corp.
+
+- id: 60
+  name: Sungbok Shin
+  degree: Alumni
+  semester_of_graduation: 2018-2
+  note: MS, University of Maryland
+
+- id: 59
+  name: Taehun Kim
+  degree: Alumni
+  semester_of_graduation: 2018-2
+  note: MS, Samsung Electronics
+
+- id: 58
+  name: Sunwoong Lee
+  degree: Alumni
+  semester_of_graduation: 2019-2
+  note: MS, Angleswing
+
+- id: 57
+  name: David Keetae Park
+  degree: Alumni
+  semester_of_graduation: 2019-1
+  note: MS, Columbia University
+
+- id: 56
+  name: Seongjae Choi
+  degree: Alumni
+  semester_of_graduation: 2019-2
+  note: MS, Naver Corp.
+
+- id: 55
+  name: Jisu Leem
+  degree: Alumni
+  semester_of_graduation: 2018-1
+  note: MS, Ruyi Corp.
+
+- id: 54
+  name: Yunjey Choi
+  degree: Alumni
+  semester_of_graduation: 2018-1
+  note: MS, Naver Corp.
+
+- id: 53
+  name: Minje Choi
+  degree: Alumni
+  semester_of_graduation: 2018-1
+  note: MS, University of Michigan
+
+- id: 52
+  name: Minjeong Kim
+  degree: Alumni
+  semester_of_graduation: 2018-1
+  note: MS, Upstage
+
+- id: 51
+  name: Jurim Lee
+  degree: Alumni
+  semester_of_graduation: 2018-2
+  note: MS, SK Telecom
+
+- id: 50
+  name: Minsuk Choi
+  degree: Alumni
+  semester_of_graduation: 2019-1
+  note: PhD, Samsung Research
+
+- id: 49
+  name: Kyeongpil Kang
+  degree: Alumni
+  semester_of_graduation: 2020-2
+  note: PhD, Scatter Lab
+
+- id: 48
+  name: Youngwoo Cho
+  degree: Alumni
+  semester_of_entry: 2018-1
+  semester_of_graduation: 2026-1
+  interests: Deep Learning Applied Natural Science
+  email: cyw314@kaist.ac.kr
+  personal_url: https://youngwoo.ai.kr/
+  github_url: https://github.com/Lactobacillus
+  note: PhD
+
+- id: 47
+  image: profile_047.jpg
+  name: Hojun Cho
+  degree: PhD
+  semester_of_entry: 2019-2
+  interests: Natural Language Generation, 3D Computer Vision
+  email: hojun.cho@kaist.ac.kr
+  github_url: https://github.com/hojuncho
+
+- id: 46
+  image: profile_046.jpeg
+  name: Minseok Choi
+  degree: PostDoc
+  semester_of_entry: 2020-1
+  interests: LLM, AI Safety
+  email: minseok.choi@kaist.ac.kr
+  personal_url: https://brightjade.github.io
+  linkedin_url: https://www.linkedin.com/in/brightjade/
+  github_url: https://github.com/brightjade
+
+- id: 45
+  image: profile_045.jpg
+  name: Dongyoon Hwang
+  degree: PhD
+  semester_of_entry: 2021-2
+  interests: Reinforcement Learning
+  email: godnpeter@kaist.ac.kr
+
+- id: 44
+  image: profile_044.jpg
+  name: Jimin Hong
+  degree: PhD
+  semester_of_entry: 2021-1
+  interests: Natural Language Processing, AI Safety
+  email: jimmyh@kaist.ac.kr
+  github_url: https://github.com/Jimin9401
+
+- id: 43
+  image: profile_043.jpg
+  name: Junha Hyung
+  degree: PostDoc
+  semester_of_entry: 2021-2
+  semester_of_graduation: 2026-1
+  interests: NeRF, GAN, 3D Synthesis
+  email: sharpeeee@kaist.ac.kr
+
+- id: 42
+  image: profile_042.jpg
+  name: Seunghwan Choi
+  degree: PhD
+  semester_of_entry: 2019-2
+  interests: GAN, Image Translation, Image Disentangling
+  email: shadow2496@kaist.ac.kr
+  github_url: https://github.com/shadow2496
+
+- id: 41
+  image: profile_041.jpg
+  name: Wonwoo Cho
+  degree: PhD
+  semester_of_entry: 2020-1
+  interests: Computer Vision, Medical Image Analysis
+  email: wcho@kaist.ac.kr
+
+- id: 40
+  name: Youngin Cho
+  degree: Alumni
+  semester_of_entry: 2021-1
+  semester_of_graduation: 2022-2
+  interests: Computer Vision, Sampling, Time Series
+  email: choyi0521@kaist.ac.kr
+  note: MS, NCSOFT Corp.
+
+- id: 39
+  name: Kyungmin Jo
+  degree: Alumni
+  semester_of_entry: 2025-2
+  semester_of_graduation: 2025-1
+  interests: Computer Vision, Image Synthesis, Medical Imaging
+  email: bttkm@kaist.ac.kr
+  github_url: https://github.com/bttkm82
+  note: PhD
+
+- id: 38
+  name: Chaeyeon Chung
+  degree: Alumni
+  semester_of_entry: 2020-2
+  semester_of_graduation: 2024-2
+  interests: Computer Vision, GAN, HCI
+  email: cy_chung@kaist.ac.kr
+  note: PhD, NVIDIA
+
+- id: 37
+  name: Sanghun Jung
+  degree: Alumni
+  semester_of_entry: 2020-2
+  semester_of_graduation: 2022-1
+  interests: Robust Learning, Robot Vision, Autonomous Driving
+  email: shjung13@kaist.ac.kr
+  personal_url: https://shjung13.github.io
+  linkedin_url: https://www.linkedin.com/in/sanghun-jung-b17a4b1b8/
+  note: MS, University of Washington
+
+- id: 36
+  name: Hyesu Lim
+  degree: Alumni
+  semester_of_entry: 2021-1
+  semester_of_graduation: 2025-2
+  interests: Natural Language Processing, Computer Vision, Domain Adaptation
+  email: hyesulim.ac@gmail.com
+  personal_url: https://hyesulim.github.io/
+  linkedin_url: https://www.linkedin.com/in/hyesulim/
+  note: PhD, Postdoctoral researcher at Helmholtz Munich
+
+- id: 35
+  name: Daniel Rim
+  degree: Alumni
+  semester_of_entry: 2020-2
+  semester_of_graduation: 2025-2
+  interests: Natural Language Processing, Interpretability
+  email: ssong88@kaist.ac.kr
+  note: PhD, Senior Research Engineer at Hyundai Motor Company
+
+- id: 34
+  name: Hojoon Lee
+  degree: Alumni
+  semester_of_entry: 2020-1
+  semester_of_graduation: 2025-2
+  interests: Representation Learning, Reinforcement Learning
+  email: joonleesky@naver.com
+  github_url: https://github.com/joonleesky
+  note: PhD, Holiday Robotics
+
+- id: 33
+  name: Jungsoo Lee
+  degree: Alumni
+  semester_of_entry: 2020-1
+  semester_of_graduation: 2023-2
+  interests: HCI, Computer Vision, Generalization
+  email: bebeto@kaist.ac.kr
+  personal_url: https://leebebeto.github.io/
+  github_url: https://github.com/leebebeto
+  note: PhD, Qualcomm AI Research
+
+- id: 32
+  name: Sanghyeon Lee
+  degree: Alumni
+  semester_of_entry: 2019-2
+  semester_of_graduation: 2026-1
+  interests: Computer Vision, Photo Enhancement, Machine Learning
+  email: shlee6825@kaist.ac.kr
+  personal_url: https://sites.google.com/view/sanghyeonlee/%ED%99%88
+  linkedin_url: https://www.linkedin.com/in/sanghyeon-lee-962305199
+  github_url: https://github.com/niceDuckgu
+  note: PhD
+
+- id: 31
+  image: profile_031.jpg
+  name: Byungkun Lee
+  degree: PhD
+  semester_of_entry: 2020-1
+  interests: Reinforcement Learning
+  email: byungkun.lee@kaist.ac.kr
+  github_url: https://github.com/lee15253
+
+- id: 30
+  name: Minsoo Lee
+  degree: Alumni
+  semester_of_entry: 2020-2
+  semester_of_graduation: 2022-1
+  interests: GAN, 3D Vision
+  email: alstn2022@kaist.ac.kr
+  note: MS, LG AI Research
+
+- id: 29
+  name: Huiwon Yun
+  degree: Alumni
+  semester_of_entry: 2021-2
+  semester_of_graduation: 2023-1
+  interests: Natural Language Processing, Computer Vision
+  email: huiwon.yun@kaist.ac.kr
+  linkedin_url: https://kr.linkedin.com/in/huiwon-yun-4b157176
+  note: MS, Kakao Brain
+
+- id: 28
+  image: profile_028.jpg
+  name: Jooyeol Yun
+  degree: PhD
+  semester_of_entry: 2021-1
+  interests: Computer Vision, Computational Photography
+  email: blizzard072@kaist.ac.kr
+  github_url: https://github.com/YeolJ00
+
+- id: 27
+  image: profile_027.jpeg
+  name: Youngwoo Youn
+  degree: PhD
+  semester_of_entry: 2020-2
+  interests: Machine Learning, Time Series Data Analysis
+  email: ywyoun@kaist.ac.kr
+
+- id: 26
+  name: Soyoung Yang
+  degree: Alumni
+  semester_of_entry: 2020-2
+  semester_of_graduation: 2025-2
+  interests: Natural Language Processing, Applications in Ancient Korean Texts
+  email: dudrrm1@gmail.com
+  github_url: https://github.com/dudrrm
+  note: PhD, Samsung AI Center
+
+- id: 25
+  image: profile_025.jpg
+  name: Gyuhyeon Sim
+  degree: PhD
+  semester_of_entry: 2020-2
+  interests: Computer Vision, Neural ODE, Medical Imaging
+  email: ghsim@kaist.ac.kr
+
+- id: 24
+  name: Gyumin Shim
+  degree: Alumni
+  semester_of_entry: 2021-1
+  semester_of_graduation: 2024-2
+  interests: Computer Vision
+  email: shimgyumin@kaist.ac.kr
+  note: PhD, Samsung Electronics
+
+- id: 23
+  image: profile_023.jpg
+  name: Yujin Baek
+  degree: PhD
+  semester_of_entry: 2020-2
+  interests: Natural Language Processing, Neural Machine Translation
+  email: yujinbaek@kaist.ac.kr
+  github_url: https://github.com/into-the-unk
+
+- id: 22
+  name: ChaeHun Park
+  degree: Alumni
+  semester_of_entry: 2021-2
+  semester_of_graduation: 2024-2
+  interests: Natural Language Processing, Dialogue Systems
+  email: ddehun@kaist.ac.kr
+  personal_url: https://sites.google.com/view/chaehunpark
+  note: PhD, Assistant Professor at Chonnam National University
+
+- id: 21
+  name: Mohammad Azam Khan
+  degree: Alumni
+  semester_of_entry: 2016-1
+  semester_of_graduation: 2019-2
+  interests: Computer Vision, Medical Image Analysis, Healthcare
+  email: azamkhan@kaist.ac.kr
+  personal_url: http://azamkhan.xyz/
+  github_url: https://www.github.com/akhanss
+  note: PhD, Associate Professor at Daffodil International University, Bangladesh
+
+- id: 20
+  image: profile_020.jpg
+  name: Junwoo Park
+  degree: PostDoc
+  semester_of_entry: 2020-1
+  semester_of_graduation: 2025-2
+  interests: 'Time Series, Game AI '
+  email: junwoo.park@kaist.ac.kr
+  github_url: https://github.com/junwoopark92
+
+- id: 19
+  image: profile_019.jpg
+  name: Jeonghoon Park
+  degree: PhD
+  semester_of_entry: 2020-1
+  interests: Computer Vision, Safety of AI
+  email: jeonghoon_park@kaist.ac.kr
+
+- id: 18
+  name: Yeojeong Park
+  degree: Alumni
+  semester_of_entry: 2021-2
+  semester_of_graduation: 2023-1
+  interests: Computer Vision, Generative Models, Model Compression, Object Detection/Tracking
+  email: indigopyj@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/yeojeong-park-9667201b8/
+  github_url: https://github.com/indigopyj
+  note: MS, Korea Telecom
+
+- id: 17
+  name: Sunghyun Park
+  degree: Alumni
+  semester_of_entry: 2019-2
+  semester_of_graduation: 2023-2
+  interests: Computer Vision, Neural ODE
+  email: psh01087@kaist.ac.kr
+  personal_url: https://psh01087.github.io/
+  github_url: https://github.com/psh01087
+  note: PhD, Qualcomm AI Research
+
+- id: 16
+  image: profile_016.jpg
+  name: Minho Park
+  degree: PostDoc
+  semester_of_entry: 2021-2
+  semester_of_graduation: 2026-1
+  interests: Robotics, Diffusion, RL
+  email: m.park@kaist.ac.kr
+  personal_url: https://pmh9960.github.io/
+  github_url: https://github.com/pmh9960
+
+- id: 15
+  name: Munkhsoyol Ganbat
+  degree: Alumni
+  semester_of_entry: 2021-2
+  semester_of_graduation: 2023-1
+  interests: Natural Language Processing, On-Device AI
+  email: soyol@kaist.ac.kr
+  note: MS, Nestyle Inc.
+
+- id: 14
+  image: profile_014.jpg
+  name: Rodrigo Hormazabal
+  degree: PhD
+  semester_of_entry: 2021-2
+  interests: Graph Representation Learning, Geometric Deep Learning, Molecular Design
+  email: rodrigo@lgresearch.ai
+  personal_url: https://rshormazabal.github.io/
+
+- id: 13
+  image: profile_013.jpg
+  name: Hyunseung Kim
+  degree: PhD
+  semester_of_entry: 2021-1
+  interests: Reinforcement Learning
+  email: mynsng@kaist.ac.kr
+
+- id: 12
+  image: profile_012.jpg
+  name: Taehee Kim
+  degree: PhD
+  semester_of_entry: 2020-1
+  interests: Natural Language Processing, QA
+  email: taeheekim@kaist.ac.kr
+  linkedin_url: https://www.linkedin.com/in/taehee-kim-202053131
+  github_url: https://github.com/entiff
+
+- id: 11
+  name: Taewoo Kim
+  degree: Alumni
+  semester_of_entry: 2020-2
+  semester_of_graduation: 2022-1
+  interests: Computer Vision, Medical Image, Natural Language Processing
+  email: specia1ktu@kaist.ac.kr
+  github_url: https://github.com/Taeu
+  note: MS, Neosapience
+
+- id: 10
+  name: Taesung Kim
+  degree: Alumni
+  semester_of_entry: 2019-1
+  semester_of_graduation: 2024-2
+  interests: Machine Learning, Time-Series Imputation and Forecasting
+  email: zkm1989@kaist.ac.kr
+  note: PhD, Upstage
+
+- id: 9
+  name: Jinhee Kim
+  degree: Alumni
+  semester_of_entry: 2019-1
+  semester_of_graduation: 2024-1
+  interests: Healthcare, User Interaction, Computer Vision, Time-Series Analysis
+  email: seharanul17@kaist.ac.kr
+  personal_url: https://sites.google.com/view/jinhee-kim/
+  linkedin_url: https://www.linkedin.com/in/jinhee-kim-ai/
+  github_url: https://github.com/seharanul17
+  note: PhD, Samsung Research
+
+- id: 8
+  image: profile_008.jpg
+  name: Min-Jung Kim
+  degree: PhD
+  semester_of_entry: 2021-2
+  interests: Computer Vision
+  email: emjay73@kaist.ac.kr
+
+- id: 7
+  name: Dongmin Kim
+  degree: Alumni
+  semester_of_entry: 2021-2
+  semester_of_graduation: 2023-1
+  interests: Time Series, GNN, OOD
+  email: tommy.dm.kim@kaist.ac.kr
+  personal_url: https://carrtesy.github.io/
+  github_url: https://github.com/carrtesy
+  note: MS, LG AI Research
+
+- id: 6
+  name: Dohee Kim
+  degree: Alumni
+  semester_of_entry: 2021-2
+  semester_of_graduation: 2023-1
+  interests: Natural Language Processing
+  email: dohee1121@kaist.ac.kr
+  note: MS, Bering Lab
+
+- id: 5
+  name: Daejin Kim
+  degree: Alumni
+  semester_of_entry: 2021-1
+  semester_of_graduation: 2022-2
+  interests: Computer Vision, XAI, Time Series
+  email: kiddj@kaist.ac.kr
+  note: MS, Scatter Lab
+
+- id: 4
+  image: profile_004.jpg
+  name: Kangyeol Kim
+  degree: PhD
+  semester_of_entry: 2019-1
+  interests: Computer Vision, Active Learning
+  email: kangyeolk@kaist.ac.kr
+  github_url: https://github.com/kangyeolk
+
+- id: 3
+  name: Gyojung Gu
+  degree: Alumni
+  semester_of_entry: 2021-2
+  semester_of_graduation: 2023-2
+  interests: Computer Vision, GAN
+  email: gyojung.gu@kaist.ac.kr
+  note: MS, Fliption
+
+- id: 2
+  image: profile_002.jpg
+  name: Daehoon Gwak
+  degree: PhD
+  semester_of_entry: 2019-1
+  interests: Machine Learning
+  email: daehoon.gwak@kaist.ac.kr
+  github_url: https://github.com/eogns282
+
+- id: 1
+  image: profile_001.jpg
+  name: Jaegul Choo
+  degree: Professor
+  email: jchoo@kaist.ac.kr
+  personal_url: https://sites.google.com/site/jaegulchoo
+  linkedin_url: '#'
+  github_url: '#'
+  phone_number: +82-42-350-1813

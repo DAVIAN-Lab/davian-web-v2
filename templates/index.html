@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="GWVhXMnyuTrBfDG1DyqWLskeNqpGiMKhJ-aeBeRWhs8" />
+  <meta name="naver-site-verification" content="d74814b4f2c8d98b722b6bdba12b3552fd56a45f" />
+  <meta name="keywords" content="주재걸, 주재걸 교수, 주재걸 연구실, DAVIAN Lab, 다비안 연구실, KAIST 인공지능, 인공지능 연구실, 컴퓨터 비전, 자연어 처리, 시계열 분석">
+  <link rel="stylesheet" href="/common/css/common.css">
+  <link rel="stylesheet" href="/common/css/main.css">
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Publication overview band (landing page) -->
+  <style>
+    .pub_overview_band { background: #faf8fd; border-top: 1px solid #ece7f4; border-bottom: 1px solid #ece7f4; padding: 56px 0; }
+    .pub_overview_band .inner { width: 1400px; max-width: 92%; margin: 0 auto; }
+    .pub_overview_band .m_title { text-align: center; margin-bottom: 34px; }
+    .pub_overview_band .m_title strong { display: block; font-size: 34px; font-weight: 700; color: #333; letter-spacing: -0.5px; }
+    .pub_overview_band .m_title p { margin-top: 8px; font-size: 16px; color: #888; }
+    .pub_overview_band .ov_tiles { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; margin-bottom: 26px; }
+    .pub_overview_band .ov_tile { flex: 1 1 180px; max-width: 240px; text-align: center; background: #fff; border: 1px solid #ece7f4; border-radius: 16px; padding: 26px 20px; }
+    .pub_overview_band .ov_tile strong { display: block; font-size: 46px; font-weight: 700; color: #7651a6; line-height: 1.1; letter-spacing: -1px; }
+    .pub_overview_band .ov_tile.ov_tile_award { background: linear-gradient(135deg, #fff6e6, #fff0d6); border-color: #ffe3ad; }
+    .pub_overview_band .ov_tile.ov_tile_award strong { color: #e8590c; }
+    .pub_overview_band .ov_tile span { display: block; margin-top: 8px; font-size: 15px; color: #888; }
+    .pub_overview_band .ov_bar { display: flex; height: 14px; border-radius: 8px; overflow: hidden; background: #f0edf5; max-width: 900px; margin: 0 auto; }
+    .pub_overview_band .ov_bar > i { display: block; height: 100%; }
+    .pub_overview_band .ov_legend { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin-top: 16px; }
+    .pub_overview_band .ov_legend span { display: inline-flex; align-items: center; font-size: 13px; color: #666; }
+    .pub_overview_band .ov_legend span::before { content: ""; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; background: var(--c); }
+    .pub_overview_band .ov_legend b { color: #333; font-weight: 700; margin-left: 5px; }
+    .pub_overview_band .ov_note { text-align: center; font-size: 12px; color: #b3adbf; margin-top: 14px; }
+    .pub_overview_band .ov_more { text-align: center; margin-top: 22px; }
+    .pub_overview_band .ov_more a { display: inline-block; font-size: 15px; font-weight: 600; color: #7651a6; border: 1px solid #7651a6; border-radius: 40px; padding: 12px 30px; transition: all .2s; }
+    .pub_overview_band .ov_more a:hover { background: #7651a6; color: #fff; }
+    @media (max-width: 768px) {
+      .pub_overview_band { padding: 40px 0; }
+      .pub_overview_band .ov_tile strong { font-size: 36px; }
+    }
+  </style>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+  <title>DAVIAN | KAIST 김재철AI대학원 | 주재걸 교수 연구실</title>
+  <style>
+    /* Research-field cards on the home page (mirror the /research topic cards) */
+    .con03 .rf_grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; text-align: left; }
+    .con03 .rf_card { display: flex; flex-direction: column; background: #fff; border: 1px solid #ece7f4; border-radius: 16px; overflow: hidden; transition: transform .25s, box-shadow .25s, border-color .25s; }
+    .con03 .rf_card:hover { transform: translateY(-5px); box-shadow: 0 20px 44px rgba(57,28,95,0.16); border-color: #d9cded; }
+    .con03 .rf_thumb { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #f5f3f9; overflow: hidden; }
+    .con03 .rf_thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+    .con03 .rf_card:hover .rf_thumb img { transform: scale(1.06); }
+    .con03 .rf_thumb.rf_ph { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #7651a6 0%, #a678c9 100%); }
+    .con03 .rf_thumb.rf_ph span { color: #fff; font-weight: 800; font-size: 22px; padding: 0 16px; text-align: center; }
+    .con03 .rf_body { display: flex; flex-direction: column; flex: 1 1 auto; padding: 22px; }
+    .con03 .rf_body h3 { font-size: 19px; font-weight: 700; color: #222; letter-spacing: -0.4px; line-height: 1.3; }
+    .con03 .rf_body p { margin-top: 10px; font-size: 14px; color: #777; line-height: 1.6; }
+    .con03 .rf_more { margin-top: 16px; font-size: 13px; font-weight: 600; color: #7651a6; }
+    .con03 .rf_more b { display: inline-block; transition: transform .25s; }
+    .con03 .rf_card:hover .rf_more b { transform: translateX(4px); }
+    @media (max-width: 1024px) { .con03 .rf_grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px)  { .con03 .rf_grid { grid-template-columns: 1fr; } }
+
+    /* Recent news — card treatment */
+    #main .recent_news_section .recent_news_list { max-width: 880px; display: flex; flex-direction: column; gap: 14px; }
+    #main .recent_news_section .recent_news_item { border-bottom: none; padding: 0; }
+    #main .recent_news_section .recent_news_item a { display: flex; align-items: center; gap: 22px;
+      background: #faf8fd; border: 1px solid #ece7f4; border-radius: 14px; padding: 20px 26px;
+      transition: transform .2s, box-shadow .2s, border-color .2s; }
+    #main .recent_news_section .recent_news_item a:hover { transform: translateY(-3px);
+      box-shadow: 0 16px 36px rgba(57,28,95,0.12); border-color: #d9cded; }
+    #main .recent_news_section .recent_news_date { flex: 0 0 auto; margin-bottom: 0; background: #7651a6;
+      color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .3px; padding: 7px 13px; border-radius: 20px; }
+    #main .recent_news_section .recent_news_title { font-size: 17px; font-weight: 600; color: #2b2929; line-height: 1.5; transition: color .2s; }
+    #main .recent_news_section .recent_news_item a:hover .recent_news_title { color: #7651a6; }
+    #main .recent_news_section .recent_news_more { text-align: center; margin-top: 34px; }
+    #main .recent_news_section .recent_news_more a { display: inline-block; font-size: 15px; font-weight: 600;
+      color: #7651a6; border: 1px solid #7651a6; border-radius: 40px; padding: 12px 30px; transition: all .2s; text-decoration: none; }
+    #main .recent_news_section .recent_news_more a:hover { background: #7651a6; color: #fff; }
+  </style>
+</head>
+
+<body>
+  <div id="cursor_e">
+    <div class="wrap">
+      <strong>More View</strong>
+    </div>
+  </div>
+  {% include "header.html" %}
+  <section id="main">
+    <div class="main_visual">
+      <div class="main_slider">
+        <div class="slide_box">
+          <div class='box1 active'>
+            <div class="main_img">
+              <img src="/img/main/main_visual03.jpg" alt="">
+            </div>
+            <div class="in_inner">
+              <div class="in_obj">
+                <div class="wrap_t"></div>
+              </div>
+            </div>
+          </div>
+          <div class='box2'>
+            <div class="main_dim"></div>
+            <div class="video">
+              <video playsinline muted class="video_w" id="videobcg">
+                <source src="/img/main/main_visual02.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="main_img main_img_alt">
+              <img src="/img/main/pc_img01.jpg" alt="">
+            </div>
+            <div class="in_inner">
+              <div class="in_obj">
+                <div class="wrap_t"></div>
+              </div>
+            </div>
+          </div>
+          <div class='box3'>
+            <div class="main_img">
+              <img src="/img/main/main_visual02.jpg" alt="">
+            </div>
+            <div class="in_inner">
+              <div class="in_obj">
+                <div class="wrap_t"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        <div class="con04 recent_news_section">
+      <div class="inner">
+        <div class="m_title">
+          <strong>RECENT NEWS</strong>
+          <p>Latest updates from DAVIAN</p>
+        </div>
+        {% if recent_news|default([]) %}
+        <ul class="recent_news_list">
+          {% for art in recent_news %}
+          <li class="recent_news_item">
+            <a href="/news">
+              <span class="recent_news_date">{{ art.date }}</span>
+              <strong class="recent_news_title">{{ art.title }}</strong>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+        <p class="recent_news_more"><a href="/news">View all news →</a></p>
+        {% else %}
+        <p class="recent_news_empty">No news yet.</p>
+        <p class="recent_news_more"><a href="/news">View all news →</a></p>
+        {% endif %}
+      </div>
+    </div>
+    {% if pub_stats and pub_stats.total %}
+    <div class="pub_overview_band">
+      <div class="inner">
+        <div class="m_title">
+          <strong>RESEARCH OUTPUT</strong>
+          <p>Publications across top AI venues</p>
+        </div>
+        <div class="ov_tiles">
+          <div class="ov_tile"><strong>{{ pub_stats.total }}</strong><span>Publications</span></div>
+          {% if pub_stats.this_year_label %}<div class="ov_tile"><strong>{{ pub_stats.this_year }}</strong><span>In {{ pub_stats.this_year_label }}</span></div>{% endif %}
+          <div class="ov_tile"><strong>{{ "{:,}".format(pub_stats.total_citations) }}</strong><span>Citations</span></div>
+          {% if pub_stats.since %}<div class="ov_tile"><strong>{{ pub_stats.since }}</strong><span>Since</span></div>{% endif %}
+        </div>
+        <div class="ov_bar">
+          {% for c in pub_stats.categories %}<i style="width: {{ c.pct }}%; background: {{ c.color }};" title="{{ c.label }}: {{ c.count }}"></i>{% endfor %}
+        </div>
+        <div class="ov_legend">
+          {% for c in pub_stats.categories %}<span style="--c:{{ c.color }}">{{ c.label }}<b>{{ c.count }}</b></span>{% endfor %}
+        </div>
+        <p class="ov_note">Citation counts via Semantic Scholar.</p>
+        <div class="ov_more"><a href="/publication">View all publications →</a></div>
+      </div>
+    </div>
+    {% endif %}
+    <div class="con01" id="con01">
+      <div class="bg_wrap">
+        <span class="cir01"></span>
+      </div>
+      <div class="inner">
+        <div class="bg_02">
+          <span class="cir01"></span>
+          <span class="cir02"></span>
+          <span class="cir03"></span>
+          <span class="cir04"></span>
+          <span class="cir05"></span>
+        </div>
+        <div class="icon_wrap">
+          <img src="/img/main/con01_icon.png" alt="">
+        </div>
+        <div class="text_box">
+          <strong>
+            Welcome to <br />
+            <b>DAVIAN</b> Lab!
+          </strong>
+          <p>
+            We actively conduct research on machine learning and deep learning in various <br />
+            application domains such as computer vision and natural language processing. <br />
+            Furthermore, our research also spans data/information visualization <br />
+            and human-computer interaction around deep neural networks. <br />
+            You can find more details on our lab in the following.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="con02">
+      <div class="c_t">
+        <div class="inner">
+          <div class="bg_03">
+            <span class="cir01"></span>
+          </div>
+          <div class="img_box">
+            <img src="/img/main/con02_img_colored.jpg" alt="" class="p_img">
+            <img src="/img/main/con02_line.png" alt="" class="img_w">
+          </div>
+          <div class="text_box">
+            <em>PROFESSOR</em>
+            <strong>Jaegul Choo</strong>
+            <p>
+              <span style="width: 90%;">
+                Jaegul Choo is currently an associate professor in the Kim Jaechul Graduate
+                School of Artificial Intelligence at KAIST. He has been an assistant professor in
+                the Dept. of Computer Science and Engineering at Korea University from
+                2015 to 2019 and then an associate professor in the Dept. of Artificial
+                Intelligence at Korea University in 2019. He received M.S in the School of
+                Electrical and Computer Engineering at Georgia Tech in 2009 and Ph.D
+                in the School of Computational Science and Engineering at Georgia Tech
+                in 2013, advised by Prof. Haesun Park. From 2011 to 2014, he has been a
+                research scientist at Georgia Tech. During the summer in 2009 and 2010,
+                he worked at National Visualization and Analytics Center (NVAC) in
+                Pacific Northwest National Laboratory. He earned his B.S in the Dept.
+                of Electrical and Computer Engineering at Seoul National University.
+              </span>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="c_b">
+        <div class="inner">
+          <div class="bg_03">
+            <span class="cir01"></span>
+            <span class="cir02"></span>
+            <span class="cir03"></span>
+          </div>
+          <div class="img_box">
+            <img src="/img/main/con02_line02.png" alt="">
+          </div>
+          <div class="text_box">
+            <p>
+              My research interest lies in computer vision, <br />
+              natural language processing, data/information visualization, <br />
+              text and social media mining. More information can be found <br />
+              in my <a href="https://sites.google.com/site/jaegulchoo" target="_blank">website</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="con03">
+      <div class="inner">
+        <div class="m_title">
+          <strong>RESEARCH FIELD</strong>
+          <p>
+            If you want to work with outstanding professionals, build your expertise/career, work with real data, <br />
+            and contribute to the world through advanced technology development, join DAVIAN now!
+          </p>
+        </div>
+        <div class="rf_grid">
+          {% for t in topics %}
+          <a class="rf_card" href="/research/{{ t.slug }}">
+            {% if t.image %}
+            <div class="rf_thumb"><img src="/image_db/publications/{{ t.image }}" alt="{{ t.name }}" loading="lazy"></div>
+            {% else %}
+            <div class="rf_thumb rf_ph"><span>{{ t.name }}</span></div>
+            {% endif %}
+            <div class="rf_body">
+              <h3>{{ t.name }}</h3>
+              <p>{{ t.tagline }}</p>
+              <span class="rf_more">{{ t.count }} paper{{ 's' if t.count != 1 else '' }} <b>&rarr;</b></span>
+            </div>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+  {% include "footer.html" %}
+  <script src="/common/js/main.js"></script>
+</body>
+
+</html>

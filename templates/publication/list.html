@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/common/css/common.css">
+  <link rel="stylesheet" href="/common/css/main.css">
+  <link rel="stylesheet" href="/common/css/sub.css">
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Publication list enhancements (scoped) -->
+  <style>
+    /* Overview / statistics */
+    #sub.publication .pub_overview { margin-bottom: 42px; }
+    #sub.publication .pub_tiles { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 22px; }
+    #sub.publication .pub_tile { flex: 1 1 150px; background: #faf8fd; border: 1px solid #ece7f4; border-radius: 14px; padding: 22px 24px; }
+    #sub.publication .pub_tile strong { display: block; font-size: 40px; font-weight: 700; color: #7651a6; line-height: 1.1; letter-spacing: -1px; }
+    #sub.publication .pub_tile span { display: block; margin-top: 6px; font-size: 14px; color: #888; }
+
+    #sub.publication .pub_bar { display: flex; height: 14px; border-radius: 8px; overflow: hidden; background: #f0edf5; }
+    #sub.publication .pub_bar > i { display: block; height: 100%; }
+    #sub.publication .pub_bar_legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; }
+    #sub.publication .pub_bar_legend span { display: inline-flex; align-items: center; font-size: 13px; color: #666; }
+    #sub.publication .pub_bar_legend span::before { content: ""; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; background: var(--c); }
+    #sub.publication .pub_bar_legend b { color: #333; font-weight: 700; margin-left: 5px; }
+
+    /* Search / filter toolbar */
+    #sub.publication .pub_toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 40px; }
+    #sub.publication .pub_toolbar input, #sub.publication .pub_toolbar select {
+      font-size: 15px; padding: 12px 16px; border: 1px solid #d6d3da; border-radius: 40px; background: #fff; color: #333; outline: none; transition: border-color .2s, box-shadow .2s; }
+    #sub.publication .pub_toolbar input { flex: 1 1 260px; min-width: 220px; }
+    #sub.publication .pub_toolbar select { flex: 0 0 auto; width: auto; min-width: 150px; }
+    #sub.publication .pub_overview, #sub.publication .pub_toolbar, #sub.publication .con_wrap { position: relative; z-index: 2; }
+    #sub.publication .pub_toolbar input:focus, #sub.publication .pub_toolbar select:focus { border-color: #7651a6; box-shadow: 0 0 0 3px rgba(118,81,166,0.12); }
+    #sub.publication .pub_toolbar .pub_count { margin-left: auto; font-size: 14px; color: #999; white-space: nowrap; }
+
+    /* Card layout — overrides the plain-list rules */
+    #sub.publication .con01 .t_wrap > ul > li.pub_card,
+    #sub.publication .con01 .pub_flat > li.pub_card { display: flex; gap: 26px; align-items: flex-start; padding: 26px 8px; }
+    #sub.publication .con01 .pub_flat > li.pub_card { border-bottom: 1px solid #ece7f4; }
+    #sub.publication .pub_thumb { flex: 0 0 220px; width: 220px; display: block; border-radius: 10px; overflow: hidden; background: #f3f1f6; border: 1px solid #ece7f4; }
+    #sub.publication .pub_thumb img { display: block; width: 100%; height: 124px; object-fit: cover; transition: transform .3s; }
+    #sub.publication .pub_thumb:hover img { transform: scale(1.05); }
+    #sub.publication .pub_body { flex: 1 1 auto; min-width: 0; }
+
+    #sub.publication .pub_title { display: inline; font-size: 19px; font-weight: 700; color: #222; line-height: 1.45; letter-spacing: -0.3px; transition: color .2s; }
+    #sub.publication a.pub_title:hover { color: #7651a6; text-decoration: underline; }
+    #sub.publication .pub_authors { margin-top: 8px; font-size: 15px; color: #666; line-height: 1.6; }
+    #sub.publication .pub_authors strong { color: #7651a6; font-weight: 700; }
+
+    #sub.publication .pub_meta { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    #sub.publication .pub_meta span { font-size: 13px; line-height: 1; }
+    #sub.publication .pub_venue { background: #868e96; color: #fff; font-weight: 700; padding: 6px 12px; border-radius: 20px; letter-spacing: 0.3px; }
+    /* venue-pill colors by research area */
+    #sub.publication .pub_venue.cat-vision   { background: #3b5bdb; }
+    #sub.publication .pub_venue.cat-nlp      { background: #099268; }
+    #sub.publication .pub_venue.cat-ml       { background: #6741d9; }
+    #sub.publication .pub_venue.cat-rl       { background: #e8590c; }
+    #sub.publication .pub_venue.cat-robotics { background: #c92a2a; }
+    #sub.publication .pub_venue.cat-data     { background: #0c8599; }
+    #sub.publication .pub_venue.cat-vis      { background: #a61e4d; }
+    #sub.publication .pub_venue.cat-medical  { background: #e64980; }
+    #sub.publication .pub_venue.cat-other    { background: #868e96; }
+
+    /* venue-category legend */
+    #sub.publication .pub_legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: -20px 0 34px; }
+    #sub.publication .pub_legend span { display: inline-flex; align-items: center; font-size: 13px; color: #666; }
+    #sub.publication .pub_legend span::before { content: ""; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; background: var(--c); }
+    #sub.publication .pub_venue_full { font-size: 12.5px; color: #999; font-weight: 500; }
+    #sub.publication .pub_year { background: #f0edf5; color: #7651a6; font-weight: 600; padding: 6px 11px; border-radius: 20px; }
+    /* Oral / Spotlight presentation tag — inline, subtle (not a whole-card highlight) */
+    #sub.publication .pub_present { font-size: 12px; font-weight: 700; color: #b34700; background: #fff4e6;
+      border: 1px solid #ffd8a8; border-radius: 20px; padding: 5px 11px; letter-spacing: 0.3px; }
+    #sub.publication .pub_cite { background: #fff4e6; color: #e8590c; font-weight: 700; padding: 6px 11px; border-radius: 20px; font-size: 13px; }
+    #sub.publication .pub_topic { display: inline-flex; align-items: center; font-size: 12px; font-weight: 600;
+      color: #6a4aa0; background: #f2edf9; border: 1px solid #e3d9f2; border-radius: 20px; padding: 5px 12px; transition: all .18s; }
+    #sub.publication .pub_topic::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #9a7fca; margin-right: 7px; }
+    #sub.publication a.pub_topic:hover { background: #7651a6; border-color: #7651a6; color: #fff; }
+    #sub.publication a.pub_topic:hover::before { background: #fff; }
+    /* citation-tier badge colors */
+    #sub.publication .pub_cite.cite_100 { background: #ede7f6; color: #5f3dc4; }
+    #sub.publication .pub_cite.cite_1000 { background: linear-gradient(135deg, #ffd8a8, #ffc078); color: #b34700; }
+
+    /* Whole-card highlight: award (gold), 1000+ citations (red), 100+ citations (purple) */
+    #sub.publication .con01 .t_wrap > ul > li.pub_card.pub_hl_award,
+    #sub.publication .con01 .t_wrap > ul > li.pub_card.pub_hl_1000,
+    #sub.publication .con01 .t_wrap > ul > li.pub_card.pub_hl_100,
+    #sub.publication .con01 .pub_flat > li.pub_card.pub_hl_award,
+    #sub.publication .con01 .pub_flat > li.pub_card.pub_hl_1000,
+    #sub.publication .con01 .pub_flat > li.pub_card.pub_hl_100 {
+      border-radius: 16px; padding: 24px 22px; margin: 16px 0; border: 2px solid transparent; }
+    #sub.publication .con01 .t_wrap > ul > li.pub_card.pub_hl_award,
+    #sub.publication .con01 .pub_flat > li.pub_card.pub_hl_award {
+      border-color: #f59f00; background: #fffaf0; box-shadow: 0 8px 22px rgba(240,140,0,0.12); }
+    #sub.publication .con01 .t_wrap > ul > li.pub_card.pub_hl_1000,
+    #sub.publication .con01 .pub_flat > li.pub_card.pub_hl_1000 {
+      border-color: #e03131; background: #fff5f5; box-shadow: 0 8px 22px rgba(224,49,49,0.10); }
+    #sub.publication .con01 .t_wrap > ul > li.pub_card.pub_hl_100,
+    #sub.publication .con01 .pub_flat > li.pub_card.pub_hl_100 {
+      border-color: #7651a6; background: #faf8fd; box-shadow: 0 8px 22px rgba(118,81,166,0.10); }
+
+    /* Corner flags (top-left): award + citation tier — bigger, prominent */
+    #sub.publication .pub_card { position: relative; }
+    #sub.publication .pub_flags { position: absolute; top: 12px; left: 12px; z-index: 4;
+      display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+    #sub.publication .pub_flag { font-size: 13px; font-weight: 800; color: #fff; padding: 7px 13px;
+      border-radius: 9px; letter-spacing: 0.3px; box-shadow: 0 5px 14px rgba(0,0,0,0.22); white-space: nowrap; }
+    #sub.publication .pub_flag.flag_award { background: linear-gradient(135deg, #f59f00, #e8590c); }
+    #sub.publication .pub_flag.flag_cite.flag_1000 { background: linear-gradient(135deg, #e03131, #c92a2a); }
+    #sub.publication .pub_flag.flag_cite.flag_100 { background: #7651a6; }
+    /* no-image flagged cards: push text down so the corner flag doesn't cover the title */
+    #sub.publication .pub_card.pub_flagged.pub_noimg .pub_body { padding-top: 42px; }
+    #sub.publication .pub_cite_note { margin-top: 14px; font-size: 12px; color: #b0aabb; }
+    #sub.publication .pub_award { background: linear-gradient(135deg, #f59f00, #e8590c); color: #fff;
+      font-weight: 800; padding: 6px 13px; border-radius: 20px; letter-spacing: 0.3px;
+      box-shadow: 0 3px 10px rgba(240,140,0,0.30); }
+    #sub.publication .pub_tile.pub_tile_award { background: linear-gradient(135deg, #fff6e6, #fff0d6);
+      border-color: #ffe3ad; }
+    #sub.publication .pub_tile.pub_tile_award strong { color: #e8590c; }
+    #sub.publication .pub_acc { color: #888; padding: 6px 2px; }
+    /* Paper-type tag (e.g. "Findings of ACL", "Industry-Track Paper") — a distinct pill, near the venue */
+    #sub.publication .pub_detail { font-size: 12px; font-weight: 700; color: #495057; background: #f1f3f5;
+      border: 1px solid #dee2e6; border-radius: 20px; padding: 5px 11px; letter-spacing: 0.2px; }
+    #sub.publication .pub_equal { margin-top: 6px; font-size: 12.5px; color: #9a94a6; font-style: italic; }
+
+    /* Resource links read as clickable: themed color + tinted fill, not flat gray */
+    #sub.publication .pub_meta a.pub_link { font-size: 13px; font-weight: 700; color: #7651a6;
+      background: #f4f0fb; border: 1px solid #ddd0f0; border-radius: 6px; padding: 5px 12px; transition: all .2s; }
+    #sub.publication .pub_meta a.pub_link:hover { background: #7651a6; border-color: #7651a6; color: #fff; }
+
+    #sub.publication .pub_empty { display: none; padding: 40px 0; color: #999; font-size: 16px; }
+    #sub.publication .t_wrap.is_empty { display: none; }
+
+    @media (max-width: 768px) {
+      #sub.publication .con01 .t_wrap > ul > li.pub_card { flex-direction: column; gap: 14px; }
+      #sub.publication .pub_thumb, #sub.publication .pub_thumb { flex-basis: auto; width: 100%; }
+      #sub.publication .pub_thumb img { height: 180px; }
+      #sub.publication .pub_toolbar .pub_count { margin-left: 0; }
+    }
+  </style>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+  <title>PUBLICATION | DAVIAN</title>
+</head>
+
+<body>
+  {% include "sub_header.html" %}
+  <section id="sub" class="research publication">
+    <div class="bg_wrap">
+      <span class="bg01"></span>
+      <span class="bg02"></span>
+      <span class="bg03"></span>
+      <span class="bg04"></span>
+      <span class="bg05"></span>
+      <span class="bg06"></span>
+    </div>
+    <div class="inner con0">
+      <div class="sub_title"></div>
+
+      <!-- Overview / statistics -->
+      <div class="pub_overview">
+        <div class="pub_tiles">
+          <div class="pub_tile"><strong>{{ pub_stats.total }}</strong><span>Publications</span></div>
+          {% if pub_stats.this_year_label %}<div class="pub_tile"><strong>{{ pub_stats.this_year }}</strong><span>In {{ pub_stats.this_year_label }}</span></div>{% endif %}
+          <div class="pub_tile"><strong>{{ "{:,}".format(pub_stats.total_citations) }}</strong><span>Citations</span></div>
+          {% if pub_stats.since %}<div class="pub_tile"><strong>{{ pub_stats.since }}</strong><span>Since</span></div>{% endif %}
+        </div>
+        <div class="pub_bar">
+          {% for c in pub_stats.categories %}<i style="width: {{ c.pct }}%; background: {{ c.color }};" title="{{ c.label }}: {{ c.count }}"></i>{% endfor %}
+        </div>
+        <div class="pub_bar_legend">
+          {% for c in pub_stats.categories %}<span style="--c:{{ c.color }}">{{ c.label }}<b>{{ c.count }}</b></span>{% endfor %}
+        </div>
+        <p class="pub_cite_note">Citation counts via Semantic Scholar.</p>
+      </div>
+
+      <!-- Search / filter toolbar -->
+      <div class="pub_toolbar">
+        <input type="text" id="pub-search" placeholder="🔍  Search by title, author, or venue...">
+        <select id="pub-venue-filter">
+          <option value="">All venues</option>
+          {% for v in venues %}
+          <option value="{{ v }}">{{ v }}</option>
+          {% endfor %}
+        </select>
+        <select id="pub-year-filter">
+          <option value="">All years</option>
+          {% for y in year_list %}
+          <option value="{{ y }}">{{ y }}</option>
+          {% endfor %}
+        </select>
+        <select id="pub-topic-filter">
+          <option value="">All topics</option>
+          {% for g in topic_options %}
+          {% if g.children %}
+          <optgroup label="{{ g.label }}">
+            <option value="{{ g.value }}">All {{ g.label }}</option>
+            {% for ch in g.children %}<option value="{{ ch.value }}">{{ ch.label }}</option>{% endfor %}
+          </optgroup>
+          {% else %}
+          <option value="{{ g.value }}">{{ g.label }}</option>
+          {% endif %}
+          {% endfor %}
+        </select>
+        <span class="pub_count" id="pub-count"></span>
+      </div>
+
+      <div class="con_wrap con01">
+        {% for i, year in enumerate(year_list) %}
+        {% if i == 0 %}
+        <div class="t_wrap">
+          {% else %}
+          <div class="t_wrap t_wrap2">
+            {% endif %}
+            <strong>{{ year }}</strong>
+            <ul>
+              {% for x in pubdict_by_year[year] %}
+              {% set primary = x.project_url or x.url or x.arxiv_url %}
+              {% set _c = x.citation_count or 0 %}
+              {% set _award = (x.award or '')|trim %}
+              {# Oral / Spotlight are presentation types -> small inline tag, not a whole-card highlight #}
+              {% set _present = _award if _award in ['Oral', 'Spotlight'] else '' %}
+              {% set _realaward = _award if _award and not _present else '' %}
+              {% set _hl = 'pub_hl_award' if _realaward else ('pub_hl_1000' if _c >= 1000 else ('pub_hl_100' if _c >= 100 else '')) %}
+              {% set _ctier = 'cite_1000' if _c >= 1000 else ('cite_100' if _c >= 100 else '') %}
+              {% set _citelabel = '1000+ Citations' if _c >= 1000 else ('100+ Citations' if _c >= 100 else '') %}
+              {% set _flagged = _realaward or _citelabel %}
+              <li class="pub_card {{ _hl }}{% if _flagged %} pub_flagged{% endif %}{% if not x.img_filename %} pub_noimg{% endif %}"
+                  data-venue="{{ x.venue }}" data-year="{{ x.year }}" data-citations="{{ x.citation_count or 0 }}"
+                  data-topics=";{{ topics_for_filter(x.research_theme)|join(';') }};"
+                  data-search="{{ (x.title ~ ' ' ~ x.authors ~ ' ' ~ x.venue ~ ' ' ~ x.venue_fullname)|lower }}">
+                {% if _flagged %}
+                <div class="pub_flags">
+                  {% if _realaward %}<span class="pub_flag flag_award">{{ _realaward }}</span>{% endif %}
+                  {% if _citelabel %}<span class="pub_flag flag_cite {{ 'flag_1000' if _c >= 1000 else 'flag_100' }}">{{ _citelabel }}</span>{% endif %}
+                </div>
+                {% endif %}
+                {% if x.img_filename %}
+                <a class="pub_thumb" href="{{ primary or '#' }}" {% if primary %}target="_blank" rel="noopener"{% endif %}>
+                  <img src="/image_db/publications/{{ x.img_filename }}" alt="" loading="lazy">
+                </a>
+                {% endif %}
+                <div class="pub_body">
+                  {% if primary %}
+                  <a class="pub_title" href="{{ primary }}" target="_blank" rel="noopener">{{ x.title }}</a>
+                  {% else %}
+                  <span class="pub_title">{{ x.title }}</span>
+                  {% endif %}
+                  {% set _authors, _equal = clean_authors(x.authors) %}
+                  {% if _equal %}<div class="pub_equal">* Equal contribution</div>{% endif %}
+                  <div class="pub_authors">{{ _authors }}</div>
+                  <div class="pub_meta">
+                    {% if x.venue %}<span class="pub_venue cat-{{ venue_category(x.venue) }}" title="{{ x.venue_fullname }}">{{ x.venue }}</span>{% endif %}
+                    {% if x.venue_fullname %}<span class="pub_venue_full">{{ x.venue_fullname }}</span>{% endif %}
+                    {% if x.details %}<span class="pub_detail">{{ x.details }}</span>{% endif %}
+                    {% if x.details2 %}<span class="pub_detail">{{ x.details2 }}</span>{% endif %}
+                    {% if _present %}<span class="pub_present">{{ _present }}</span>{% endif %}
+                    {% if x.acceptance_rate and x.acceptance_rate != 0 %}<span class="pub_acc">{{ x.acceptance_rate }}% acceptance rate</span>{% endif %}
+                    {% if x.url %}<a class="pub_link" href="{{ x.url }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+                    {% if x.arxiv_url %}<a class="pub_link" href="{{ x.arxiv_url }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+                    {% if x.project_url %}<a class="pub_link" href="{{ x.project_url }}" target="_blank" rel="noopener">Project</a>{% endif %}
+                    {% if x.code_url %}<a class="pub_link" href="{{ x.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
+                    {% if x.video_url %}<a class="pub_link" href="{{ x.video_url }}" target="_blank" rel="noopener">Video</a>{% endif %}
+                  </div>
+                </div>
+              </li>
+              {% endfor %}
+            </ul>
+            {% endfor %}
+          </div>
+        </div>
+        <p class="pub_empty" id="pub-empty">No publications match your search.</p>
+      </div>
+  </section>
+  {% include "sub_footer.html" %}
+  <script src="/common/js/sub.js"></script>
+  <script>
+    (function () {
+      var search = document.getElementById('pub-search');
+      var venueFilter = document.getElementById('pub-venue-filter');
+      var yearFilter = document.getElementById('pub-year-filter');
+      var topicFilter = document.getElementById('pub-topic-filter');
+      var sortSel = document.getElementById('pub-sort');
+      var countEl = document.getElementById('pub-count');
+      var emptyEl = document.getElementById('pub-empty');
+      var container = document.querySelector('.con_wrap.con01');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.pub_card'));
+      var uls = Array.prototype.slice.call(document.querySelectorAll('.con_wrap ul'));
+      var tWraps = Array.prototype.slice.call(document.querySelectorAll('.con_wrap .t_wrap'));
+
+      // Remember each card's home list + original order so we can restore year grouping
+      // after a citation sort (which flattens everything into one list).
+      cards.forEach(function (c, i) { c._home = c.parentNode; c._order = i; });
+      var flat = document.createElement('ul');
+      flat.className = 'pub_flat';
+      flat.style.display = 'none';
+      // Insert before the "no results" message using its real parent (the year <div>s in
+      // this template are nested, so #pub-empty is not a direct child of .con_wrap).
+      emptyEl.parentNode.insertBefore(flat, emptyEl);
+
+      function cites(c) { return parseInt(c.dataset.citations || '0', 10) || 0; }
+
+      function matches(c) {
+        var q = (search.value || '').trim().toLowerCase();
+        var v = venueFilter.value || '';
+        var y = yearFilter.value || '';
+        var t = topicFilter ? (topicFilter.value || '') : '';
+        return (!q || (c.dataset.search || '').indexOf(q) !== -1)
+            && (!v || c.dataset.venue === v)
+            && (!y || c.dataset.year === y)
+            && (!t || (c.dataset.topics || '').indexOf(';' + t + ';') !== -1);
+      }
+
+      function apply() {
+        var cited = sortSel && sortSel.value === 'cited';
+        if (cited) {
+          cards.slice().sort(function (a, b) { return cites(b) - cites(a); })
+               .forEach(function (c) { flat.appendChild(c); });
+          flat.style.display = '';
+          tWraps.forEach(function (w) { w.style.display = 'none'; });
+        } else {
+          cards.slice().sort(function (a, b) { return a._order - b._order; })
+               .forEach(function (c) { c._home.appendChild(c); });
+          flat.style.display = 'none';
+          tWraps.forEach(function (w) { w.style.display = ''; });
+        }
+        var shown = 0;
+        cards.forEach(function (c) {
+          var ok = matches(c);
+          c.style.display = ok ? '' : 'none';
+          if (ok) shown++;
+        });
+        if (!cited) {
+          uls.forEach(function (ul) {
+            var anyVisible = Array.prototype.some.call(
+              ul.querySelectorAll('.pub_card'), function (c) { return c.style.display !== 'none'; });
+            ul.style.display = anyVisible ? '' : 'none';
+            var header = ul.previousElementSibling;
+            if (header && header.tagName === 'STRONG') header.style.display = anyVisible ? '' : 'none';
+          });
+        }
+        emptyEl.style.display = shown ? 'none' : 'block';
+        countEl.textContent = shown + ' publication' + (shown !== 1 ? 's' : '');
+      }
+
+      search.addEventListener('input', apply);
+      venueFilter.addEventListener('change', apply);
+      yearFilter.addEventListener('change', apply);
+      if (topicFilter) topicFilter.addEventListener('change', apply);
+      if (sortSel) sortSel.addEventListener('change', apply);
+      apply();
+    })();
+  </script>
+</body>
+
+</html>

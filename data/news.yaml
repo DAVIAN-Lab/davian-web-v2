@@ -1,0 +1,474 @@
+# 뉴스. content에는 HTML을 쓸 수 있어요.
+- id: 111
+  title: Welcome to our new members and congratulations to our graduates!
+  date: '2026-09-07'
+  content: "<p>We are happy to welcome five new members joining DAVIAN Lab in Fall 2026!</p>\r\n<ul>\r\n<li><strong>Jiheon Kim</strong> (M.S.)</li>\r\n<li><strong>Geon Tack Lee</strong> (M.S.)</li>\r\n<li><strong>Serin Chang</strong> (M.S.)</li>\r\n<li><strong>Yoonsang Oh</strong> (M.S.)</li>\r\n<li><strong>Seunghan Yang</strong> (Ph.D.)</li>\r\n</ul>\r\n<p>We also congratulate our members who completed their journey at DAVIAN Lab!</p>\r\n<ul>\r\n<li><strong>Youngwoo Cho</strong> (Ph.D.)</li>\r\n<li><strong>Sanghyeon Lee</strong> (Ph.D.)</li>\r\n<li><strong>Junha Song</strong> (Ph.D.)</li>\r\n<li><strong>Sungwon Hwang</strong> (Ph.D.)</li>\r\n<li><strong>Youngdo Lee</strong> (M.S.)</li>\r\n<li><strong>Kang Eun Jeon</strong> (Postdoc), who has joined DGIST as an Assistant Professor</li>\r\n</ul>\r\n<p>Welcome aboard, and congratulations to all!</p>"
+
+- id: 110
+  title: PUBG Ally, the first in-game AI teammate in a live battle royale, co-led by Hyunseung Kim
+  date: '2026-09-24'
+  content: "<p>Congratulations to <strong>Hyunseung Kim</strong>, who co-led the <strong>PUBG Ally</strong> project at KRAFTON! PUBG Ally is the world's first in-game AI agent that can reason, act autonomously, and play alongside players as a voice-enabled teammate in a live battle royale game (PUBG: BATTLEGROUNDS).</p>\r\n<p>Hyunseung led the project end to end to reach live service, covering agent architecture, data collection, training, evaluation, and on-device optimization. Ally combines a language-model agent that listens to the player and inspects live match state with a faster control layer for movement, combat, and recovery, and it was trained on data from nearly 39k real gameplay sessions. In a player survey covering 141 countries, positive responses to recommending Ally exceeded negative ones by 25.1 percentage points.</p>\r\n<p>DAVIAN is proud to be part of this work: our alumni <strong>Jimin Hong</strong> and <strong>Youngin Cho</strong> are co-authors of the tech report, and\
+    \ our members <strong>Dongyoon Hwang</strong>, <strong>Minseok Choi</strong>, and <strong>Dohyun Lee</strong> are acknowledged for their contributions.</p>\r\n<p>Links: <a href=\"https://arxiv.org/abs/2609.29837\" target=\"_blank\" rel=\"noopener\">Tech report</a> / <a href=\"https://x.com/Kangwook_Lee/status/2067686795882762494\" target=\"_blank\" rel=\"noopener\">Post</a> / <a href=\"https://www.youtube.com/watch?v=ioG8Ri_eBsU\" target=\"_blank\" rel=\"noopener\">Video</a> / <a href=\"https://www.youtube.com/results?search_query=pubg+ai+teammate\" target=\"_blank\" rel=\"noopener\">More videos</a></p>\r\n<p>In the news:</p>\r\n<ul>\r\n<li><a href=\"https://www.invenglobal.com/articles/22987/ai-pubg-teammate-raised-through-tens-of-thousands-of-matches-at-internet-cafes-krafton-reveals-development-story\" target=\"_blank\" rel=\"noopener\">Inven Global</a>: KRAFTON's development story, in which over 1k players were recruited to play about 40k matches with Ally in internet cafes.</li>\r\
+    \n<li><a href=\"https://gamesmea.com/krafton-unveils-pubg-ally-duo-beta-with-ai-teammate/\" target=\"_blank\" rel=\"noopener\">GamesMEA</a>: the launch of the Ally Duo arcade mode, where players team up with the AI character Ella on Sanhok.</li>\r\n<li><a href=\"https://en.edaily.co.kr/news/eda202606185665/\" target=\"_blank\" rel=\"noopener\">Edaily</a>: NVIDIA and KRAFTON unveil PUBG Ally at Unreal Fest.</li>\r\n<li><a href=\"https://gamedev.net/news/4114/\" target=\"_blank\" rel=\"noopener\">GameDev.net</a>: a Q&amp;A on how KRAFTON built Ally as a co-playable character with NVIDIA ACE.</li>\r\n<li><a href=\"https://www.invenglobal.com/lol/articles/20123/krafton-to-detail-pubg-ally-ai-teammate-at-gdc\" target=\"_blank\" rel=\"noopener\">Inven Global</a>: the joint KRAFTON and NVIDIA GDC session on Ally's interactive pipeline.</li>\r\n</ul>"
+
+- id: 109
+  title: 2 papers accepted to NeurIPS 2026
+  date: '2026-09-28'
+  content: "<!--auto-pub:NeurIPS:2026-->\r\n<p class=\"news_conf\">Conference on Neural Information Processing Systems</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users</span><span class=\"np_authors\">Hyeongjun Yun, Taesan Kim, Dongjoon Hong, Junui Hong, Jihoon Oh, Kijung Park, MinCheol Cho, Kihyuk Song, Jaegul Choo, Chung Park</span></li>\r\n<li><span class=\"np_title\">Probability-Conserving Flow Guidance</span><span class=\"np_authors\">Parsa Esmati, Junha Hyung, Amirhossein Dadashzadeh, Jaegul Choo, Majid Mirmehdi</span></li>\r\n</ul>"
+
+- id: 97
+  title: 3 papers accepted to CoRL 2026
+  date: '2026-09-07'
+  content: "<!--auto-pub:CoRL:2026-->\r\n<p class=\"news_conf\">Conference on Robot Learning</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">Procedural Memory for Proactive Robot Assistance</span><span class=\"np_authors\">Dohyun Lee*, Minho Park*, Jeonghoon Park, Dongyoon Hwang, Junha Hyung, Sungwon Hwang, Byungkun Lee, Jaegul Choo</span></li>\r\n<li><span class=\"np_title\">Object-Centric Residual RL for Zero-Shot Sim-to-Real VLA Enhancement</span><span class=\"np_authors\">Kinam Kim, Namiko Saito, Heecheol Kim, Katsushi Ikeuchi, Jaegul Choo, Yasuyuki Matsushita</span></li>\r\n<li><span class=\"np_title\">PHUMA: Physically Reliable Humanoid Locomotion Dataset</span><span class=\"np_authors\">Kyungmin Lee, Sibeen Kim, Youngdo Lee, Minho Park, Hyunseung Kim, Dongyoon Hwang, Donghu Kim, Hojoon Lee, Jaegul Choo</span></li>\r\n</ul>"
+
+- id: 96
+  title: 1 paper accepted to CIKM 2026
+  date: '2026-08-24'
+  content: "<!--auto-pub:CIKM:2026-->\r\n<p class=\"news_conf\">ACM International Conference on Information and Knowledge Management</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">A Dual-Expert Strategy Integrating LLMs to Mitigate Negative Transfer in Cross-Domain Sequential Recommendation</span><span class=\"np_authors\">Hyeongjun Yun, Kihyuk Song, Jaegul Choo, and Chung Park</span></li>\r\n</ul>"
+
+- id: 95
+  title: 3 papers accepted to EMNLP 2026
+  date: '2026-08-24'
+  content: "<!--auto-pub:EMNLP:2026-->\r\n<p class=\"news_conf\">Conference on Empirical Methods in Natural Language Processing</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">From Unverifiable Domain Text to Cross-Lingual RLVR via Code-Switched Task Synthesis</span><span class=\"np_authors\">Cheonbok Park, Jihwan Kim, Shinyoung Joo, Joosung Lee, Hwiyeol Jo, Jeonghoon Kim, and Jaegul Choo</span></li>\r\n<li><span class=\"np_title\">Unveiling Sentiment Representations in Code-LLMs</span><span class=\"np_authors\">Yongyi Ji, Fuxiang Chen, Jaegul Choo, seung-won hwang, and Lu Liu</span></li>\r\n<li><span class=\"np_title\">Membrane: A Self-Evolving Contrastive Safety Memory for LLM Agent Defense</span><span class=\"np_authors\">Minseok Choi, Seungbin Yang, Dongjin Kim, Subin Kim, Jungmin Son, Yunseung Lee, Jaegul Choo, and Youngjun Kwak</span></li>\r\n</ul>"
+
+- id: 94
+  title: 1 paper accepted to KDD 2026
+  date: '2026-07-24'
+  content: "<!--auto-pub:KDD:2026-->\r\n<p class=\"news_conf\">ACM SIGKDD International Conference on Knowledge Discovery and Data Mining</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">Data-driven Plasma Equilibrium Forecasting in Magnetic Fusion Tokamak</span><span class=\"np_authors\">Youngwoo Cho, Semin Joung, Jaemin Seo, Young-chul Ghim, and Jaegul Choo</span></li>\r\n</ul>"
+
+- id: 93
+  title: 1 paper accepted to ICML 2026
+  date: '2026-07-22'
+  content: "<!--auto-pub:ICML:2026-->\r\n<p class=\"news_conf\">International Conference on Machine Learning</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">Position: Significant impact of numerical precision in scientific machine learning</span><span class=\"np_authors\">Youngwoo Cho*, Jaekak Yoo*, Soyoung Yang, Dong-Joon Yi, Seung Mi Lee, Mun Seok Jeong, Jaegul Choo</span></li>\r\n</ul>"
+
+- id: 92
+  image: article_092.png
+  title: FlashSAC wins Best Paper Award at RSS 2026!
+  date: '2026-07-22'
+  content: '<p class="font-claude-response-body break-words whitespace-normal" dir="ltr">Our paper FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control (Kim et al.) has been accepted to Robotics: Science and Systems (RSS) 2026 (29.7% acceptance rate) and has won the Best Paper Award!</p>'
+
+- id: 91
+  title: 1 paper accepted to COLM 2026
+  date: '2026-07-21'
+  content: "<!--auto-pub:COLM:2026-->\r\n<p class=\"news_conf\">Conference on Language Modeling</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">Learning to See What You Need: Gaze Attention for Multimodal Large Language Models</span><span class=\"np_authors\">Junha Song, Byeongho Heo, Geonmo Gu, Jaegul Choo, Dongyoon Han, Sangdoo Yun</span></li>\r\n</ul>"
+
+- id: 90
+  title: 1 paper accepted to RSS 2026
+  date: '2026-04-27'
+  content: "<!--auto-pub:RSS:2026-->\r\n<p class=\"news_conf\">Robotics Science and Systems</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control</span><span class=\"np_authors\">Donghu Kim, Youngdo Lee, Minho Park, Kinam Kim, Takuma Seno, I Made Aswin Nahrendra, Sehee Min, Daniel Palenicek, Florian Vogt, Danica Kragic, Jan Peters, Jaegul Choo, Hojoon Lee</span></li>\r\n</ul>"
+
+- id: 89
+  title: 1 paper accepted to RLC 2026
+  date: '2026-05-08'
+  content: "<!--auto-pub:RLC:2026-->\r\n<p class=\"news_conf\">Reinforcement Learning Conference</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">V-Simba: Unleashing the Architectural Potential of RL in Visual Continuous Control</span><span class=\"np_authors\">Donghu Kim, Youngdo Lee, Hojoon Lee, Johan Obando-Ceron, Byungkun Lee, Aaron Courville, Pablo Samuel Castro, Jaegul Choo, and Clare Lyle</span></li>\r\n</ul>"
+
+- id: 88
+  title: 1 paper accepted to LREC 2026
+  date: '2026-02-13'
+  content: "<!--auto-pub:LREC:2026-->\r\n<p class=\"news_conf\">Language Resources and Evaluation Conference</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">BankMathBench: A Benchmark for Numerical Reasoning in Banking Scenarios</span><span class=\"np_authors\">Yunseung Lee, Subin Kim, Youngjun Kwak, and Jaegul Choo</span></li>\r\n</ul>"
+
+- id: 87
+  title: 1 paper accepted to InterSpeech 2026
+  date: '2026-06-05'
+  content: "<!--auto-pub:InterSpeech:2026-->\r\n<p class=\"news_conf\">Conference of the International Speech Communication Association</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">SLICE: Speech Enhancement via Layer-wise Injection of Conditioning Embeddings</span><span class=\"np_authors\">Seokhoon Moon, Kyudan Jung, and Jaegul Choo</span></li>\r\n</ul>"
+
+- id: 86
+  title: 1 paper accepted to IROS 2026
+  date: '2026-06-16'
+  content: "<!--auto-pub:IROS:2026-->\r\n<p class=\"news_conf\">IEEE/RSJ International Conference on Intelligent Robots and Systems</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance</span><span class=\"np_authors\">Dongyoon Hwang*, Byungkun Lee*, Dongjin Kim*, Hyojin Jang, Hoiyeong Jin, Jueun Mun, Minho Park, Hojoon Lee, Hyunseung Kim, Jaegul Choo</span></li>\r\n</ul>"
+
+- id: 85
+  title: 1 paper accepted to IJCAI 2026
+  date: '2026-05-20'
+  content: "<!--auto-pub:IJCAI:2026-->\r\n<p class=\"news_conf\">International Joint Conference on Artificial Intelligence</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">Accelerating Masked Diffusion Large Language Models: A Survey of Efficient Inference Techniques</span><span class=\"np_authors\">Daehoon Gwak, Minhyung Lee, Junwoo Park, and Jaegul Choo</span></li>\r\n</ul>"
+
+- id: 84
+  title: 1 paper accepted to ICRA 2026
+  date: '2026-01-31'
+  content: "<!--auto-pub:ICRA:2026-->\r\n<p class=\"news_conf\">IEEE International Conference on Robotics &amp; Automation</p>\r\n<ul class=\"news_papers\">\r\n<li><span class=\"np_title\">ACG: Action Coherence Guidance for Flow-Based Vision-Language-Action Models</span><span class=\"np_authors\">Minho Park*, Kinam Kim*, Junha Hyung, Hyojin Jang, Hoiyeong Jin, Jooyeol Yun, Hojoon Lee, Jaegul Choo</span></li>\r\n</ul>"
+
+- id: 83
+  title: 5 papers accepted to ICLR 2026
+  date: '2026-01-22'
+  content: '<!--auto-pub:ICLR:2026--><p class="news_conf">International Conference on Learning Representations</p><ul class="news_papers"><li><span class="np_title">RL makes MLLMs see better than SFT</span><span class="np_authors">Junha Song, Sangdoo Yun, Dongyoon Han, Jaegul Choo, Byeongho Heo</span></li><li><span class="np_title">ExpGuard: LLM Content Moderation in Specialized Domains</span><span class="np_authors">Minseok Choi*, Dongjin Kim*, Seungbin Yang*, Subin Kim, Youngjun Kwak, Juyoung Oh, Jaegul Choo, Jungmin Son</span></li><li><span class="np_title">LiveWeb-IE: A Benchmark For Online Web Information Extraction</span><span class="np_authors">Seungbin Yang*, Jihwan Kim*, Jaemin Choi, Dongjin Kim, Soyoung Yang, ChaeHun Park, Jaegul Choo</span></li><li><span class="np_title">Robust and Interpretable Adaptation of Equivariant Materials Foundation Models via Sparsity-promoting Fine-tuning</span><span class="np_authors">Youngwoo Cho*, Seunghoon Yi*, Wooil Yang, Sungmo Kang, Young-woo
+    Son, Jaegul Choo, Joonseok Lee, Soo Kyung Kim, Hongkee Yoon</span></li><li><span class="np_title">More Than What Was Chosen: LLM-based Explainable Recommendation Beyond Noisy User Preferences</span><span class="np_authors">Chung Park, Hyeongjun Yun, Taesan Kim, Junui Hong, Dongjoon Hong, Mira Myong, Jihoon Oh, MinCheol Cho, Kijung Park, Min sung Choi, Jihwan Seok, Jaegul Choo</span></li></ul>'
+
+- id: 82
+  title: 4 papers accepted to ECCV 2026
+  date: '2026-06-17'
+  content: '<!--auto-pub:ECCV:2026--><p class="news_conf">European Conference on Computer Vision</p><ul class="news_papers"><li><span class="np_title">Denoised Variance-Based Pruning with Optimal Brain Bias Compensation</span><span class="np_authors">Geon Tack Lee, Jaegul Choo, and Kang Eun Jeon</span></li><li><span class="np_title">InsertAnywhere: Geometrically Grounded and Optics-Aware Video Object Insertion</span><span class="np_authors">Hoiyeong Jin, Hyojin Jang, Junha Hyung, Jeongho Kim, Kinam Kim, Dongjin Kim, Huijin choi, Hyeonji Kim, and Jaegul Choo</span></li><li><span class="np_title">Infinite-Homography as Robust Conditioning for Camera-Controlled Video Generation</span><span class="np_authors">Min-Jung Kim, Jeongho Kim, Hoiyeong Jin, Junha Hyung, and Jaegul Choo</span></li><li><span class="np_title">ReDesign: Recovering Editable Design Structures from Raster Images via Agentic Decomposition</span><span class="np_authors">Jooyeol Yun, Jintae Park, Hyesu Lim, Junha Hyung, Hyungjin
+    Chung, and Jaegul Choo</span></li></ul>'
+
+- id: 81
+  title: 8 papers accepted to CVPR 2026
+  date: '2026-02-23'
+  content: '<!--auto-pub:CVPR:2026--><p class="news_conf">IEEE International Conference on Computer Vision and Pattern Recognition</p><ul class="news_papers"><li><span class="np_title">MM-SeR: Multimodal Self-Refinement for Lightweight Image Captioning</span><span class="np_authors">Junha Song, Yongsik Jo, So Yeon Min, Quanting Xie, Taehwan Kim, Yonatan Bisk, Jaegul Choo</span></li><li><span class="np_title">CA-LoRA: Concept-Aware LoRA for Domain-Aligned Segmentation Dataset Generation</span><span class="np_authors">Minho Park, Sunghyun Park, Jungsoo Lee, Hyojin Park, Kyuwoong Hwang, Fatih Porikli, Jaegul Choo, Sungha Choi</span></li><li><span class="np_title">OPRO: Orthogonal Panel-Relative Operators for Panel-Aware In-Context Image Generation</span><span class="np_authors">Sanghyeon Lee, Minwoo Lee, Euijin Shin, Kangyeol Kim, Seunghwan Choi, Jaegul Choo</span></li><li><span class="np_title">Memory-Efficient Fine-Tuning Diffusion Transformer via Dynamic Patch Sampling and Block Skipping</span><span
+    class="np_authors">Sunghyun Park, Jeongho Kim, Hyoungwoo Park, Debasmit Das, Sungrack Yun, Munawar Hayat, Jaegul Choo, Fatih Porikli, Seokeon Choi</span></li><li><span class="np_title">Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure</span><span class="np_authors">Jooyeol Yun, Jaegul Choo</span></li><li><span class="np_title">EgoX: Egocentric Video Generation from a Single Exocentric Video</span><span class="np_authors">Taewoong Kang*, Kinam Kim*, Dohyeon Kim*, Minho Park, Junha Hyung, Jaegul Choo</span></li><li><span class="np_title">AHS: Adaptive Head Synthesis via Synthetic Data Augmentations</span><span class="np_authors">Taewoong Kang*, Hyojin Jang*, Sohyun Jeong*, Seunggi Moon, Gihwi Kim, Hoon Jin Jung, Jaegul Choo</span></li><li><span class="np_title">Selectively Extracting and Injecting Visual Attributes into Text-to-Image Models</span><span class="np_authors">Seunghwan Choi, Jooyeol Yun, Youngdo Lee, Jaegul Choo</span></li></ul>'
+
+- id: 80
+  title: 3 papers accepted to ACL 2026
+  date: '2026-04-04'
+  content: '<!--auto-pub:ACL:2026--><p class="news_conf">Annual Meeting of the Association for Computational Linguistics</p><ul class="news_papers"><li><span class="np_title">Talk to Your Slides: High-Efficiency Slide Editing via Language-Driven Structured Data Manipulation</span><span class="np_authors">Kyudan Jung, Hojun Cho, Jooyeol Yun, Soyoung Yang, Jaehyeok Jang, Jaegul Choo</span></li><li><span class="np_title">Retrieve Only Relevant Tables Whether Few or Many: Adaptive Table Retrieval Method </span><span class="np_authors">Taehee Kim*, Seungbin Yang*, Jihwan Kim, Jaegul Choo</span></li><li><span class="np_title">Sommelier: Scalable Open Multi-turn Audio Pre-processing for Full-duplex Speech Language Models</span><span class="np_authors">Kyudan Jung, Jihwan Kim, Soyoon Kim, Jeonghoon Kim, Jaegul Choo, and Cheonbok Park</span></li></ul>'
+
+- id: 79
+  title: 2 papers accepted to AAAI 2026
+  date: '2025-11-08'
+  content: '<!--auto-pub:AAAI:2026--><p class="news_conf">AAAI Conference on Artificial Intelligence</p><ul class="news_papers"><li><span class="np_title">Think Wise, Collaborate Effectively: A Rationale-Aware LLM-Based Recommender with Reinforcement Learning from Collaborative Signals</span><span class="np_authors">Chung Park, Taesan Kim, Hyeongjun Yun, Dongjoon Hong, Junui Hong, Kijung Park, MinCheol Cho, Min sung Choi, Jihwan Seok, and Jaegul Choo</span></li><li><span class="np_title">SphereDiff: Tuning-free 360° Static and Live Wallpaper Generation via Spherical Latent Representation</span><span class="np_authors">Minho Park, Taewoong Kang, Jooyeol Yun, Sungwon Hwang, and Jaegul Choo</span></li></ul>'
+
+- id: 78
+  title: 1 paper accepted to 3DV 2026
+  date: '2025-11-05'
+  content: '<!--auto-pub:3DV:2026--><p class="news_conf">International Conference on 3D Vision</p><ul class="news_papers"><li><span class="np_title">TexAvatars : Hybrid Texel-3D Representations for Stable Rigging of Photorealistic Gaussian Head Avatars</span><span class="np_authors">Jaeseong Lee*, Junyeong Ahn*, Taewoong Kang, Jaegul Choo</span></li></ul>'
+
+- id: 77
+  image: article_077.jpeg
+  title: 🎉 Our EgoX research featured in national media
+  date: '2026-02-24'
+  content: "<p data-start=\"163\" data-end=\"340\">Our lab&rsquo;s work on <strong data-start=\"181\" data-end=\"189\">EgoX</strong>, an AI model that converts ordinary third-person videos into realistic first-person perspective views, has been featured in major Korean news outlets.</p>\r\n<p data-start=\"342\" data-end=\"539\">The articles highlight how EgoX can generate immersive 1st-person scenes without action cams or wearable devices, enabling new possibilities in AR/VR, robotics, sports, and immersive media.</p>\r\n<p data-start=\"541\" data-end=\"564\">\U0001F517 <strong data-start=\"544\" data-end=\"562\">Media Coverage</strong></p>\r\n<ul data-start=\"565\" data-end=\"659\">\r\n<li data-start=\"565\" data-end=\"617\">\r\n<p data-start=\"567\" data-end=\"617\"><a href=\"https://v.daum.net/v/20260223082127477\">Herald Economy</a>: &ldquo;고가 액션캠 없이도&hellip; 일반영상 &rarr; 1인칭 영상시점 전환&rdquo;</p>\r\n</li>\r\n<li data-start=\"618\" data-end=\"659\">\r\n<p data-start=\"620\" data-end=\"659\"\
+    ><a href=\"https://www.youtube.com/watch?si=8ranDzw18yLc6_D8&amp;v=9mKJTiNOCcw&amp;feature=youtu.be\">YouTube news</a> feature on EgoX technology</p>\r\n</li>\r\n</ul>"
+
+- id: 75
+  title: A paper accepted to ICASSP 2024
+  date: '2023-12-13'
+  content: <p class="news_conf">IEEE International Conference on Acoustics, Speech and Signal Processing</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2310.10073" target="_blank" rel="noopener">Expression Domain Translation Network for Cross-domain Head Reenactment</a></span><span class="np_authors">Kang et al.</span></li></ul>
+
+- id: 74
+  title: Three papers accepted to AAAI 2024
+  date: '2023-12-09'
+  content: '<p class="news_conf">AAAI Conference on Artificial Intelligence</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2309.06895" target="_blank" rel="noopener">MagiCapture: High-Resolution Multi-Concept Portrait Customization</a></span><span class="np_authors">Hyung et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2312.15449" target="_blank" rel="noopener">iDet3D: Towards Efficient Interactive Object Detection for LiDAR Point Clouds</a></span><span class="np_authors">Choi et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2312.11976" target="_blank" rel="noopener">When Model Meets New Normals: Test-time Adaptation for Unsupervised Time-series Anomaly Detection</a></span><span class="np_authors">Kim et al.</span></li></ul>'
+
+- id: 73
+  title: Two papers accepted to WACV 2024
+  date: '2023-10-20'
+  content: '<p class="news_conf">Winter Conference on Applications of Computer Vision</p><ul class="news_papers"><li><span class="np_title"><a href="https://openaccess.thecvf.com/content/WACV2024/papers/Kim_LensNeRF_Rethinking_Volume_Rendering_Based_on_Thin-Lens_Camera_Model_WACV_2024_paper.pdf">LensNeRF: Rethinking Volume Rendering based on Thin-Lens Camera Model</a></span><span class="np_authors">Kim et al.</span></li><li><span class="np_title"><a href="https://openaccess.thecvf.com/content/WACV2024/papers/Cho_Slice_and_Conquer_A_Planar-to-3D_Framework_for_Efficient_Interactive_Segmentation_WACV_2024_paper.pdf" target="_blank" rel="noopener">Slice and Conquer: A Planar-to-3D Framework for Efficient Interactive Segmentation of Volumetric Images</a></span><span class="np_authors">Cho et al.</span></li></ul>'
+
+- id: 72
+  title: Three papers accepted to Findings of EMNLP 2023
+  date: '2023-10-06'
+  content: '<p class="news_conf">Conference on Empirical Methods in Natural Language Processing</p><ul class="news_papers"><li><span class="np_title"><a href="https://aclanthology.org/2023.findings-emnlp.199/" target="_blank" rel="noopener">SimCKP: Simple Contrastive Learning of Keyphrase Representations</a></span><span class="np_authors">Choi et al.</span></li><li><span class="np_title"><a href="https://aclanthology.org/2023.findings-emnlp.863/" target="_blank" rel="noopener">AniEE: A Dataset of Animal Experimental Literature for Event Extraction</a></span><span class="np_authors">Kim et al.</span></li><li><span class="np_title"><a href="https://aclanthology.org/2023.findings-emnlp.494/" target="_blank" rel="noopener">Towards Formality-Aware Neural Machine Translation by Leveraging Context Information</a></span><span class="np_authors">Kim et al.</span></li></ul>'
+
+- id: 71
+  title: Two papers accepted to NeurIPS 2023
+  date: '2023-09-22'
+  content: '<p class="news_conf">Conference on Neural Information Processing Systems</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2310.20178v2" target="_blank" rel="noopener">Learning to Discover Skills through Guidance</a></span><span class="np_authors">Kim et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2306.10711" target="_blank" rel="noopener">PLASTIC: Improving Input and Label Plasticity for Sample Efficient Reinforcement Learning</a></span><span class="np_authors">Lee et al.</span></li></ul>'
+
+- id: 70
+  title: Two papers accepted to Findings of IJCNLP-AACL 2023
+  date: '2023-09-04'
+  content: '<p class="news_conf">International Joint Conference on Natural Language Processing and the Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2309.13869" target="_blank" rel="noopener">PRiSM: Enhancing Low-Resource Document-Level Relation Extraction with Relation-Aware Score Calibration</a></span><span class="np_authors">Choi et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2309.12619" target="_blank" rel="noopener">Learning to Diversify Neural Text Generation via Degenerative Model</a></span><span class="np_authors">Hong et al.</span></li></ul>'
+
+- id: 69
+  title: A paper accepted to SIGSPATIAL 2023
+  date: '2023-09-08'
+  content: '<p class="news_conf">ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2312.04594" target="_blank" rel="noopener">FedGeo: Privacy-Preserving User Next Location Prediction with Federated Learning</a></span></li></ul>'
+
+- id: 68
+  title: Two papers accepted to CIKM 2023
+  date: '2023-08-04'
+  content: '<p class="news_conf">ACM International Conference on Information and Knowledge Management</p><ul class="news_papers"><li><span class="np_title"><a href="https://dl.acm.org/doi/10.1145/3583780.3615168" target="_blank" rel="noopener"> ST-RAP: A Spatio-Temporal Framework for Real Estate Appraisal</a></span><span class="np_authors">Lee et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2311.13188" target="_blank" rel="noopener">Cracking the Code of Negative Transfer: A Cooperative Game Theoretic Approach for Cross-Domain Sequential Recommendation</a></span><span class="np_authors">Park et al.</span></li></ul>'
+
+- id: 67
+  title: Seven papers accepted to ICCV 2023
+  date: '2023-07-13'
+  content: '<p class="news_conf">International Conference on Computer Vision</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2308.08011" target="_blank" rel="noopener">Shortcut-V2V: Compression Framework for Video-to-Video Translation based on Temporal Redundancy Reduction</a></span><span class="np_authors">Chung et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2308.08157" target="_blank" rel="noopener">Learning to Generate Semantic Layouts for Higher Text-Image Correspondence in Text-to-Image Synthesis</a></span><span class="np_authors">Park et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2308.06879" target="_blank" rel="noopener">Towards Open-Set Test-Time Adaptation Utilizing the Wisdom of Crowds in Entropy Minimization</a></span><span class="np_authors">Lee et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2308.08810" target="_blank" rel="noopener">Label Shift Adapter
+    for Test-Time Adaptation under Covariate and Label Shifts</a></span><span class="np_authors">Park et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2307.11418" target="_blank" rel="noopener">FaceCLIPNeRF: Text-driven 3D Face Manipulation using Deformable Neural Radiance Fields</a></span><span class="np_authors">Hwang et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2206.00205" target="_blank" rel="noopener">CAFA: Class-aware Feature Alignment for Test-time Adaptation</a></span><span class="np_authors">Jung et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2309.10388" target="_blank" rel="noopener">3D-Aware Generative Model for Improved Side-View Image Synthesis</a></span><span class="np_authors">Jo et al.</span></li></ul>'
+
+- id: 66
+  title: A paper accepted to UAI 2023
+  date: '2023-05-08'
+  content: <p class="news_conf">Conference on Uncertainty in Artificial Intelligence</p><ul class="news_papers"><li><span class="np_title"><a href="https://proceedings.mlr.press/v216/yi23a.html" target="_blank" rel="noopener">Towards Physically Reliable Molecular Representation Learning</a></span><span class="np_authors">Yi et al.</span></li></ul>
+
+- id: 65
+  title: Two papers accepted to ECML/PKDD 2023
+  date: '2023-06-05'
+  content: <p class="news_conf">European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2310.01252" target="_blank" rel="noopener">Pre-training Contextual Location Embeddings in Personal Trajectories via Efficient Hierarchical Location Representations</a></span><span class="np_authors">Park et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2302.13563" target="_blank" rel="noopener">Deep Imbalanced Time-series Forecasting via Local Discrepancy Density</a></span><span class="np_authors">Park et al.</span></li></ul>
+
+- id: 64
+  title: A paper accepted to ACL 2023 and two papers accepted to Findings of ACL 2023
+  date: '2023-05-01'
+  content: '<ul class="news_papers"><li><span class="np_title"><a href="https://aclanthology.org/2023.acl-long.180/" target="_blank" rel="noopener">HistRED: A Historical Document-Level Relation Extraction Dataset</a></span><span class="np_authors">Yang et al.</span></li><li><span class="np_title"><a href="https://aclanthology.org/2023.findings-acl.298/" target="_blank" rel="noopener">Towards Accurate Translation via Semantically Appropriate Application of Lexical Constraints</a></span><span class="np_authors">Baek et al.</span></li><li><span class="np_title"><a href="https://aclanthology.org/2023.findings-acl.896/" target="_blank" rel="noopener">DEnsity: Open-domain Dialogue Evaluation Metric using Density Estimation</a></span><span class="np_authors">Park et al.</span></li></ul>'
+
+- id: 63
+  title: A paper accepted to ICML 2023
+  date: '2023-04-24'
+  content: <p class="news_conf">International Conference on Machine Learning</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2306.05637" target="_blank" rel="noopener">On the Importance of Feature Decorrelation for Unsupervised Representation Learning in Reinforcement Learning</a></span><span class="np_authors">Lee et al.</span></li></ul>
+
+- id: 62
+  title: A paper accepted to ICASSP 2023
+  date: '2023-02-15'
+  content: <p class="news_conf">IEEE International Conference on Acoustics, Speech and Signal Processing</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2303.05297" target="_blank" rel="noopener">Perspective Projection-Based 3D CT Reconstruction from Biplanar X-rays</a></span><span class="np_authors">Kyung et al.</span></li><li><span class="np_title"><a href="https://2023.ieeeicassp.org/best-paper-awards/" target="_blank" rel="noopener">Best Student Paper Award</a></span></li></ul>
+
+- id: 61
+  title: A paper accepted to CVPR 2023
+  date: '2023-02-27'
+  content: <p class="news_conf">IEEE International Conference on Computer Vision and Pattern Recognition</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2306.12570" target="_blank" rel="noopener">Local 3D Editing via 3D Distillation of CLIP Knowledge</a></span><span class="np_authors">Hyung et al.</span></li></ul>
+
+- id: 60
+  title: A paper accepted to Findings of EACL 2023
+  date: '2023-01-20'
+  content: '<p class="news_conf">Conference of the European Chapter of the Association for Computational Linguistics</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2209.10139" target="_blank" rel="noopener">PePe: Personalized Post-editing Model Utilizing User-generated Post-edits</a></span><span class="np_authors">Lee et al.</span></li></ul>'
+
+- id: 59
+  title: A paper accepted to ICLR 2023
+  date: '2023-01-21'
+  content: '<p class="news_conf">International Conference on Learning Representations</p><ul class="news_papers"><li><span class="np_title"><a href="https://openreview.net/forum?id=EQfeudmWLQ" target="_blank" rel="noopener">TTN: A Domain-Shift Aware Batch Normalization in Test-Time Adaptation</a></span><span class="np_authors">Lim et al.</span></li></ul>'
+
+- id: 58
+  title: A paper accepted to AAAI 2023
+  date: '2022-11-18'
+  content: <p class="news_conf">AAAI Conference on Artificial Intelligence</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2205.14594" target="_blank" rel="noopener">Revisiting the Importance of Amplifying Bias for Debiasing</a></span><span class="np_authors">Lee et al.</span></li></ul>
+
+- id: 57
+  title: Four papers accepted to WACV 2023
+  date: '2022-10-10'
+  content: '<p class="news_conf">Winter Conference on Applications of Computer Vision</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2207.06831" target="_blank" rel="noopener">iColoriT: Towards Propagating Local Hint to the Right Region in Interactive Colorization by Leveraging Vision Transformer</a></span><span class="np_authors">Lee et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2112.03517" target="_blank" rel="noopener">CG-NeRF: Conditional Generative Neural Radiance Fields for 3D-aware Image Synthesis</a></span><span class="np_authors">Jo et al.</span></li><li><span class="np_title">Training Auxiliary Prototypical Classifiers for Explainable Anomaly Detection in Medical Image Segmentation</span><span class="np_authors">Cho et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2210.14270" target="_blank" rel="noopener">Guiding Users to Where to Give Color Hints for Efficient Interactive Sketch Colorization
+    via Unsupervised Region Prioritization</a></span><span class="np_authors">Cho et al.</span></li></ul>'
+
+- id: 56
+  title: Two papers accepted to EMNLP 2022
+  date: '2022-10-06'
+  content: '<p class="news_conf">Conference on Empirical Methods in Natural Language Processing</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2210.17238" target="_blank" rel="noopener">PNEG: Prompt-based Negative Response Generation for Dialogue Response Selection Task</a></span><span class="np_authors">Lee et al.</span></li><li><span class="np_title"><a href="https://openreview.net/forum?id=rqONayCTQKl" target="_blank" rel="noopener">Rethinking Style Transformer by Energy-based Interpretation: Adversarial Unsupervised Style Transfer using Pretrained Model</a></span><span class="np_authors">Cho et al.</span></li></ul>'
+
+- id: 55
+  title: Two papers accepted to NeurIPS 2022 and a paper to Datasets and Benchmarks Track
+  date: '2022-09-14'
+  content: '<ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2206.05764" target="_blank" rel="noopener">Mining Multi-Label Samples from Single Positive Labels</a></span><span class="np_authors">Cho et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2210.14303" target="_blank" rel="noopener">WaveBound: Dynamic Error Bounds for Stable Time Series Forecasting</a></span><span class="np_authors">Cho et al.</span></li><li><span class="np_title"><a href="https://openreview.net/forum?id=9K-8l0WgSK3&amp;referrer=%5Bthe%20profile%20of%20Honglak%20Lee%5D(%2Fprofile%3Fid%3D~Honglak_Lee2)" target="_blank" rel="noopener">CEDe: A collection of expert-curated datasets with atom-level entity annotations for Optical Chemical Structure Recognition</a></span><span class="np_authors">Hormazabal et al.</span></li></ul>'
+
+- id: 54
+  title: A paper accepted to COLING 2022
+  date: '2022-08-15'
+  content: <p class="news_conf">International Conference on Computational Linguistics</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2208.13376" target="_blank" rel="noopener">Reweighting Strategy based on Synthetic Data Identification for Sentence Similarity</a></span><span class="np_authors">Kim et al.</span></li></ul>
+
+- id: 53
+  title: Best Paper Award received at KAIA Summer Conference 2022
+  date: '2022-08-02'
+  content: '<p><span data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Sunghyun wins the Best Paper Award for his paper AnimeCeleb: Large-Scale Animation CelebHeads Dataset for Head Reenactment (Kim, Park, &amp; Lee et al.) at KAIA Summer Conference 2022.&quot;}" data-sheets-userformat="{&quot;2&quot;:15169,&quot;3&quot;:{&quot;1&quot;:0},&quot;9&quot;:0,&quot;11&quot;:4,&quot;12&quot;:0,&quot;14&quot;:{&quot;1&quot;:2,&quot;2&quot;:0},&quot;15&quot;:&quot;Arial&quot;,&quot;16&quot;:12}">Sunghyun wins the Best Paper Award for his paper <a href="https://arxiv.org/abs/2209.05406" target="_blank" rel="noopener">AnimeCeleb: Large-Scale Animation CelebHeads Dataset for Head Reenactment</a> (Kim et al.) at <a href="http://aiassociation.kr/Conference/ConferenceView.asp?AC=0&amp;CODE=CC20220601&amp;CpPage=160#CONF" target="_blank" rel="noopener">KAIA Summer Conference 2022</a>.</span></p>'
+
+- id: 52
+  title: A paper accepted to CIKM 2022
+  date: '2022-08-01'
+  content: <p class="news_conf">ACM International Conference on Information and Knowledge Management</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2209.05406" target="_blank" rel="noopener">Residual Correction in Real-Time Traffic Forecasting</a></span><span class="np_authors">Kim et al.</span></li></ul>
+
+- id: 51
+  title: Best Short Paper Honorable Mention Award received at SIGIR 2022
+  date: '2022-07-15'
+  content: <p><span data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Hojoon wins the Best Short Paper Honorable Mention Award for his paper Towards Validating Long-Term User Feedbacks in Interactive Recommendation Systems (Lee et al.) at SIGIR 2022.&quot;}" data-sheets-userformat="{&quot;2&quot;:15169,&quot;3&quot;:{&quot;1&quot;:0},&quot;9&quot;:0,&quot;11&quot;:4,&quot;12&quot;:0,&quot;14&quot;:{&quot;1&quot;:2,&quot;2&quot;:0},&quot;15&quot;:&quot;Arial&quot;,&quot;16&quot;:12}">Hojoon wins the <a href="https://sigir.org/sigir2022/program/best-paper-awards/" target="_blank" rel="noopener">Best Short Paper Honorable Mention Award</a> for his paper <a href="https://dl.acm.org/doi/abs/10.1145/3477495.3531869" target="_blank" rel="noopener">Towards Validating Long-Term User Feedbacks in Interactive Recommendation Systems</a> (Lee et al.) at <a href="https://sigir.org/sigir2022/" target="_blank" rel="noopener">SIGIR 2022</a>.</span></p>
+
+- id: 50
+  title: Four papers accepted to ECCV 2022
+  date: '2022-07-03'
+  content: '<p class="news_conf">European Conference on Computer Vision</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2207.10287" target="_blank" rel="noopener">Towards Accurate Open-Set Recognition via Background-Class Regularization</a></span><span class="np_authors">Cho &amp; Choo</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2206.14180" target="_blank" rel="noopener">High-Resolution Virtual Try-On with Misalignment and Occlusion-Handled Conditions</a></span><span class="np_authors">Lee et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2208.07765" target="_blank" rel="noopener">Style Your Hair: Latent Optimization for Pose-Invariant Hairstyle Transfer via Local-Style-Aware Hair Alignment</a></span><span class="np_authors">Kim et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2111.07640" target="_blank" rel="noopener">AnimeCeleb: Large-Scale Animation CelebHeads Dataset for
+    Head Reenactment</a></span><span class="np_authors">Kim et al.</span></li></ul>'
+
+- id: 49
+  title: A paper accepted to ACMMM 2022
+  date: '2022-06-29'
+  content: '<p class="news_conf">ACM International Conference on Multimedia</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2211.04753" target="_blank" rel="noopener">ReFu: Refine and Fuse the Unobserved View for Detail-Preserving Single-Image 3D Human Reconstruction</a></span><span class="np_authors">Shim et al.</span></li></ul>'
+
+- id: 48
+  title: A paper accepted to MICCAI 2022
+  date: '2022-06-02'
+  content: <p class="news_conf">International Conference on Medical Image Computing and Computer Assisted Intervention</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2209.07163" target="_blank" rel="noopener">Morphology-Aware Interactive Keypoint Estimation</a></span><span class="np_authors">Kim et al.</span></li></ul>
+
+- id: 47
+  title: A paper accepted to CoG 2022
+  date: '2022-04-30'
+  content: '<p class="news_conf">IEEE Conference on Games</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2210.05917" target="_blank" rel="noopener">Enemy Spotted: In-game Gun Sound Dataset for Gunshot Classification and Localization</a></span><span class="np_authors">Park et al.</span></li></ul>'
+
+- id: 46
+  title: A paper accepted to SIGIR 2022
+  date: '2022-03-31'
+  content: <p class="news_conf">International ACM SIGIR Conference on Research and Development in Information Retrieval</p><ul class="news_papers"><li><span class="np_title"><a href="https://dl.acm.org/doi/abs/10.1145/3477495.3531869" target="_blank" rel="noopener">Towards Validating Long-Term User Feedbacks in Interactive Recommendation Systems</a></span><span class="np_authors">Lee et al.</span></li></ul>
+
+- id: 45
+  title: A paper accepted to EuroVis 2022
+  date: '2022-03-26'
+  content: '<p class="news_conf">EG/VGTC Conference on Visualization</p><ul class="news_papers"><li><span class="np_title"><a href="https://research.ibm.com/publications/dash-visual-analytics-for-debiasing-image-classification-via-user-driven-synthetic-data-augmentation" target="_blank" rel="noopener">DASH: Visual Analytics for Debiasing Image Classification via User-Driven Synthetic Data Augmentation</a></span><span class="np_authors">Kwon et al.</span></li></ul>'
+
+- id: 44
+  title: Prof. Jaegul Choo becomes a tenured professor at KAIST
+  date: '2022-03-16'
+  content: <p><span data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Congratulations to Prof. Jaegul Choo for becoming a tenured professor for KAIST! We got together to celebrate him and listened to his heartfelt speech :)&quot;}" data-sheets-userformat="{&quot;2&quot;:15169,&quot;3&quot;:{&quot;1&quot;:0},&quot;9&quot;:0,&quot;11&quot;:4,&quot;12&quot;:0,&quot;14&quot;:{&quot;1&quot;:2,&quot;2&quot;:0},&quot;15&quot;:&quot;Arial&quot;,&quot;16&quot;:12}">Congratulations to Prof. Jaegul Choo for becoming a tenured professor at <a href="https://www.kaist.ac.kr/" target="_blank" rel="noopener">KAIST</a>! We got together to celebrate him and listened to his heartfelt speech :)</span></p>
+
+- id: 43
+  title: Letsur selected as one of the top 20 startups at Samsung's C-Lab Outside program
+  date: '2022-02-23'
+  content: <p><span data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Letsur, a startup led by Gyuhyeon, wins one of the top 20 spots for Samsung's C-Lab Outside program and receives various business supports from Samsung Research. Check out the news article.&quot;}" data-sheets-userformat="{&quot;2&quot;:15169,&quot;3&quot;:{&quot;1&quot;:0},&quot;9&quot;:0,&quot;11&quot;:4,&quot;12&quot;:0,&quot;14&quot;:{&quot;1&quot;:2,&quot;2&quot;:0},&quot;15&quot;:&quot;Arial&quot;,&quot;16&quot;:12}"><a href="https://letsur.ai/" target="_blank" rel="noopener">Letsur</a>, a startup led by Gyuhyeon, wins one of the top 20 spots for <a href="https://www.claboutside.com/" target="_blank" rel="noopener">Samsung's C-Lab Outside program</a> and receives various business supports from Samsung Research. Check out the <a href="https://www.aitimes.kr/news/articleView.html?idxno=24338" target="_blank" rel="noopener">news article</a>.</span></p>
+
+- id: 42
+  title: A paper accepted to ICLR 2022
+  date: '2022-01-24'
+  content: <p class="news_conf">International Conference on Learning Representations</p><ul class="news_papers"><li><span class="np_title"><a href="https://openreview.net/forum?id=cGDAkQo1C0p" target="_blank" rel="noopener">Reversible Instance Normalization for Accurate Time-Series Forecasting against Distribution Shift</a></span><span class="np_authors">Kim et al.</span></li></ul>
+
+- id: 41
+  title: A paper accepted to PAKDD 2022
+  date: '2022-01-15'
+  content: '<p class="news_conf">Pacific-Asia Conference on Knowledge Discovery and Data Mining</p><ul class="news_papers"><li><span class="np_title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-05933-9_28" target="_blank" rel="noopener">PASTA: Parallel Spatio-Temporal Attention with Spatial Auto-Correlation Gating for Fine-Grained Crowd Flows Prediction</a></span><span class="np_authors">Park et al.</span></li></ul>'
+
+- id: 40
+  title: A paper accepted to WWW 2022
+  date: '2022-01-13'
+  content: '<p class="news_conf">International World Wide Web Conference</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2204.12750" target="_blank" rel="noopener">DraftRec: Personalized Draft Recommendation for Victory in Multi-Player Online Battle Arena Games</a></span><span class="np_authors">Lee et al.</span></li></ul>'
+
+- id: 38
+  title: Two Best Poster Award received at the 2022 KAIST AI Workshop
+  date: '2022-01-11'
+  content: '<p><span data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Hyesu, Jeonghoon, and Sanghyeon win the Best Poster Award for their papers AVoCaDo: Strategy for Adapting Vocabulary to Downstream Domain (Hong, Kim, &amp; Lim et al.) and Deep Edge-Aware Interactive Colorization against Color-Bleeding Effects (Kim, Lee, &amp; Park et al.) at the 2022 KAIST AI Workshop!&quot;}" data-sheets-userformat="{&quot;2&quot;:15297,&quot;3&quot;:{&quot;1&quot;:0},&quot;9&quot;:0,&quot;10&quot;:2,&quot;11&quot;:4,&quot;12&quot;:0,&quot;14&quot;:{&quot;1&quot;:2,&quot;2&quot;:0},&quot;15&quot;:&quot;Arial&quot;,&quot;16&quot;:12}">Hyesu, Jeonghoon, and Sanghyeon win the Best Poster Award for their papers <a href="https://arxiv.org/abs/2110.13434" target="_blank" rel="noopener">AVoCaDo: Strategy for Adapting Vocabulary to Downstream Domain</a> (Hong et al.) and <a href="https://arxiv.org/abs/2107.01619" target="_blank" rel="noopener">Deep Edge-Aware Interactive Colorization against Color-Bleeding
+    Effects</a> (Kim et al.) at the 2022 KAIST AI Workshop!</span></p>'
+
+- id: 37
+  title: Three papers accepted to BMVC 2021
+  date: '2021-10-15'
+  content: '<p class="news_conf">British Machine Vision Conference</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2112.10960" target="_blank" rel="noopener">Continuous-Time Video Generation via Learning Motion Dynamics with Neural ODE</a></span><span class="np_authors">Kim et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2110.11630" target="_blank" rel="noopener">Improving Face Recognition with Large Age Gaps by Learning to Distinguish Children</a></span><span class="np_authors">Lee et al.</span></li><li><span class="np_title"><a href="https://www.bmvc2021-virtualconference.com/assets/papers/0579.pdf" target="_blank" rel="noopener">HairFIT: Pose-Invariant Hairstyle Transfer via Flow-based Hair Alignment and Semantic-Region-Aware Inpainting</a></span><span class="np_authors">Chung et al.</span></li></ul>'
+
+- id: 36
+  title: A paper accepted to NeurIPS 2021
+  date: '2021-09-28'
+  content: <p class="news_conf">Conference on Neural Information Processing Systems</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2107.01372" target="_blank" rel="noopener">Learning Debiased Representation via Disentangled Feature Augmentation</a></span><span class="np_authors">Lee et al.</span></li></ul>
+
+- id: 35
+  title: A paper accepted to ACML 2021
+  date: '2021-09-17'
+  content: <p class="news_conf">Asian Conference on Machine Learning</p><ul class="news_papers"><li><span class="np_title"><a href="https://proceedings.mlr.press/v157/kim21a.html" target="_blank" rel="noopener">Augmenting Imbalanced Time-series Data via Adversarial Perturbation in Latent Space</a></span><span class="np_authors">Kim et al.</span></li></ul>
+
+- id: 34
+  title: A paper accepted to EMNLP 2021 and a paper accepted to Findings of EMNLP 2021
+  date: '2021-08-25'
+  content: '<ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2110.13434" target="_blank" rel="noopener">AVoCaDo: Strategy for Adapting Vocabulary to Downstream Domain</a></span><span class="np_authors">Hong et al.</span></li><li><span class="np_title"><a href="https://aclanthology.org/2021.findings-emnlp.214/" target="_blank" rel="noopener">Novel Natural Language Summarization of Program Code via Leveraging Multiple Input Representations</a></span><span class="np_authors">Chen et al.</span></li></ul>'
+
+- id: 33
+  title: Three papers accepted to ICCV 2021
+  date: '2021-07-22'
+  content: '<p class="news_conf">International Conference on Computer Vision</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2108.10008" target="_blank" rel="noopener">BiaSwap: Removing Dataset Bias with Bias-Tailored Swapping Augmentation</a></span><span class="np_authors">Kim et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2107.01619" target="_blank" rel="noopener">Deep Edge-Aware Interactive Colorization against Color-Bleeding Effects</a></span><span class="np_authors">Kim et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2107.11264" target="_blank" rel="noopener">Standardized Max Logit: A Simple yet Effective Approach for Identifying Unexpected Road Obstacles in Urban-Scene Segmentation</a></span><span class="np_authors">Jung et al.</span></li></ul>'
+
+- id: 32
+  title: A paper accepted to MLHC 2021
+  date: '2021-06-05'
+  content: <p class="news_conf">Machine Learning for Healthcare</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2010.09394" target="_blank" rel="noopener">Knowledge Graph-based Question Answering with Electronic Health Records</a></span><span class="np_authors">Park et al.</span></li><li><span class="np_title"><a href="https://youtu.be/iGzYlRDuVpM" target="_blank" rel="noopener">intro talk</a></span></li></ul>
+
+- id: 31
+  title: A paper accepted to ICIP 2021
+  date: '2021-05-19'
+  content: '<p class="news_conf">IEEE International Conference on Image Processing</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2102.06288" target="_blank" rel="noopener">K-Hairstyle: A Large-Scale Korean Hairstyle Dataset for Virtual Hair Editing and Hairstyle Classification</a></span><span class="np_authors">Kim et al.</span></li><li><span class="np_title"><a href="https://psh01087.github.io/K-Hairstyle/" target="_blank" rel="noopener">project page</a></span></li></ul>'
+
+- id: 30
+  title: Two papers accepted to ACL 2021 and one paper accepted to Findings of ACL 2021
+  date: '2021-05-05'
+  content: <ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2010.09046" target="_blank" rel="noopener">Unsupervised Neural Machine Translation for Low-Resource Domains via Meta-Learning</a></span><span class="np_authors">Park et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2107.08685" target="_blank" rel="noopener">Constructing Multi-Modal Dialogue Dataset with Text-to-Image Replacement</a></span><span class="np_authors">Lee et al.</span></li><li><span class="np_title"><a href="https://aclanthology.org/2021.findings-acl.132.pdf" target="_blank" rel="noopener">Learning to Generate Questions by Learning to Recover Answer-containing Sentences</a></span><span class="np_authors">Back et al.</span></li></ul>
+
+- id: 29
+  title: A paper accepted to EuroVis 2021
+  date: '2021-03-26'
+  content: '<p class="news_conf">EG/VGTC Conference on Visualization</p><ul class="news_papers"><li><span class="np_title"><a href="https://diglib.eg.org/handle/10.2312/evs20211047" target="_blank" rel="noopener">VATUN: Visual Analytics for Testing and Understanding Convolutional Neural Networks</a></span><span class="np_authors">Park et al.</span></li><li><span class="np_title"><a href="https://uc48d50f7c254150a976bb9d0fcf.dl.dropboxusercontent.com/cd/0/inline/Bw2sA7G9hr7x7pAgFy1YCoebz1sMOLER7k119NYR_Rp5wYJdl0aSKde_frxARvhgm83Wo1DzzmvLGPb_sUn8BM_JKkaoM_Z338Kyn5eI_DM7MlmjNYDe_yqoNDJShvpu_sO3cqdtt4rlwN1IKPVY1--rLELtWM7JSXRB3aChcb38JQ/file" target="_blank" rel="noopener">demo</a></span></li><li><span class="np_title"><a href="https://www.youtube.com/watch?v=A3u_wQk4ADg&amp;t=1208s&amp;ab_channel=EuroVis" target="_blank" rel="noopener">talk</a></span></li></ul>'
+
+- id: 28
+  title: A paper accepted to CSCW 2021
+  date: '2021-03-15'
+  content: <p class="news_conf">ACM Conference on Computer-Supported Cooperative Work and Social Computing</p><ul class="news_papers"><li><span class="np_title"><a href="https://dl.acm.org/doi/abs/10.1145/3476037" target="_blank" rel="noopener">Understanding Human-side Impact of Sampling Image Batches in Subjective Attribute Labeling</a></span><span class="np_authors">Chung et al.</span></li></ul>
+
+- id: 27
+  title: A paper accepted to NAACL 2021
+  date: '2021-03-10'
+  content: <p class="news_conf">Annual Conference of the North American Chapter of the Association for Computational Linguistics</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2104.05964" target="_blank" rel="noopener">Restoring and Mining the Records of the Joseon Dynasty via Neural Language Modeling and Machine Translation</a></span><span class="np_authors">Kang et al.</span></li></ul>
+
+- id: 26
+  title: Three papers accepted to CVPR 2021
+  date: '2021-02-28'
+  content: '<p class="news_conf">IEEE International Conference on Computer Vision and Pattern Recognition</p><ul class="news_papers"><li><span class="np_title"><a href="https://openaccess.thecvf.com/content/CVPR2021/html/Kim_Not_Just_Compete_but_Collaborate_Local_Image-to-Image_Translation_via_Cooperative_CVPR_2021_paper.html" target="_blank" rel="noopener"> Not Just Compete, But Collaborate: Local Image-to-Image Translation via Cooperative Mask Prediction</a></span><span class="np_authors">Kim et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2103.16874" target="_blank" rel="noopener">VITON-HD: High-Resolution Virtual Try-On via Misalignment-Aware Normalization</a></span><span class="np_authors">Choi et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2103.15597" target="_blank" rel="noopener">RobustNet: Improving Domain Generalization in Urban-Scene Segmentation via Instance Selective Whitening</a></span><span class="np_authors">Choi et
+    al.</span></li><li><span class="np_title"><a href="https://github.com/shadow2496/VITON-HD" target="_blank" rel="noopener">code</a></span></li><li><span class="np_title"><a href="https://uc81ba63ed56452d41397b24e1a6.dl.dropboxusercontent.com/cd/0/inline/Bw37fpUIugmK7SR4oAQ6Z2IMaoLqQbiZychyhBwbv2pCJR3Lh37ZijWqp2VdRgkm5dkpPSiHdx_9JIxQ5N0puywkbKbW8Z3jPEx0MnM-WjYWnWvb0hvQeNW74qbdlBspacqthwN1VZOqGOOOVhXtF8VW2UYxNiK5eIpRXD0WRmzIZQ/file" target="_blank" rel="noopener">demo</a></span></li><li><span class="np_title"><a href="https://github.com/shachoi/RobustNet" target="_blank" rel="noopener">code</a></span></li><li><span class="np_title"><a href="https://youtu.be/3vf7Oh6gYEE" target="_blank" rel="noopener">talk</a></span></li></ul>'
+
+- id: 25
+  title: A paper accepted to ICASSP 2021
+  date: '2021-01-29'
+  content: <p class="news_conf">IEEE International Conference on Acoustics, Speech and Signal Processing</p><ul class="news_papers"><li><span class="np_title"><a href="https://ieeexplore.ieee.org/document/9413954" target="_blank" rel="noopener">Efficient Adversarial Audio Synthesis via Progressive Upsampling</a></span><span class="np_authors">Cho et al.</span></li></ul>
+
+- id: 24
+  title: A paper accepted to ICDE 2021
+  date: '2020-10-02'
+  content: <p class="news_conf">IEEE International Conference on Data Engineering</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2105.05504" target="_blank" rel="noopener">An Empirical Experiment on Deep Learning Models for Predicting Traffic Data</a></span><span class="np_authors">Lee et al.</span></li></ul>
+
+- id: 23
+  title: A paper accepted to AAAI 2021
+  date: '2020-12-01'
+  content: '<p class="news_conf">AAAI Conference on Artificial Intelligence</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/2010.08188" target="_blank" rel="noopener">Vid-ODE: Continuous-Time Video Generation with Neural Ordinary Differential Equation</a></span><span class="np_authors">Park et al.</span></li><li><span class="np_title"><a href="https://github.com/psh01087/Vid-ODE" target="_blank" rel="noopener">code</a></span></li></ul>'
+
+- id: 22
+  title: A paper accepted to BMVC 2020
+  date: '2020-07-29'
+  content: <p class="news_conf">British Machine Vision Conference</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/1902.03938" target="_blank" rel="noopener">Multimodal Image Translation with Stochastic Style Representations and Mutual Information Loss</a></span><span class="np_authors">Na et al.</span></li></ul>
+
+- id: 21
+  title: A paper accepted to CIKM 2020
+  date: '2020-07-17'
+  content: '<p class="news_conf">ACM International Conference on Information and Knowledge Management</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/1911.13181" target="_blank" rel="noopener">ST-GRAT: Spatio-Temporal Graph Attention Network for Traffic Forecasting</a></span><span class="np_authors">Park et al.</span></li></ul>'
+
+- id: 20
+  title: A paper accepted to ICPR 2020
+  date: '2020-06-01'
+  content: <p class="news_conf">International Conference on Pattern Recognition</p><ul class="news_papers"><li><span class="np_title"><a href="https://ieeexplore.ieee.org/document/9412112" target="_blank" rel="noopener">End-To-End Multi-Task Learning of Missing Value Imputation and Forecasting in Time-Series Data</a></span><span class="np_authors">Kim et al.</span></li></ul>
+
+- id: 19
+  title: A paper accepted to ICML 2020
+  date: '2020-06-01'
+  content: <p class="news_conf">International Conference on Machine Learning</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/1910.02806" target="_blank" rel="noopener">Learning De-biased Representations with Biased Representations</a></span><span class="np_authors">Bahng et al.</span></li><li><span class="np_title"><a href="https://github.com/clovaai/rebias" target="_blank" rel="noopener">code</a></span></li><li><span class="np_title"><a href="https://youtu.be/lkjMxZDGubA" target="_blank" rel="noopener">talk</a></span></li></ul>
+
+- id: 18
+  title: Three papers accepted to CVPR 2020
+  date: '2020-02-23'
+  content: '<p class="news_conf">IEEE International Conference on Computer Vision and Pattern Recognition</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/1912.03085" target="_blank" rel="noopener">Exploring Unlabeled Faces for Novel Attribute Discovery</a></span><span class="np_authors">Bahng et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2005.05207" target="_blank" rel="noopener">Reference-based Sketch Image Colorization using Augmented-Self Reference and Dense Semantic Correspondence</a></span><span class="np_authors">Lee et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/2003.05128" target="_blank" rel="noopener">Cars Can&rsquo;t Fly Up in the Sky: Improving Urban-Scene Segmentation via Height-driven Attention Networks</a></span><span class="np_authors">Choi et al.</span></li><li><span class="np_title"><a href="https://youtu.be/NSh71ptT1z4" target="_blank" rel="noopener">intro</a></span></li><li><span
+    class="np_title"><a href="https://github.com/shachoi/HANet" target="_blank" rel="noopener">code</a></span></li></ul>'
+
+- id: 17
+  title: A paper accepted to ICLR 2020
+  date: '2019-12-19'
+  content: '<p class="news_conf">International Conference on Learning Representations</p><ul class="news_papers"><li><span class="np_title"><a href="https://openreview.net/forum?id=ryxgsCVYPr" target="_blank" rel="noopener">NeurQuRI: Neural Question Requirement Inspector for Answerability Prediction in Machine Reading Comprehension</a></span><span class="np_authors">Back et al.</span></li></ul>'
+
+- id: 16
+  title: A paper accepted to EMNLP 2019
+  date: '2019-08-12'
+  content: '<p class="news_conf">Conference on Empirical Methods in Natural Language Processing</p><ul class="news_papers"><li><span class="np_title"><a href="https://aclanthology.org/D19-1262/" target="_blank" rel="noopener">NL2pSQL: Generating Pseudo-SQL Queries from Under-specified Natural Language Question</a></span><span class="np_authors">Chen et al.</span></li></ul>'
+
+- id: 15
+  title: A paper accepted to CIKM 2019
+  date: '2019-08-06'
+  content: <p class="news_conf">ACM International Conference on Information and Knowledge Management</p><ul class="news_papers"><li><span class="np_title"><a href="https://dl.acm.org/doi/10.1145/3357384.3358054" target="_blank" rel="noopener">Recommender System Using Sequential and Global Preference via Attention Mechanism and Topic Modeling</a></span><span class="np_authors">Kang et al.</span></li></ul>
+
+- id: 14
+  title: A paper accepted to IEEE VIS 2019
+  date: '2019-07-08'
+  content: '<ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/1909.09595" target="_blank" rel="noopener">SANVis: Visual Analytics for Understanding Self-Attention Networks</a></span><span class="np_authors">Park et al.</span></li><li><span class="np_title"><a href="https://youtu.be/5CQkBnK6QTs" target="_blank" rel="noopener">demo</a></span></li></ul>'
+
+- id: 13
+  title: A paper accepted to BMVC 2019
+  date: '2019-07-01'
+  content: <p class="news_conf">British Machine Vision Conference</p><ul class="news_papers"><li><span class="np_title"><a href="https://bmvc2019.org/wp-content/uploads/papers/0728-paper.pdf" target="_blank" rel="noopener">Learning to Focus and Track Extreme Climate Events</a></span><span class="np_authors">Kim et al.</span></li></ul>
+
+- id: 12
+  title: Two papers accepted to CVPR 2019
+  date: '2019-03-02'
+  content: '<p class="news_conf">IEEE International Conference on Computer Vision and Pattern Recognition</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/1906.11888" target="_blank" rel="noopener">Coloring With Limited Data: Few-Shot Colorization via Memory-Augmented Networks</a></span><span class="np_authors">Yoo et al.</span></li><li><span class="np_title"><a href="https://arxiv.org/abs/1812.09912" target="_blank" rel="noopener">Image-to-Image Translation via Group-wise Deep Whitening and Coloring</a></span><span class="np_authors">Cho et al.</span></li><li><span class="np_title"><a href="https://sjooyoo.github.io/MemoPainter_CVPR2019/" target="_blank" rel="noopener">project page</a></span></li><li><span class="np_title"><a href="https://www.youtube.com/watch?v=PzALQZOy09c&amp;t=474s&amp;ab_channel=ComputerVisionFoundationVideos" target="_blank" rel="noopener">talk</a></span></li></ul>'
+
+- id: 11
+  title: A paper accepted to CHI 2019
+  date: '2018-12-10'
+  content: '<p class="news_conf">ACM CHI Conference on Human Factors in Computing Systems</p><ul class="news_papers"><li><span class="np_title"><a href="https://dl.acm.org/doi/10.1145/3290605.3300460" target="_blank" rel="noopener">AILA: Attentive Interactive Labeling Assistant for Document Classification through Attention-Based Deep Neural Networks</a></span><span class="np_authors">Choi et al.</span></li><li><span class="np_title"><a href="https://youtu.be/hiMK5ksb_nU" target="_blank" rel="noopener">intro</a></span></li><li><span class="np_title"><a href="https://ucc44182935eb57e2c5526743267.dl.dropboxusercontent.com/cd/0/inline/BwxTAdhbwRz1nV6AOxp73yXf01yVuGk7OGNOYzsiVnDbT1ovoOT59UWg0r9o0ceeMt6E2zeOdcRL2_pBW7t2nyA9fzwq98MSyoZd5OCJZbWh9tGITegywoVYg-vwfbjz7B5DuGofDxEe2mLwmHeslp38VzCeXURX09GSzyMSoVYHzw/file" target="_blank" rel="noopener">full demo</a></span></li></ul>'
+
+- id: 10
+  title: A paper accepted to EMNLP 2018
+  date: '2018-08-10'
+  content: '<p class="news_conf">Conference on Empirical Methods in Natural Language Processing</p><ul class="news_papers"><li><span class="np_title"><a href="https://aclanthology.org/D18-1237/" target="_blank" rel="noopener">MemoReader: Large-Scale Reading Comprehension through Neural Memory Controller</a></span><span class="np_authors">Back et al.</span></li></ul>'
+
+- id: 9
+  title: A paper accepted to ECCV 2018
+  date: '2018-07-03'
+  content: '<p class="news_conf">European Conference on Computer Vision</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/1804.04128" target="_blank" rel="noopener">Coloring with Words: Guiding Image Colorization Through Text-based Palette Generation</a></span><span class="np_authors">Bahng et al.</span></li><li><span class="np_title"><a href="https://github.com/awesome-davian/Text2Colors" target="_blank" rel="noopener">code</a></span></li></ul>'
+
+- id: 8
+  title: A paper accepted to CVPR 2018
+  date: '2018-02-28'
+  content: '<p class="news_conf">IEEE International Conference on Computer Vision and Pattern Recognition</p><ul class="news_papers"><li><span class="np_title"><a href="https://arxiv.org/abs/1711.09020" target="_blank" rel="noopener">StarGAN: Unified Generative Adversarial Networks for Multi-Domain Image-to-Image Translation</a></span><span class="np_authors">Choi et al.</span></li><li><span class="np_title"><a href="https://github.com/yunjey/StarGAN" target="_blank" rel="noopener">code</a></span></li><li><span class="np_title"><a href="https://youtu.be/EYjdLppmERE" target="_blank" rel="noopener">video</a></span></li></ul>'
+
+- id: 7
+  title: A paper accepted to CHI 2018
+  date: '2017-12-11'
+  content: '<p class="news_conf">ACM CHI Conference on Human Factors in Computing Systems</p><ul class="news_papers"><li><span class="np_title"><a href="https://dl.acm.org/doi/10.1145/3173574.3174157" target="_blank" rel="noopener">TopicOnTiles: Tile-Based Spatio-Temporal Event Analytics via Exclusive Topic Modeling on Social Media</a></span><span class="np_authors">Choi et al.</span></li><li><span class="np_title"><a href="https://youtu.be/ZTnQvVSngGM" target="_blank" rel="noopener">intro</a></span></li><li><span class="np_title"><a href="https://ucefe2f9c0744e8295897eeb052f.dl.dropboxusercontent.com/cd/0/inline/BwzKMfNunwXSTlNVcqt-3RYQyn4bxoHRWxoil-S8gsKozmFfR-lhH4JT4kmS7ZgV5JTytAzBl_X-Eg-uK_Va4gVy-nGJAv0yqklmLWD7HFTb0ZVZrQi1ejByazC9xNUIEid_iIO1OMDHpDdbvorYpJ8IHcLSnRMTPLrMVur0h0Gm6Q/file" target="_blank" rel="noopener">full demo</a></span></li></ul>'

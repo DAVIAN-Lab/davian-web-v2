@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/common/css/common.css">
+  <link rel="stylesheet" href="/common/css/main.css">
+  <link rel="stylesheet" href="/common/css/sub.css">
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Research topics (scoped) -->
+  <style>
+    #sub.research_hl .inner { max-width: 1280px; }
+    #sub.research_hl .rh_lede { max-width: none; margin: -10px 0 48px; font-size: 18px; line-height: 1.75; color: #666; }
+
+    #sub.research_hl .rh_topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    #sub.research_hl .rh_topic { display: flex; flex-direction: column; background: #fff; border: 1px solid #ece7f4; border-radius: 18px; overflow: hidden; transition: transform .25s, box-shadow .25s, border-color .25s; }
+    #sub.research_hl .rh_topic:hover { transform: translateY(-5px); box-shadow: 0 22px 46px rgba(57,28,95,0.16); border-color: #d9cded; }
+
+    #sub.research_hl .rh_topic_thumb { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #f5f3f9; overflow: hidden; }
+    #sub.research_hl .rh_topic_thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+    #sub.research_hl .rh_topic:hover .rh_topic_thumb img { transform: scale(1.06); }
+    #sub.research_hl .rh_topic_thumb.rh_ph { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #7651a6 0%, #a678c9 100%); }
+    #sub.research_hl .rh_topic_thumb.rh_ph span { color: #fff; font-size: 26px; font-weight: 800; }
+
+    #sub.research_hl .rh_topic_body { display: flex; flex-direction: column; flex: 1 1 auto; padding: 22px 22px 20px; }
+    #sub.research_hl .rh_topic_body h2 { font-size: 20px; font-weight: 700; color: #222; letter-spacing: -0.4px; line-height: 1.3; }
+    #sub.research_hl .rh_topic_body p { margin-top: 10px; font-size: 14.5px; color: #777; line-height: 1.6; }
+    #sub.research_hl .rh_topic_foot { margin-top: auto; padding-top: 18px; display: flex; align-items: center; justify-content: space-between; }
+    #sub.research_hl .rh_topic_foot .rh_count { font-size: 13px; font-weight: 600; color: #7651a6; background: #f3effa; border-radius: 40px; padding: 6px 13px; }
+    #sub.research_hl .rh_topic_foot .rh_arrow { font-size: 20px; color: #7651a6; transition: transform .25s; }
+    #sub.research_hl .rh_topic:hover .rh_topic_foot .rh_arrow { transform: translateX(5px); }
+
+    @media (max-width: 1024px) { #sub.research_hl .rh_topics { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px)  { #sub.research_hl .rh_topics { grid-template-columns: 1fr; } }
+  </style>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+  <title>RESEARCH | DAVIAN</title>
+</head>
+
+<body>
+  {% include "sub_header.html" %}
+  <section id="sub" class="research research_hl">
+    <div class="bg_wrap">
+      <span class="bg01"></span>
+      <span class="bg02"></span>
+      <span class="bg03"></span>
+      <span class="bg04"></span>
+      <span class="bg05"></span>
+      <span class="bg06"></span>
+    </div>
+    <div class="inner con0">
+      <div class="sub_title"><strong>Research<i></i></strong></div>
+
+      <p class="rh_lede">DAVIAN pursues research across the breadth of modern AI — from generative
+        models and 3D vision to language models, reinforcement learning and robotics, model
+        interpretability, data mining, and healthcare AI. Explore each topic below.</p>
+
+      <div class="rh_topics">
+        {% for t in topics %}
+        <a class="rh_topic" href="/research/{{ t.slug }}">
+          {% if t.image %}
+          <div class="rh_topic_thumb"><img src="/image_db/publications/{{ t.image }}" alt="{{ t.name }}" loading="lazy"></div>
+          {% else %}
+          <div class="rh_topic_thumb rh_ph"><span>{{ t.name }}</span></div>
+          {% endif %}
+          <div class="rh_topic_body">
+            <h2>{{ t.name }}</h2>
+            <p>{{ t.tagline }}</p>
+            <div class="rh_topic_foot">
+              <span class="rh_count">{{ t.count }} paper{{ 's' if t.count != 1 else '' }}</span>
+              <span class="rh_arrow">&rarr;</span>
+            </div>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% include "sub_footer.html" %}
+  <script src="/common/js/sub.js"></script>
+</body>
+
+</html>

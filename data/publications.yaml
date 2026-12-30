@@ -1,0 +1,3411 @@
+# 논문 목록. 새 논문은 맨 위에 추가하세요. 작성법은 README 참고.
+- id: 253
+  uid: J37
+  title: Evaluating Tool-Use Feasibility of Large Language Models under Incomplete Conditions
+  url: https://doi.org/10.1109/TASLPRO.2026.3751913
+  authors: Seungbin Yang,* ChaeHun Park,* Taehee Kim, and Jaegul Choo
+  details: IEEE Transactions on Audio, Speech and Language Processing
+  year: 2026
+  acceptance_rate: 0.0
+  arxiv_url: https://arxiv.org/abs/2406.12307
+  citation_count: 0
+
+- id: 252
+  uid: C216
+  title: Do Prompting Strategies Transfer to MCQA in Medical LLMs? A Comparative Analysis & Order-Invariant Clinical Scenario Simulation
+  authors: Xueting Liu, Fuxiang Chen, Robert C. Free, Harriet S. Walter, Jaegul Choo, Seung-won Hwang, and Lu Liu
+  venue: EACL
+  venue_fullname: Conference of the European Chapter of the Association for Computational Linguistics
+  details: Findings of EACL
+  year: 2027
+  acceptance_rate: 24.6
+  citation_count: 0
+
+- id: 251
+  uid: C215
+  title: 'Membrane: A Self-Evolving Contrastive Safety Memory for LLM Agent Defense'
+  url: https://arxiv.org/abs/2606.05743
+  authors: Minseok Choi, Seungbin Yang, Dongjin Kim, Subin Kim, Jungmin Son, Yunseung Lee, Jaegul Choo, and Youngjun Kwak
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  year: 2026
+  acceptance_rate: 15.4
+  citation_count: 0
+
+- id: 250
+  uid: C214
+  title: Probability-Conserving Flow Guidance
+  url: https://arxiv.org/abs/2605.20079
+  authors: 'Parsa Esmati, Junha Hyung, Amirhossein Dadashzadeh, Jaegul Choo, Majid Mirmehdi '
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2026
+  acceptance_rate: 0.0
+  citation_count: 0
+
+- id: 249
+  uid: C213
+  title: 'CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users'
+  authors: Hyeongjun Yun , Taesan Kim, Dongjoon Hong, Junui Hong, Jihoon Oh, Kijung Park, MinCheol Cho, Kihyuk Song, Jaegul Choo, Chung Park
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2026
+  acceptance_rate: 0.0
+  citation_count: 0
+
+- id: 248
+  uid: C212
+  title: 'PHUMA: Physically Reliable Humanoid Locomotion Dataset'
+  url: https://arxiv.org/abs/2510.26236
+  authors: Kyungmin Lee*, Sibeen Kim*, Youngdo Lee, Minho Park, Hyunseung Kim, Dongyoon Hwang, Donghu Kim, Hojoon Lee, Jaegul Choo
+  venue: CoRL
+  venue_fullname: Conference on Robot Learning
+  details2: Accepted as Spotlight Presentation (top 4.4%)
+  year: 2026
+  acceptance_rate: 32.8
+  project_url: https://davian-robotics.github.io/PHUMA
+  code_url: https://github.com/DAVIAN-Robotics/PHUMA
+  citation_count: 0
+
+- id: 247
+  uid: C211
+  title: Object-Centric Residual RL for Zero-Shot Sim-to-Real VLA Enhancement
+  url: https://arxiv.org/abs/2606.18953
+  authors: 'Kinam Kim, Namiko Saito, Heecheol Kim, Katsushi Ikeuchi, Jaegul Choo, Yasuyuki Matsushita '
+  venue: CoRL
+  venue_fullname: Conference on Robot Learning
+  year: 2026
+  acceptance_rate: 0.0
+  citation_count: 0
+
+- id: 246
+  uid: C210
+  title: Procedural Memory for Proactive Robot Assistance
+  url: https://openreview.net/forum?id=UR6F5FrSX8
+  authors: Dohyun Lee*, Minho Park*, Jeonghoon Park, Dongyoon Hwang, Junha Hyung, Sungwon Hwang, Byungkun Lee, Jaegul Choo
+  venue: CoRL
+  venue_fullname: Conference on Robot Learning
+  year: 2026
+  acceptance_rate: 0.0
+  citation_count: 0
+
+- id: 245
+  uid: C209
+  title: A Dual-Expert Strategy Integrating LLMs to Mitigate Negative Transfer in Cross-Domain Sequential Recommendation
+  url: https://arxiv.org/abs/2608.23131
+  authors: Hyeongjun Yun, Kihyuk Song, Jaegul Choo, and Chung Park
+  venue: CIKM
+  venue_fullname: ACM International Conference on Information and Knowledge Management
+  year: 2026
+  acceptance_rate: 0.0
+  code_url: https://github.com/cpark88/DuELRec
+  citation_count: 0
+
+- id: 244
+  uid: C208
+  title: Unveiling Sentiment Representations in Code-LLMs
+  authors: 'Yongyi Ji, Fuxiang Chen, Jaegul Choo, seung-won hwang, and Lu Liu '
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Findings of EMNLP
+  year: 2026
+  acceptance_rate: 29.7
+  citation_count: 0
+
+- id: 243
+  uid: C207
+  title: From Unverifiable Domain Text to Cross-Lingual RLVR via Code-Switched Task Synthesis
+  authors: Cheonbok Park, Jihwan Kim, Shinyoung Joo, Joosung Lee, Hwiyeol Jo, Jeonghoon Kim, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  year: 2026
+  acceptance_rate: 15.4
+  citation_count: 0
+
+- id: 242
+  uid: C206
+  title: Data-driven Plasma Equilibrium Forecasting in Magnetic Fusion Tokamak
+  authors: Youngwoo Cho, Semin Joung, Jaemin Seo, Young-chul Ghim, and Jaegul Choo
+  venue: KDD
+  venue_fullname: ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+  details: AI4Sciences Track
+  year: 2026
+  acceptance_rate: 30.8
+  citation_count: 0
+
+- id: 241
+  uid: C173
+  title: 'More Than What Was Chosen: LLM-based Explainable Recommendation Beyond Noisy User Preferences'
+  url: https://openreview.net/forum?id=WYfDoB44xy
+  authors: Chung Park, Hyeongjun Yun, Taesan Kim, Junui Hong, Dongjoon Hong, Mira Myong, Jihoon Oh, MinCheol Cho, Kijung Park, Min sung Choi, Jihwan Seok, Jaegul Choo
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2026
+  acceptance_rate: 0.0
+  citation_count: 0
+
+- id: 240
+  uid: C195
+  title: 'Position: Significant impact of numerical precision in scientific machine learning'
+  url: https://openreview.net/forum?id=CbZbd4iorc
+  authors: Youngwoo Cho*, Jaekak Yoo*, Soyoung Yang, Dong-Joon Yi, Seung Mi Lee, Mun Seok Jeong, Jaegul Choo
+  venue: ICML
+  venue_fullname: International Conference on Machine Learning
+  details: Position Track
+  year: 2026
+  acceptance_rate: 29.0
+  citation_count: 0
+
+- id: 239
+  uid: C205
+  title: 'Learning to See What You Need: Gaze Attention for Multimodal Large Language Models'
+  url: https://openreview.net/forum?id=92jaLnyre7
+  authors: Junha Song , Byeongho Heo, Geonmo Gu, Jaegul Choo, Dongyoon Han, Sangdoo Yun
+  venue: COLM
+  venue_fullname: Conference on Language Modeling
+  year: 2026
+  acceptance_rate: 0.0
+  citation_count: 0
+
+- id: 238
+  uid: C204
+  title: '3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance'
+  url: https://arxiv.org/abs/2606.31329
+  authors: 'Dongyoon Hwang*, Byungkun Lee*, Dongjin Kim*, Hyojin Jang, Hoiyeong Jin, Jueun Mun, Minho Park, Hojoon Lee, Hyunseung Kim, Jaegul Choo (*: equal contributions)'
+  venue: IROS
+  venue_fullname: IEEE/RSJ International Conference on Intelligent Robots and Systems
+  year: 2026
+  acceptance_rate: 36.0
+  image: research_238.png
+  summary: 3D HAMSTER augments a VLM with depth prediction to output metric 3D trajectories, replacing distortion-prone 2D guidance in hierarchical VLA manipulation
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 237
+  uid: C203
+  title: 'ReDesign: Recovering Editable Design Structures from Raster Images via Agentic Decomposition'
+  url: https://openreview.net/pdf?id=JiEr8B3WBr
+  authors: Jooyeol Yun , Jintae Park, Hyesu Lim, Junha Hyung, Hyungjin Chung, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2026
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+
+- id: 236
+  uid: C202
+  title: Infinite-Homography as Robust Conditioning for Camera-Controlled Video Generation
+  url: https://openreview.net/pdf?id=a0y8UJDmRe
+  authors: 'Min-Jung Kim , Jeongho Kim, Hoiyeong Jin, Junha Hyung, and Jaegul Choo '
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2026
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 235
+  uid: C201
+  title: 'InsertAnywhere: Geometrically Grounded and Optics-Aware Video Object Insertion'
+  url: https://openreview.net/pdf?id=c5FFW8C964
+  authors: 'Hoiyeong Jin, Hyojin Jang, Junha Hyung, Jeongho Kim, Kinam Kim, Dongjin Kim, Huijin choi, Hyeonji Kim, and Jaegul Choo '
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2026
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 234
+  uid: C200
+  title: Denoised Variance-Based Pruning with Optimal Brain Bias Compensation
+  url: https://openreview.net/pdf?id=u2w946zGDM
+  authors: 'Geon Tack Lee, Jaegul Choo, and Kang Eun Jeon '
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2026
+  acceptance_rate: 0.0
+  research_theme: Efficient & Adaptation Methods
+
+- id: 233
+  uid: C199
+  title: 'SLICE: Speech Enhancement via Layer-wise Injection of Conditioning Embeddings'
+  url: https://arxiv.org/abs/2603.05302
+  authors: Seokhoon Moon, Kyudan Jung, and Jaegul Choo
+  venue: InterSpeech
+  venue_fullname: Conference of the International Speech Communication Association
+  year: 2026
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 232
+  uid: C198
+  title: 'V-Simba: Unleashing the Architectural Potential of RL in Visual Continuous Control'
+  url: https://arxiv.org/abs/2608.07870
+  authors: Donghu Kim , Youngdo Lee, Hojoon Lee, Johan Obando-Ceron, Byungkun Lee, Aaron Courville, Pablo Samuel Castro, Jaegul Choo, and Clare Lyle
+  venue: RLC
+  venue_fullname: Reinforcement Learning Conference
+  year: 2026
+  acceptance_rate: 0.0
+  code_url: https://github.com/DAVIAN-Robotics/V-Simba
+  research_theme: Reinforcement Learning & Robotics
+
+- id: 231
+  uid: C197
+  title: 'Accelerating Masked Diffusion Large Language Models: A Survey of Efficient Inference Techniques'
+  url: https://arxiv.org/abs/2607.12829
+  authors: Daehoon Gwak, Minhyung Lee, Junwoo Park, and Jaegul Choo
+  venue: IJCAI
+  venue_fullname: International Joint Conference on Artificial Intelligence
+  details: Survey-Track Paper
+  year: 2026
+  acceptance_rate: 0.0
+  research_theme: Efficient & Adaptation Methods
+
+- id: 230
+  uid: C196
+  title: 'FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control'
+  url: https://arxiv.org/abs/2604.04539
+  authors: Donghu Kim , Youngdo Lee, Minho Park, Kinam Kim, Takuma Seno, I Made Aswin Nahrendra, Sehee Min, Daniel Palenicek, Florian Vogt, Danica Kragic, Jan Peters, Jaegul Choo, Hojoon Lee
+  venue: RSS
+  venue_fullname: Robotics Science and Systems
+  year: 2026
+  acceptance_rate: 29.7
+  image: research_230.png
+  project_url: https://holiday-robot.github.io/FlashSAC/
+  code_url: https://github.com/Holiday-Robot/FlashSAC
+  award: Best paper
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 4
+  citations_updated: '2026-07-06'
+
+- id: 229
+  uid: C194
+  title: 'Sommelier: Scalable Open Multi-turn Audio Pre-processing for Full-duplex Speech Language Models'
+  url: https://arxiv.org/abs/2603.25750
+  authors: Kyudan Jung , Jihwan Kim, Soyoon Kim, Jeonghoon Kim, Jaegul Choo, and Cheonbok Park
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Industry-Track Paper
+  year: 2026
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 228
+  uid: C193
+  title: 'Retrieve Only Relevant Tables Whether Few or Many: Adaptive Table Retrieval Method '
+  url: https://arxiv.org/abs/2605.18766
+  authors: 'Taehee Kim*, Seungbin Yang*, Jihwan Kim, Jaegul Choo (*: equal contribution)'
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Findings of ACL
+  year: 2026
+  acceptance_rate: 37.0
+  code_url: https://github.com/sbY99/Adaptive-Table-Retrieval
+  research_theme: Large Language Models & NLP
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 227
+  uid: C192
+  title: 'Talk to Your Slides: High-Efficiency Slide Editing via Language-Driven Structured Data Manipulation'
+  url: https://arxiv.org/abs/2505.11604
+  authors: Kyudan Jung, Hojun Cho, Jooyeol Yun, Soyoung Yang, Jaehyeok Jang, Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Findings of ACL
+  year: 2026
+  acceptance_rate: 37.0
+  image: research_227.png
+  summary: A slide-editing agent that manipulates the underlying object model instead of pixels, making text and formatting edits faster, cheaper, and more accurate
+  research_theme: Large Language Models & NLP
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 226
+  uid: C190
+  title: Evaluating Automatic Speech Recognition Systems for Korean Meteorological Experts
+  url: https://arxiv.org/abs/2410.18444
+  authors: ChaeHun Park, Hojun Cho, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Findings of ACL
+  year: 2025
+  acceptance_rate: 39.5
+  project_url: https://huggingface.co/datasets/ddehun/korean-weather-asr
+  research_theme: Large Language Models & NLP
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 225
+  uid: C189
+  title: 'Building Resource-Constrained Language Agents: A Korean Case Study on Chemical Toxicity Information'
+  url: https://arxiv.org/abs/2503.17753
+  authors: Hojun Cho, Donghu Kim, Soyoung Yang, Chan Lee, Hunjoo Lee, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  year: 2025
+  acceptance_rate: 22.2
+  research_theme: Large Language Models & NLP
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 224
+  uid: C188
+  title: 'Reward-Weighted Sampling: Enhancing Non-Autoregressive Characteristics in Masked Diffusion LLMs'
+  url: https://arxiv.org/abs/2509.00707
+  authors: 'Daehoon Gwak,* Minseo Jung,* Junwoo Park, Minho Park, ChaeHun Park, Junha Hyung, and Jaegul Choo (*: equal contributions)'
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  year: 2025
+  acceptance_rate: 22.2
+  research_theme: Large Language Models & NLP
+  citation_count: 6
+  citations_updated: '2026-07-06'
+
+- id: 223
+  uid: C191
+  title: 'BankMathBench: A Benchmark for Numerical Reasoning in Banking Scenarios'
+  url: https://arxiv.org/abs/2602.17072
+  authors: Yunseung Lee, Subin Kim, Youngjun Kwak, and Jaegul Choo
+  venue: LREC
+  venue_fullname: Language Resources and Evaluation Conference
+  year: 2026
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 222
+  uid: C187
+  title: Selectively Extracting and Injecting Visual Attributes into Text-to-Image Models
+  url: https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Selectively_Extracting_and_Injecting_Visual_Attributes_into_Text-to-Image_Models_CVPR_2026_paper.html
+  authors: Seunghwan Choi, Jooyeol Yun, Youngdo Lee, Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2026
+  acceptance_rate: 25.42
+  research_theme: Generative Models & Diffusion
+
+- id: 221
+  uid: C186
+  title: 'AHS: Adaptive Head Synthesis via Synthetic Data Augmentations'
+  url: https://arxiv.org/abs/2604.15857
+  authors: Taewoong Kang* , Hyojin Jang*, Sohyun Jeong*, Seunggi Moon, Gihwi Kim, Hoon Jin Jung, Jaegul Choo (*:equal contributions)
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2026
+  acceptance_rate: 25.42
+  research_theme: Visual Recognition & 3D
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 220
+  uid: C185
+  title: 'EgoX: Egocentric Video Generation from a Single Exocentric Video'
+  url: https://arxiv.org/abs/2512.08269
+  authors: Taewoong Kang*, Kinam Kim*, Dohyeon Kim*, Minho Park, Junha Hyung, Jaegul Choo (*:equal contributions)
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2026
+  acceptance_rate: 25.42
+  summary: Generates first-person egocentric video from a single third-person video using LoRA-adapted diffusion and geometry-guided attention for view-consistent synthesis
+  research_theme: Generative Models & Diffusion
+  citation_count: 4
+  citations_updated: '2026-07-06'
+
+- id: 219
+  uid: C184
+  title: 'Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure'
+  url: https://arxiv.org/abs/2512.14336
+  authors: Jooyeol Yun, Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2026
+  acceptance_rate: 25.42
+  summary: Animates SVGs more coherently by recovering semantic structure, grouping fragmented shapes that should move together
+  research_theme: Generative Models & Diffusion
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 218
+  uid: C183
+  title: Memory-Efficient Fine-Tuning Diffusion Transformer via Dynamic Patch Sampling and Block Skipping
+  url: https://arxiv.org/abs/2603.20755
+  authors: Sunghyun Park, Jeongho Kim, Hyoungwoo Park, Debasmit Das, Sungrack Yun, Munawar Hayat, Jaegul Choo, Fatih Porikli, Seokeon Choi
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2026
+  acceptance_rate: 25.42
+  code_url: https://github.com/search4data/DiT-BlockSkip
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 217
+  uid: C182
+  title: 'OPRO: Orthogonal Panel-Relative Operators for Panel-Aware In-Context Image Generation'
+  url: https://arxiv.org/abs/2603.27637
+  authors: 'Sanghyeon Lee, Minwoo Lee, Euijin Shin, Kangyeol Kim, Seunghwan Choi, Jaegul Choo '
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2026
+  acceptance_rate: 25.42
+  research_theme: Generative Models & Diffusion
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 216
+  uid: C181
+  title: 'CA-LoRA: Concept-Aware LoRA for Domain-Aligned Segmentation Dataset Generation'
+  url: https://arxiv.org/abs/2503.22172
+  authors: Minho Park, Sunghyun Park, Jungsoo Lee, Hyojin Park, Kyuwoong Hwang, Fatih Porikli, Jaegul Choo, Sungha Choi
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2026
+  acceptance_rate: 25.42
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 215
+  uid: C180
+  title: 'MM-SeR: Multimodal Self-Refinement for Lightweight Image Captioning'
+  url: https://arxiv.org/abs/2508.21451
+  authors: Junha Song, Yongsik Jo, So Yeon Min, Quanting Xie, Taehwan Kim, Yonatan Bisk, Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2026
+  acceptance_rate: 25.42
+  image: research_215.png
+  summary: Replaces bulky MLLM language components with a 125M model for image captioning, adding multimodal self-refinement that revisits salient regions to sharpen captions
+  research_theme: Large Language Models & NLP
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 214
+  uid: C179
+  title: 'ACG: Action Coherence Guidance for Flow-Based Vision-Language-Action Models'
+  url: https://arxiv.org/abs/2510.22201
+  authors: Minho Park*, Kinam Kim*, Junha Hyung, Hyojin Jang, Hoiyeong Jin, Jooyeol Yun, Hojoon Lee, Jaegul Choo (*:equal contributions)
+  venue: ICRA
+  venue_fullname: IEEE International Conference on Robotics & Automation
+  year: 2026
+  acceptance_rate: 38.02
+  image: research_214.png
+  summary: ACG is a training-free test-time guidance method that boosts action coherence in flow-based vision-language-action policies, improving manipulation success rates
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 213
+  uid: C178
+  title: 'TexAvatars : Hybrid Texel-3D Representations for Stable Rigging of Photorealistic Gaussian Head Avatars'
+  url: https://arxiv.org/abs/2512.21099
+  authors: 'Jaeseong Lee*, Junyeong Ahn*, Taewoong Kang, Jaegul Choo (*: equal contributions) '
+  venue: 3DV
+  venue_fullname: International Conference on 3D Vision
+  year: 2026
+  acceptance_rate: 46.6
+  image: research_213.jpg
+  summary: Builds photorealistic drivable Gaussian head avatars by combining analytic mesh-Jacobian rigging with UV texel space for stable extreme reenactment
+  research_theme: Visual Recognition & 3D
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 212
+  uid: C177
+  title: Robust and Interpretable Adaptation of Equivariant Materials Foundation Models via Sparsity-promoting Fine-tuning
+  url: https://openreview.net/forum?id=moBqB1CUym
+  authors: 'Youngwoo Cho*, Seunghoon Yi*, Wooil Yang, Sungmo Kang, Young-woo Son, Jaegul Choo, Joonseok Lee, Soo Kyung Kim, Hongkee Yoon (*: equal contributions)'
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2026
+  acceptance_rate: 28.2
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 211
+  uid: C176
+  title: 'LiveWeb-IE: A Benchmark For Online Web Information Extraction'
+  url: https://openreview.net/forum?id=bIODmQ1TNd
+  authors: 'Seungbin Yang*, Jihwan Kim*, Jaemin Choi, Dongjin Kim, Soyoung Yang, ChaeHun Park, Jaegul Choo (*: equal contributions)'
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2026
+  acceptance_rate: 28.2
+  research_theme: Large Language Models & NLP
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 210
+  uid: C175
+  title: 'ExpGuard: LLM Content Moderation in Specialized Domains'
+  url: https://openreview.net/forum?id=t5cYJlV6aJ
+  authors: 'Minseok Choi*, Dongjin Kim*, Seungbin Yang*, Subin Kim, Youngjun Kwak, Juyoung Oh, Jaegul Choo, Jungmin Son (*: equal contributions)'
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2026
+  acceptance_rate: 28.2
+  research_theme: Large Language Models & NLP
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 209
+  uid: C174
+  title: RL makes MLLMs see better than SFT
+  url: https://www.arxiv.org/abs/2510.16333
+  authors: Junha Song, Sangdoo Yun, Dongyoon Han, Jaegul Choo, Byeongho Heo
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2026
+  acceptance_rate: 28.2
+  summary: Shows reinforcement learning reshapes multimodal models' vision encoders better than supervised finetuning, distilled into an efficient PIVOT training recipe
+  research_theme: Large Language Models & NLP
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 208
+  uid: C172
+  title: 'SphereDiff: Tuning-free 360° Static and Live Wallpaper Generation via Spherical Latent Representation'
+  url: https://arxiv.org/pdf/2504.14396
+  authors: Minho Park, Taewoong Kang, Jooyeol Yun, Sungwon Hwang, and Jaegul Choo
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  details: 'Accepted as Oral Presentation. '
+  year: 2026
+  acceptance_rate: 17.6
+  image: research_208.png
+  award: Oral
+  summary: Generates distortion-free 360° static and live wallpapers from pretrained diffusion models without tuning, using a spherical latent representation
+  research_theme: Generative Models & Diffusion
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 207
+  uid: C171
+  title: 'Think Wise, Collaborate Effectively: A Rationale-Aware LLM-Based Recommender with Reinforcement Learning from Collaborative Signals'
+  url: https://ojs.aaai.org/index.php/AAAI/article/view/38590
+  authors: Chung Park, Taesan Kim, Hyeongjun Yun, Dongjoon Hong, Junui Hong, Kijung Park, MinCheol Cho, Min sung Choi, Jihwan Seok, and Jaegul Choo
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  details: 'Accepted as Oral Presentation. '
+  year: 2026
+  acceptance_rate: 17.6
+  award: Oral
+  research_theme: Time-Series & Data Mining
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 206
+  uid: C170
+  title: Temporal In‑Context Fine‑Tuning for Versatile Control of Video Diffusion Models
+  url: https://arxiv.org/pdf/2506.00996
+  authors: Kinam Kim, Junha Hyung, and Jaegul Choo
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2025
+  acceptance_rate: 24.5
+  image: research_206.png
+  summary: Adapts pretrained video diffusion models to diverse control tasks by concatenating condition and target frames in time, needing only 10–30 samples
+  research_theme: Generative Models & Diffusion
+  citation_count: 3
+  citations_updated: '2026-07-06'
+
+- id: 205
+  uid: C169
+  title: Characterizing Dataset Bias via Disentangled Visual Concepts
+  url: https://arxiv.org/pdf/2510.26186
+  authors: Jinho Choi, Hyesu Lim, Steffen Schneider, and Jaegul Choo
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2025
+  acceptance_rate: 24.5
+  image: research_205.png
+  summary: Uses sparse autoencoders on vision features to discover interpretable concepts, automatically detecting and quantifying dataset bias without attribute annotations
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 3
+  citations_updated: '2026-07-06'
+
+- id: 204
+  uid: C168
+  title: Delving into Large Language Models for Effective Time-Series Anomaly Detection
+  url: https://openreview.net/pdf?id=6rpy7X1Of8
+  authors: Junwoo Park, Kyudan Jung, Dohyun Lee, Hyuck Lee, Daehoon Gwak, ChaeHun Park, Jaegul Choo, and Jaewoong Cho
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2025
+  acceptance_rate: 24.5
+  research_theme: Time-Series & Data Mining
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 203
+  uid: J36
+  title: ' Attend-and-Refine: Interactive Keypoint Estimation and Quantitative Cervical Vertebrae Analysis for Bone Age Assessment'
+  url: https://arxiv.org/abs/2507.07670
+  authors: Jinhee Kim,* Taesung Kim,* Taewoo Kim, Dong-Wook Kim, Byungduk Ahn, Yoon-Ji Kim, In-Seok Song, and Jaegul Choo
+  details: Medical Image Analysis
+  year: 2025
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 202
+  uid: J35
+  title: Machine Learning-based Classification of Adrenal Tumors Using Clinical, Hormonal, and Body Composition Data
+  url: https://pubmed.ncbi.nlm.nih.gov/40729515/
+  authors: Seung Shin Park,* Jongsung Noh,* Jinhee Kim,* Taesung Kim, Hae Jin Seo, Chang Ho Ahn,  Jaegul Choo, Man Ho Choi, Jung Hee Kim
+  details: European Journal of Endocrinology
+  year: 2025
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 201
+  uid: C167
+  title: 'PromptDresser: Improving the Quality and Controllability of Virtual Try-On via Generative Textual Prompt and Prompt-aware Mask'
+  url: https://arxiv.org/abs/2412.16978
+  authors: Jeongho Kim,* Hoiyeong Jin,* Sunghyun Park, and Jaegul Choo
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2025
+  acceptance_rate: 24.0
+  image: research_201.png
+  summary: Text-editable virtual try-on using MLLM-generated prompts and prompt-aware inpainting masks to control wearing style while faithfully preserving clothing details
+  research_theme: Generative Models & Diffusion
+  citation_count: 15
+  citations_updated: '2026-07-06'
+
+- id: 200
+  uid: C166
+  title: 'Fair Generation without Unfair Distortions: Debiasing Text-to-Image Generation with Entanglement-Free Attention'
+  url: https://arxiv.org/abs/2506.13298
+  authors: Jeonghoon Park, Juyoung Lee, Chaeyeon Chung, Jaeseong Lee, Jaegul Choo, Jindong Gu
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2025
+  acceptance_rate: 24.0
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 8
+  citations_updated: '2026-07-06'
+
+- id: 199
+  uid: C165
+  title: 'Evaluating Visual and Cultural Interpretation: The K-Viscuit Benchmark with Human-VLM Collaboration'
+  url: https://arxiv.org/abs/2406.16469
+  authors: ChaeHun Park,* Yujin Baek,* Jaeseok Kim, Yu-Jung Heo, Du-Seong Chang, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  year: 2025
+  acceptance_rate: 20.3
+  image: research_199.png
+  summary: Builds cultural VLM benchmarks via human-VLM collaboration, producing K-Viscuit for Korean culture and revealing open-source models trail proprietary ones
+  research_theme: Large Language Models & NLP
+  citation_count: 18
+  citations_updated: '2026-07-06'
+
+- id: 198
+  uid: C164
+  title: 'Opt-Out: Investigating Entity-Level Unlearning for Large Language Models via Optimal Transport'
+  url: https://arxiv.org/abs/2406.12329
+  authors: Minseok Choi, Daniel Rim, Dohyun Lee, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  year: 2025
+  acceptance_rate: 20.3
+  image: research_198.png
+  summary: Opt-Out uses optimal-transport Wasserstein distance to erase all knowledge of a target entity from an LLM while preserving its other capabilities
+  research_theme: Large Language Models & NLP
+  citation_count: 12
+  citations_updated: '2026-07-06'
+
+- id: 197
+  uid: C163
+  title: 'Revisiting LLMs as Zero-Shot Time Series Forecasters: Small Noise Can Break Large Models'
+  url: https://arxiv.org/abs/2506.00457
+  authors: Junwoo Park, Hyuck Lee, Dohyun Lee, Daehoon Gwak, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Short Paper
+  year: 2025
+  acceptance_rate: 20.3
+  image: research_197.png
+  summary: Shows LLM zero-shot time-series forecasters are highly noise-sensitive and underperform simple models, arguing fine-tuning beats prompting for numerical sequences
+  research_theme: Time-Series & Data Mining
+  citation_count: 8
+  citations_updated: '2026-07-06'
+
+- id: 196
+  uid: C162
+  title: Exploring In-context Example Generation for Machine Translation
+  url: https://arxiv.org/abs/2506.00507
+  authors: Dohyun Lee, Seungil Chad Lee, Chanwoo Yang, Yujin Baek, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Findings of ACL
+  year: 2025
+  acceptance_rate: 0.0
+  image: research_196.png
+  summary: Generates relevant, diverse in-context translation examples without any human-annotated pairs, improving machine translation for low-resource languages
+  research_theme: Large Language Models & NLP
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 195
+  uid: C161
+  title: 'To Chat or Task: a Multi-turn Dialogue Generation Framework for Task-Oriented Dialogue Systems'
+  url: https://aclanthology.org/2025.acl-industry.41/
+  authors: Daniel Rim, Minsoo Cho, Changwoo Chun, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Industry-Track Paper
+  details2: Accepted as Oral Presentation
+  year: 2025
+  acceptance_rate: 0.0
+  award: Oral
+  research_theme: Large Language Models & NLP
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 194
+  uid: C160
+  title: Hyperspherical Normalization for Scalable Deep Reinforcement Learning
+  url: https://arxiv.org/abs/2502.15280
+  authors: Hojoon Lee,* Youngdo Lee,* Takuma Seno, Donghu Kim, Peter Stone, and Jaegul Choo
+  venue: ICML
+  venue_fullname: International Conference on Machine Learning
+  details2: Accepted as Spotlight Presentation (2.6% acceptance rate)
+  year: 2025
+  acceptance_rate: 0.0
+  image: research_194.png
+  award: Spotlight
+  summary: SimbaV2 stabilizes RL optimization using hyperspherical weight normalization and reward-scaled value estimation, scaling with compute to state-of-the-art continuous control
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 32
+  citations_updated: '2026-07-06'
+
+- id: 193
+  uid: C159
+  title: 'Devil is in the Detail: Towards Injecting Fine Details of Image Prompt in Image Generation via Conflict-free Guidance and Stratified Attention'
+  url: https://arxiv.org/abs/2508.02004
+  authors: Kyungmin Jo, Jooyeol Yun, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2025
+  acceptance_rate: 0.0
+  code_url: https://github.com/bttkm82/InDetail-IP
+  research_theme: Generative Models & Diffusion
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 192
+  uid: C158
+  title: Zero-Shot Head Swapping in Real-World Scenarios
+  url: https://arxiv.org/abs/2503.00861
+  authors: Sohyun Jeong, Taewoong Kang, Hyojin Jang, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2025
+  acceptance_rate: 0.0
+  image: research_192.jpg
+  summary: Swaps whole heads onto bodies in real-world full-body, multi-view images via automatic IOMask generation and a hair injection module
+  research_theme: Generative Models & Diffusion
+  citation_count: 4
+  citations_updated: '2026-07-06'
+
+- id: 191
+  uid: C157
+  title: Spatiotemporal Skip Guidance for Enhanced Video Diffusion Sampling
+  url: https://arxiv.org/abs/2411.18664
+  authors: Junha Hyung, Kinam Kim, Susung Hong, Min-Jung Kim, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2025
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 29
+  citations_updated: '2026-07-06'
+
+- id: 190
+  uid: C156
+  title: 'Single Ground Truth Is Not Enough: Adding Flexibility to Aspect-Based Sentiment Analysis Evaluation'
+  url: https://arxiv.org/abs/2410.09807
+  authors: Soyoung Yang, Hojun Cho, Jiyoung Lee, Sohee Yoon, Edward Choi, Jaegul Choo, and Won Ik Cho
+  venue: NAACL
+  venue_fullname: Annual Conference of the North American Chapter of the Association for Computational Linguistics
+  year: 2025
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 189
+  uid: C155
+  title: 'SurFhead: Affine Rig Blending for Geometrically Accurate 2D Gaussian Surfel Head Avatars'
+  url: https://arxiv.org/abs/2410.11682
+  authors: Jaeseong Lee, Taewoong Kang, Marcel Buehler, Min-Jung Kim, Sungwon Hwang, Junha Hyung, Hyojin Jang, and Jaegul Choo
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2025
+  acceptance_rate: 32.08
+  image: research_189.png
+  summary: Reconstructs high-fidelity riggable head avatars from RGB video using 2D Gaussian surfels and affine deformation blending for accurate geometry under extreme poses
+  research_theme: Visual Recognition & 3D
+  citation_count: 17
+  citations_updated: '2026-07-06'
+
+- id: 188
+  uid: C154
+  title: Sparse Autoencoders Reveal Selective Remapping of Visual Concepts during Adaptation
+  url: https://arxiv.org/abs/2412.05276
+  authors: Hyesu Lim, Jinho Choi, Jaegul Choo, and Steffen Schneider
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2025
+  acceptance_rate: 32.08
+  image: research_188.png
+  summary: A sparse autoencoder (PatchSAE) extracts interpretable visual concepts from CLIP, showing prompt-based adaptation mostly reuses concepts already present in the model
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 56
+  citations_updated: '2026-07-06'
+
+- id: 187
+  uid: C153
+  title: 'SimBa: Simplicity Bias for Scaling Up Parameters in Deep Reinforcement Learning'
+  url: https://arxiv.org/abs/2410.09754
+  authors: Hojoon Lee, Dongyoon Hwang, Donghu Kim, Hyunseung Kim, Jun Jet Tai, Kaushik Subramanian, Peter R. Wurman, Jaegul Choo, Peter Stone, and Takuma Seno
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  details2: Accepted as Spotlight Presentation (5.1% acceptance rate)
+  year: 2025
+  acceptance_rate: 0.0
+  image: research_187.png
+  award: Spotlight
+  summary: SimBa injects a simplicity bias via input normalization and residual blocks, letting deep RL scale up parameters for better sample efficiency
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 71
+  citations_updated: '2026-07-06'
+
+- id: 186
+  uid: C152
+  title: 'What to Preserve and What to Transfer: Faithful, Identity-Preserving Diffusion-based Hairstyle Transfer'
+  url: https://arxiv.org/abs/2408.16450
+  authors: Chaeyeon Chung, Sunghyun Park, Jeongho Kim, and Jaegul Choo
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  year: 2025
+  acceptance_rate: 23.4
+  research_theme: Generative Models & Diffusion
+  citation_count: 8
+  citations_updated: '2026-07-06'
+
+- id: 185
+  uid: C151
+  title: Enabling Region-Specific Control via Lassos in Point-Based Colorization
+  url: https://arxiv.org/abs/2412.13469
+  authors: Sanghyeon Lee, Jooyeol Yun, and Jaegul Choo
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  year: 2025
+  acceptance_rate: 23.4
+  research_theme: Generative Models & Diffusion
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 184
+  uid: C150
+  title: Disentangling Subject-Irrelevant Elements against Subject in Personalized Text-to-Image Diffusion via Filtered Self-distillation
+  url: https://openaccess.thecvf.com/content/WACV2025/html/Choi_Disentangling_Subject-Irrelevant_Elements_in_Personalized_Text-to-Image_Diffusion_via_Filtered_Self-Distillation_WACV_2025_paper.html
+  authors: Seunghwan Choi, Jooyeol Yun, Jeonghoon Park, and Jaegul Choo
+  venue: WACV
+  venue_fullname: Winter Conference on Applications of Computer Vision
+  year: 2025
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 183
+  uid: C149
+  title: 'Skip-and-Play: Depth-Driven Pose-Preserved Image Generation for Any Objects'
+  url: https://arxiv.org/abs/2409.02653
+  authors: Kyungmin Jo and Jaegul Choo
+  venue: WACV
+  venue_fullname: Winter Conference on Applications of Computer Vision
+  year: 2025
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 3
+  citations_updated: '2026-07-06'
+
+- id: 182
+  uid: C148
+  title: 'EPIC: Effective Prompting for Imbalanced-Class Data Synthesis in Tabular Data Classification via Large Language Models'
+  url: https://arxiv.org/abs/2404.12404
+  authors: Jinhee Kim,* Taesung Kim,* and Jaegul Choo
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2024
+  acceptance_rate: 25.8
+  image: research_182.png
+  research_theme: Large Language Models & NLP
+  citation_count: 19
+  citations_updated: '2026-07-06'
+
+- id: 181
+  uid: C147
+  title: 'Do''s and Don''ts: Learning Desirable Skills with Instruction Videos'
+  url: https://arxiv.org/abs/2406.00324
+  authors: Hyunseung Kim, Byungkun Lee, Hojoon Lee, Dongyoon Hwang, Donghu Kim, and Jaegul Choo
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2024
+  acceptance_rate: 25.8
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 8
+  citations_updated: '2026-07-06'
+
+- id: 180
+  uid: C146
+  title: Effective Rank Analysis and Regularization for Enhanced 3D Gaussian Splatting
+  url: https://arxiv.org/abs/2406.11672
+  authors: Junha Hyung, Susung Hong, Sungwon Hwang, Jaeseong Lee, Jaegul Choo, and Jin-Hwa Kim
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2024
+  acceptance_rate: 25.8
+  image: research_180.png
+  research_theme: Visual Recognition & 3D
+  citation_count: 32
+  citations_updated: '2026-07-06'
+
+- id: 179
+  uid: C145
+  title: Towards Calibrated Robust Fine-Tuning of Vision-Language Models
+  url: https://arxiv.org/abs/2311.01723
+  authors: Changdae Oh,* Hyesu Lim,* Mijoo Kim, Dongyoon Han, Sangdoo Yun, Jaegul Choo, Alexander G Hauptmann, Zhi-Qi Cheng, and Kyungwoo Song
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2024
+  acceptance_rate: 25.8
+  image: research_179.png
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 46
+  citations_updated: '2026-07-06'
+
+- id: 178
+  uid: C144
+  title: Cross-Lingual Unlearning of Selective Knowledge in Multilingual Language Models
+  url: https://aclanthology.org/2024.findings-emnlp.630/
+  authors: Minseok Choi, Kyunghyun Min, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Findings of EMNLP
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 15
+  citations_updated: '2026-07-06'
+
+- id: 177
+  uid: C143
+  title: 'Forecasting Future International Events: A Reliable Dataset for Text-Based Event Modeling'
+  url: https://aclanthology.org/2024.findings-emnlp.526/
+  authors: Daehoon Gwak,* Junwoo Park,* Minho Park, ChaeHun Park, Hyunchan Lee, Edward Choi, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Findings of EMNLP
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 176
+  uid: C142
+  title: Training Spatial-Frequency Visual Prompts and Probabilistic Clusters for Accurate Black-Box Transfer Learning
+  url: https://arxiv.org/abs/2408.07944
+  authors: Wonwoo Cho, Kangyeol Kim, Saemee Choi, and Jaegul Choo
+  venue: MM
+  venue_fullname: ACM International Conference on Multimedia
+  year: 2024
+  acceptance_rate: 26.2
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 175
+  uid: C141
+  title: 'PairEval: Open-domain Dialogue Evaluation Metric with Pairwise Comparisons'
+  url: https://arxiv.org/abs/2404.01015
+  authors: ChaeHun Park, Minseok Choi, Dohyun Lee, and Jaegul Choo
+  venue: COLM
+  venue_fullname: Conference on Language Modeling
+  year: 2024
+  acceptance_rate: 28.8
+  image: research_175.png
+  research_theme: Large Language Models & NLP
+  citation_count: 17
+  citations_updated: '2026-07-06'
+
+- id: 174
+  uid: C140
+  title: 'Bones Can''t Be Triangles: Accurate and Efficient Vertebrae Keypoint Estimation through Collaborative Error Revision'
+  url: https://www.arxiv.org/abs/2409.03261
+  authors: Jinhee Kim,* Taesung Kim,* and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2024
+  acceptance_rate: 27.9
+  research_theme: Medical & Healthcare AI
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 173
+  uid: C139
+  title: 'TCAN: Animating Human Images with Temporally Consistent Pose Guidance using Diffusion Models'
+  url: https://arxiv.org/abs/2407.09012
+  authors: Jeongho Kim,* Min-Jung Kim,* Junsoo Lee, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2024
+  acceptance_rate: 27.9
+  research_theme: Generative Models & Diffusion
+  citation_count: 14
+  citations_updated: '2026-07-06'
+
+- id: 172
+  uid: C138
+  title: 'SelfSwapper: Self-Supervised Face Swapping via Shape-Agnostic Masked AutoEncoder'
+  url: https://arxiv.org/abs/2402.07370
+  authors: Jaeseong Lee,* Junha Hyung,* Sohyun Jeong, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2024
+  acceptance_rate: 27.9
+  research_theme: Generative Models & Diffusion
+  citation_count: 6
+  citations_updated: '2026-07-06'
+
+- id: 171
+  uid: C137
+  title: 'VEGS: View Extrapolation of Urban Scenes in 3D Gaussian Splatting using Learned Priors'
+  url: https://arxiv.org/abs/2407.02945
+  authors: Sungwon Hwang,* Min-Jung Kim,* Taewoong Kang, Jayeon Kang, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2024
+  acceptance_rate: 27.9
+  image: research_171.png
+  research_theme: Visual Recognition & 3D
+  citation_count: 30
+  citations_updated: '2026-07-06'
+
+- id: 170
+  uid: C136
+  title: Scaling Up Personalized Image Aesthetic Assessment via Task Vector Customization
+  url: https://arxiv.org/abs/2407.07176
+  authors: Jooyeol Yun, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2024
+  acceptance_rate: 27.9
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 7
+  citations_updated: '2026-07-06'
+
+- id: 169
+  uid: C135
+  title: Is User Feedback Always Informative? Retrieval Latent Defending for Semi-Supervised Domain Adaptation without Source Data
+  url: https://arxiv.org/abs/2407.15383
+  authors: Junha Song, Tae Soo Kim, Junha Kim, Gunhee Nam, Thijs Kooi, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2024
+  acceptance_rate: 27.9
+  research_theme: Visual Recognition & 3D
+  citation_count: 5
+  citations_updated: '2026-07-06'
+
+- id: 168
+  uid: J34
+  title: Unraveling the Role of Raman Modes in Evaluating the Degree of Reduction in Graphene Oxide via Explainable Artificial Intelligence
+  url: https://www.sciencedirect.com/science/article/abs/pii/S1748013224002226
+  authors: Jaekak Yoo,* Youngwoo Cho,* Dong Hyeon Kim, Jaeseok Kim, Tae Geol Lee, Seung Mi Lee, Jaegul Choo, and Mun Seok Jeong
+  details: Nano Today (IF=13.2 as of 2023)
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 17
+  citations_updated: '2026-07-06'
+
+- id: 167
+  uid: J33
+  title: 'A Computed Tomography–Based Fracture Prediction Model With Images of Vertebral Bones and Muscles by Employing Deep Learning: Development and Validation Study'
+  url: https://www.jmir.org/2024/1/e48535
+  authors: Sung Hye Kong, Wonwoo Cho, Sung Bae Park, Jaegul Choo, Jung Hee Kim, Sang Wan Kim, and Chan Soo Shin
+  venue: JMIR
+  venue_fullname: 'Journal of Medical Internet Research '
+  details: Vol. 26, e48535
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 11
+  citations_updated: '2026-07-06'
+
+- id: 166
+  uid: J32
+  title: Prediction of Treatment Response after Stereotactic Radiosurgery of Brain Metastasis using Deep Learning and Radiomics on Longitudinal MRI Data
+  url: https://www.nature.com/articles/s41598-024-60781-5
+  authors: Se Jin Cho, Wonwoo Cho, Dongmin Choi, Gyuhyeon Sim, So Yeong Jeong, Sung Hyun Baik, Yun Jung Bae, Byung Se Choi, Jae Hyoung Kim, Sooyoung Yoo, Jung Ho Han, Chae-Yong Kim, Jaegul Choo, and Leonard Sunwoo
+  details: Scientific Reports
+  year: 2024
+  acceptance_rate: 0.0
+  image: research_166.png
+  research_theme: Medical & Healthcare AI
+  citation_count: 18
+  citations_updated: '2026-07-06'
+
+- id: 165
+  uid: C134
+  title: 'Translation Deserves Better: Analyzing Translation Artifacts in Cross-lingual Visual Question Answering'
+  url: https://arxiv.org/abs/2406.02331
+  authors: ChaeHun Park,* Koanho Lee,* Hyesu Lim, Jaeseok Kim, Junmo Park, Yu-Jung Heo, Du-Seong Chang, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Findings of ACL
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 3
+  citations_updated: '2026-07-06'
+
+- id: 164
+  uid: C133
+  title: Protecting Privacy Through Approximating Optimal Parameters for Sequence Unlearning in Language Models
+  url: https://arxiv.org/abs/2406.14091
+  authors: Dohyun Lee,* Daniel Rim,* Minseok Choi, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Findings of ACL
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 12
+  citations_updated: '2026-07-06'
+
+- id: 163
+  uid: C132
+  title: A Simple Convolution Injector for Vision Transformer Towards Effective Adaptation in Visuo-Motor Control
+  url: https://arxiv.org/abs/2406.06072
+  authors: Dongyoon Hwang,* Byungkun Lee,* Hojoon Lee, Hyunseung Kim, and Jaegul Choo
+  venue: ICML
+  venue_fullname: International Conference on Machine Learning
+  year: 2024
+  acceptance_rate: 27.54
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 162
+  uid: C131
+  title: Investigating Pre-Training Objectives for Generalization in Visual Reinforcement Learning
+  url: https://arxiv.org/abs/2406.06037
+  authors: Donghu Kim,* Hojoon Lee,* Kyungmin Lee,* Dongyoon Hwang, and Jaegul Choo
+  venue: ICML
+  venue_fullname: International Conference on Machine Learning
+  year: 2024
+  acceptance_rate: 27.54
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 5
+  citations_updated: '2026-07-06'
+
+- id: 161
+  uid: C130
+  title: 'Slow and Steady Wins the Race: Maintaining Plasticity with Hare and Tortoise Networks'
+  url: https://arxiv.org/abs/2406.02596
+  authors: Hojoon Lee, Hyeonseo Cho, Hyunseung Kim, Donghu Kim, Dugki Min, Jaegul Choo, and Clare Lyle
+  venue: ICML
+  venue_fullname: International Conference on Machine Learning
+  year: 2024
+  acceptance_rate: 27.54
+  image: research_161.png
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 42
+  citations_updated: '2026-07-06'
+
+- id: 160
+  uid: C129
+  title: 'Pacer and Runner: Cooperative Learning Framework between Single- and Cross-Domain Sequential Recommendation'
+  url: https://arxiv.org/abs/2407.11245
+  authors: Chung Park, Taesan Kim, Hyungjun Yoon, Junui Hong, Yelim Yu, Mincheol Cho, Minsung Choi, and Jaegul Choo
+  venue: SIGIR
+  venue_fullname: International ACM SIGIR Conference on Research and Development in Information Retrieval
+  year: 2024
+  acceptance_rate: 20.1
+  image: research_160.png
+  code_url: https://github.com/cpark88/SyNCRec
+  research_theme: Time-Series & Data Mining
+  citation_count: 26
+  citations_updated: '2026-07-06'
+
+- id: 159
+  uid: C128
+  title: Enhancing Intrinsic Features for Debiasing via Investigating Class-Discerning Common Attributes in Bias-Contrastive Pair
+  url: https://arxiv.org/abs/2404.19250
+  authors: Jeonghoon Park,* Chaeyeon Chung,* Juyoung Lee, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 5
+  citations_updated: '2026-07-06'
+
+- id: 158
+  uid: C127
+  title: 'StableVITON: Learning Semantic Correspondence with Latent Diffusion Model for Virtual Try-On'
+  url: https://arxiv.org/abs/2312.01725
+  authors: Jeongho Kim, Gyojung Gu, Minho Park, Sunghyun Park, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2024
+  acceptance_rate: 0.0
+  image: research_158.png
+  research_theme: Generative Models & Diffusion
+  citation_count: 235
+  citations_updated: '2026-07-06'
+
+- id: 157
+  uid: C126
+  title: Self-Supervised Contrastive Forecasting
+  url: https://openreview.net/forum?id=nBCuRzjqK7
+  authors: Junwoo Park, Daehoon Gwak, Jaegul Choo, and Edward Choi
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2024
+  acceptance_rate: 31.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 156
+  uid: C125
+  title: Expression Domain Translation Network for Cross-domain Head Reenactment
+  url: https://arxiv.org/abs/2310.10073
+  authors: Taewoong Kang,* Jeongsik Oh,* Jaeseong Lee, Sunghyun Park, and Jaegul Choo
+  venue: ICASSP
+  venue_fullname: IEEE International Conference on Acoustics, Speech and Signal Processing
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 155
+  uid: C124
+  title: 'MagiCapture: High-Resolution Multi-Concept Portrait Customization'
+  url: https://arxiv.org/abs/2309.06895
+  authors: Junha Hyung,* Jaeyo Shin,* and Jaegul Choo
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  year: 2024
+  acceptance_rate: 23.75
+  research_theme: Generative Models & Diffusion
+  citation_count: 26
+  citations_updated: '2026-07-06'
+
+- id: 154
+  uid: C123
+  title: 'iDet3D: Towards Efficient Interactive Object Detection for LiDAR Point Clouds'
+  url: https://arxiv.org/abs/2312.15449
+  authors: Dongmin Choi, Wonwoo Cho, Kangyeol Kim, and Jaegul Choo
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  year: 2024
+  acceptance_rate: 23.75
+  research_theme: Visual Recognition & 3D
+  citation_count: 5
+  citations_updated: '2026-07-06'
+
+- id: 153
+  uid: C122
+  title: 'When Model Meets New Normals: Test-time Adaptation for Unsupervised Time-series Anomaly Detection'
+  url: https://arxiv.org/abs/2312.11976
+  authors: Dongmin Kim, Sunghyun Park, and Jaegul Choo
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  year: 2024
+  acceptance_rate: 23.75
+  image: research_153.jpg
+  research_theme: Time-Series & Data Mining
+  citation_count: 49
+  citations_updated: '2026-07-06'
+
+- id: 152
+  uid: C121
+  title: 'LensNeRF: Rethinking Volume Rendering based on Thin-Lens Camera Model'
+  url: https://openaccess.thecvf.com/content/WACV2024/html/Kim_LensNeRF_Rethinking_Volume_Rendering_Based_on_Thin-Lens_Camera_Model_WACV_2024_paper.html
+  authors: Min-Jung Kim, Gyojung Gu, and Jaegul Choo
+  venue: WACV
+  venue_fullname: Winter Conference on Applications of Computer Vision
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 5
+  citations_updated: '2026-07-06'
+
+- id: 151
+  uid: C120
+  title: 'Slice and Conquer: A Planar-to-3D Framework for Efficient Interactive Segmentation of Volumetric Images'
+  url: https://openaccess.thecvf.com/content/WACV2024/html/Cho_Slice_and_Conquer_A_Planar-to-3D_Framework_for_Efficient_Interactive_Segmentation_WACV_2024_paper.html
+  authors: Wonwoo Cho, Dongmin Choi, Hyesu Lim, Jinho Choi, Saemee Choi, Hyun-seok Min, Sungbin Lim, and Jaegul Choo
+  venue: WACV
+  venue_fullname: Winter Conference on Applications of Computer Vision
+  year: 2024
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 150
+  uid: C119
+  title: 'SimCKP: Simple Contrastive Learning of Keyphrase Representations'
+  url: https://aclanthology.org/2023.findings-emnlp.199/
+  authors: Minseok Choi, Chaeheon Gwak, Seho Kim, Si Hyeong Kim, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Findings of EMNLP
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 7
+  citations_updated: '2026-07-06'
+
+- id: 149
+  uid: C118
+  title: 'AniEE: A Dataset of Animal Experimental Literature for Event Extraction'
+  url: https://aclanthology.org/2023.findings-emnlp.863/
+  authors: Dohee Kim,* Ra Yoo,* Soyoung Yang, Hee Yang, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Findings of EMNLP
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 148
+  uid: C117
+  title: Towards Formality-Aware Neural Machine Translation by Leveraging Context Information
+  url: https://aclanthology.org/2023.findings-emnlp.494/
+  authors: Dohee Kim,* Yujin Baek,* Soyoung Yang, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Short Paper, Findings of EMNLP
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 147
+  uid: C116
+  title: Learning to Discover Skills through Guidance
+  url: https://arxiv.org/abs/2310.20178v2
+  authors: Hyunseung Kim,* Byungkun Lee,* Sejik Park, Hojoon Lee, Dongyoon Hwang, Kyushik Min, and Jaegul Choo
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2023
+  acceptance_rate: 26.1
+  image: research_147.png
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 13
+  citations_updated: '2026-07-06'
+
+- id: 146
+  uid: C115
+  title: 'PLASTIC: Improving Input and Label Plasticity for Sample Efficient Reinforcement Learning'
+  url: https://arxiv.org/abs/2306.10711
+  authors: Hojoon Lee,* Hanseul Cho,* Hyunseung Kim,* Daehoon Gwak, Joonkee Kim, Jaegul Choo, Se-Young Yun, and Chulhee Yun
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2023
+  acceptance_rate: 26.1
+  image: research_146.png
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 48
+  citations_updated: '2026-07-06'
+
+- id: 145
+  uid: C114
+  title: 'HPC ClusterScape: Increasing Transparency and Efficiency of Shared High-Performance Computing Clusters for Large-scale AI Models'
+  url: https://arxiv.org/abs/2310.02120
+  authors: Heungseok Park, Aeree Cho, Hyojun Jeon, Hayoung Lee, Youngil Yang, Sungjae Lee, Heungsub Lee, and Jaegul Choo
+  venue: VDS
+  venue_fullname: Visualization in Data Science
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 4
+  citations_updated: '2026-07-06'
+
+- id: 144
+  uid: C113
+  title: 'PRiSM: Enhancing Low-Resource Document-Level Relation Extraction with Relation-Aware Score Calibration'
+  url: https://arxiv.org/abs/2309.13869
+  authors: Minseok Choi, Hyesu Lim, and Jaegul Choo
+  venue: IJCNLP-AACL
+  venue_fullname: International Joint Conference on Natural Language Processing and the Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics
+  details: Short Paper, Findings of IJCNLP-AACL
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 4
+  citations_updated: '2026-07-06'
+
+- id: 143
+  uid: C112
+  title: Learning to Diversify Neural Text Generation via Degenerative Model
+  url: https://arxiv.org/abs/2309.12619
+  authors: Jimin Hong,* ChaeHun Park,* and Jaegul Choo
+  venue: IJCNLP-AACL
+  venue_fullname: International Joint Conference on Natural Language Processing and the Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics
+  details: Short Paper, Findings of IJCNLP-AACL
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 142
+  uid: C111
+  title: 'FedGeo: Privacy-Preserving User Next Location Prediction with Federated Learning'
+  url: https://arxiv.org/abs/2312.04594
+  authors: Chung Park, Taekyoon Choi, Taesan Kim, Mincheol Cho, Junui Hong, Minsung Choi, and Jaegul Choo
+  venue: SIGSPATIAL
+  venue_fullname: ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems
+  year: 2023
+  acceptance_rate: 20.11
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 8
+  citations_updated: '2026-07-06'
+
+- id: 141
+  uid: C110
+  title: 'ST-RAP: A Spatio-Temporal Framework for Real Estate Appraisal'
+  url: https://dl.acm.org/doi/10.1145/3583780.3615168
+  authors: Hojoon Lee,* Hawon Jeong,* Byungkun Lee,* Kyungyup Daniel Lee, and Jaegul Choo
+  venue: CIKM
+  venue_fullname: ACM International Conference on Information and Knowledge Management
+  details: Short Paper
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 9
+  citations_updated: '2026-07-06'
+
+- id: 140
+  uid: C109
+  title: 'Cracking the Code of Negative Transfer: A Cooperative Game Theoretic Approach for Cross-Domain Sequential Recommendation'
+  url: https://arxiv.org/abs/2311.13188
+  authors: Chung Park, Taesan Kim, Taekyoon Choi, Junui Hong, Yelim Yu, Mincheol Cho, Kyunam Lee, Sungil Ryu, Hyungjun Yoon, Minsung Choi, and Jaegul Choo
+  venue: CIKM
+  venue_fullname: ACM International Conference on Information and Knowledge Management
+  year: 2023
+  acceptance_rate: 0.0
+  image: research_140.png
+  research_theme: Time-Series & Data Mining
+  citation_count: 21
+  citations_updated: '2026-07-06'
+
+- id: 139
+  uid: C108
+  title: 'Shortcut-V2V: Compression Framework for Video-to-Video Translation based on Temporal Redundancy Reduction'
+  url: https://arxiv.org/abs/2308.08011
+  authors: Chaeyeon Chung,* Yeojeong Park,* Seunghwan Choi, Munkhsoyol Ganbat, and Jaegul Choo
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 4
+  citations_updated: '2026-07-06'
+
+- id: 138
+  uid: C107
+  title: Learning to Generate Semantic Layouts for Higher Text-Image Correspondence in Text-to-Image Synthesis
+  url: https://arxiv.org/abs/2308.08157
+  authors: Minho Park,* Jooyeol Yun,* Seunghwan Choi, and Jaegul Choo
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 12
+  citations_updated: '2026-07-06'
+
+- id: 137
+  uid: C106
+  title: Towards Open-Set Test-Time Adaptation Utilizing the Wisdom of Crowds in Entropy Minimization
+  url: https://arxiv.org/abs/2308.06879
+  authors: Jungsoo Lee, Debasmit Das, Jaegul Choo, and Sungha Choi
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  image: research_137.png
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 55
+  citations_updated: '2026-07-06'
+
+- id: 136
+  uid: C105
+  title: Label Shift Adapter for Test-Time Adaptation under Covariate and Label Shifts
+  url: https://arxiv.org/abs/2308.08810
+  authors: Sunghyun Park, Seunghan Yang, Jaegul Choo, and Sungrack Yun
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  image: research_136.png
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 29
+  citations_updated: '2026-07-06'
+
+- id: 135
+  uid: C104
+  title: 'FaceCLIPNeRF: Text-driven 3D Face Manipulation using Deformable Neural Radiance Fields'
+  url: https://arxiv.org/abs/2307.11418
+  authors: Sungwon Hwang, Junha Hyung, Daejin Kim, Min-Jung Kim, and Jaegul Choo
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 17
+  citations_updated: '2026-07-06'
+
+- id: 134
+  uid: C103
+  title: 'CAFA: Class-Aware Feature Alignment for Test-time Adaptation'
+  url: https://arxiv.org/abs/2206.00205
+  authors: Sanghun Jung, Jungsoo Lee, Nanhee Kim, Amirreza Shaban, Byron Boots, and Jaegul Choo
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  image: research_134.png
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 28
+  citations_updated: '2026-07-06'
+
+- id: 133
+  uid: C102
+  title: 3D-Aware Generative Model for Improved Side-View Image Synthesis
+  url: https://arxiv.org/abs/2309.10388
+  authors: Kyungmin Jo,* Wonjoon Jin,* Jaegul Choo, Hyunjoon Lee, and Sunghyun Cho
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 5
+  citations_updated: '2026-07-06'
+
+- id: 132
+  uid: C101
+  title: Towards Physically Reliable Molecular Representation Learning
+  url: https://proceedings.mlr.press/v216/yi23a.html
+  authors: Seunghoon Yi, Youngwoo Cho, Jinhwan Sul, Seung Woo Ko, Soo Kyung Kim, , Jaegul Choo, Hongkee Yoon, and Joonseok Lee
+  venue: UAI
+  venue_fullname: Conference on Uncertainty in Artificial Intelligence
+  details2: Accepted as Oral Presentation (3.1% acceptance rate)
+  year: 2023
+  acceptance_rate: 0.0
+  award: Oral
+  research_theme: Time-Series & Data Mining
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 131
+  uid: C100
+  title: Pre-training Contextual Location Embeddings in Personal Trajectories via Efficient Hierarchical Location Representations
+  url: https://arxiv.org/abs/2310.01252
+  authors: Chung Park, TaeSan Kim, Junui Hong, Minsung Choi, and Jaegul Choo
+  venue: ECML/PKDD
+  venue_fullname: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
+  year: 2023
+  acceptance_rate: 23.97
+  research_theme: Time-Series & Data Mining
+  citation_count: 5
+  citations_updated: '2026-07-06'
+
+- id: 130
+  uid: C99
+  title: Deep Imbalanced Time-series Forecasting via Local Discrepancy Density
+  url: https://arxiv.org/abs/2302.13563
+  authors: Junwoo Park, Jungsoo Lee, Youngin Cho, Woncheol Shin, Dongmin Kim, Jaegul Choo, and Edward Choi
+  venue: ECML/PKDD
+  venue_fullname: European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases
+  year: 2023
+  acceptance_rate: 23.97
+  research_theme: Time-Series & Data Mining
+  citation_count: 15
+  citations_updated: '2026-07-06'
+
+- id: 129
+  uid: C98
+  title: 'HistRED: A Historical Document-Level Relation Extraction Dataset'
+  url: https://aclanthology.org/2023.acl-long.180/
+  authors: Soyoung Yang, Minseok Choi, Youngwoo Cho, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Long Paper
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 17
+  citations_updated: '2026-07-06'
+
+- id: 128
+  uid: C97
+  title: Towards Accurate Translation via Semantically Appropriate Application of Lexical Constraints
+  url: https://aclanthology.org/2023.findings-acl.298/
+  authors: Yujin Baek,* Koanho Lee,* Dayeon Ki, Hyoung-Gyu Lee, Cheonbok Park, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Findings of ACL
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 6
+  citations_updated: '2026-07-06'
+
+- id: 127
+  uid: C96
+  title: 'DEnsity: Open-domain Dialogue Evaluation Metric using Density Estimation'
+  url: https://aclanthology.org/2023.findings-acl.896/
+  authors: ChaeHun Park, Seungil Cha Lee, Daniel Rim, and Jaegul Choo
+  venue: ACL
+  venue_fullname: Annual Meeting of the Association for Computational Linguistics
+  details: Findings of ACL
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 6
+  citations_updated: '2026-07-06'
+
+- id: 126
+  uid: J31
+  title: Explainable Artificial Intelligence Approach to Identify the Origin of Phonon-Assisted Emission in WSe2 Monolayer
+  url: https://onlinelibrary.wiley.com/doi/full/10.1002/aisy.202200463
+  authors: Jaekak Yoo,* Youngwoo Cho,* Byeonggeun Jeong, Soo Ho Choi, Ki Kang Kim, Seong Chu Lim, Seung Mi Lee, Jaegul Choo, and Mun Seok Jeong
+  details: Advanced Intelligent Systems
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 15
+  citations_updated: '2026-07-06'
+
+- id: 125
+  uid: C95
+  title: On the Importance of Feature Decorrelation for Unsupervised Representation Learning in Reinforcement Learning
+  url: https://arxiv.org/abs/2306.05637
+  authors: Hojoon Lee, Koanho Lee, Dongyoon Hwang, Hyunho Lee, Byungkun Lee, and Jaegul Choo
+  venue: ICML
+  venue_fullname: International Conference on Machine Learning
+  year: 2023
+  acceptance_rate: 27.94
+  research_theme: Reinforcement Learning & Robotics
+  citation_count: 11
+  citations_updated: '2026-07-06'
+
+- id: 124
+  uid: C94
+  title: Perspective Projection-Based 3D CT Reconstruction from Biplanar X-rays
+  url: https://arxiv.org/abs/2303.05297
+  authors: Daeun Kyung,* Kyungmin Jo,* Jaegul Choo, Joonseok Lee, and Edward Choi
+  venue: ICASSP
+  venue_fullname: IEEE International Conference on Acoustics, Speech and Signal Processing
+  details: Best Student Paper Award
+  year: 2023
+  acceptance_rate: 0.0
+  image: research_124.png
+  award: Best Student Paper
+  research_theme: Medical & Healthcare AI
+  citation_count: 40
+  citations_updated: '2026-07-06'
+
+- id: 123
+  uid: C93
+  title: Local 3D Editing via 3D Distillation of CLIP Knowledge
+  url: https://arxiv.org/abs/2306.12570
+  authors: Junha Hyung, Sungwon Hwang, Daejin Kim, Hyunji Lee, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2023
+  acceptance_rate: 25.78
+  research_theme: Visual Recognition & 3D
+  citation_count: 29
+  citations_updated: '2026-07-06'
+
+- id: 122
+  uid: C92
+  title: 'PePe: Personalized Post-editing Model Utilizing User-generated Post-edits'
+  url: https://arxiv.org/abs/2209.10139
+  authors: Jihyeon Lee,* TaeHee Kim,* Yunwon Tae,* Cheonbok Park, and Jaegul Choo
+  venue: EACL
+  venue_fullname: Conference of the European Chapter of the Association for Computational Linguistics
+  details: Findings of EACL
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 121
+  uid: C91
+  title: 'TTN: A Domain-Shift Aware Batch Normalization in Test-Time Adaptation'
+  url: https://openreview.net/forum?id=EQfeudmWLQ
+  authors: Hyesu Lim, Byeonggeun Kim, Jaegul Choo, and Sungha Choi
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2023
+  acceptance_rate: 31.8
+  image: research_121.png
+  research_theme: Efficient & Adaptation Methods
+  citation_count: 134
+  citations_updated: '2026-07-06'
+
+- id: 120
+  uid: C90
+  title: Revisiting the Importance of Amplifying Bias for Debiasing
+  url: https://arxiv.org/abs/2205.14594
+  authors: Jungsoo Lee,* Jeonghoon Park,* Daeyoung Kim,* Juyoung Lee, Edward Choi, and Jaegul Choo
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  year: 2023
+  acceptance_rate: 19.6
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 30
+  citations_updated: '2026-07-06'
+
+- id: 119
+  uid: C89
+  title: Guiding Users to Where to Give Color Hints for Efficient Interactive Sketch Colorization via Unsupervised Region Prioritization
+  url: https://arxiv.org/abs/2210.14270
+  authors: Youngin Cho,* Junsoo Lee,* Soyoung Yang, Juntae Kim, Yeojeong Park, Haneol Lee, Mohammad Azam Khan, Daesik Kim, and Jaegul Choo
+  venue: WACV
+  venue_fullname: Winter Conference on Applications of Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 3
+  citations_updated: '2026-07-06'
+
+- id: 118
+  uid: C88
+  title: Training Auxiliary Prototypical Classifiers for Explainable Anomaly Detection in Medical Image Segmentation
+  url: https://openaccess.thecvf.com/content/WACV2023/html/Cho_Training_Auxiliary_Prototypical_Classifiers_for_Explainable_Anomaly_Detection_in_Medical_WACV_2023_paper.html
+  authors: Wonwoo Cho, Jeonghoon Park, and Jaegul Choo
+  venue: WACV
+  venue_fullname: Winter Conference on Applications of Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 8
+  citations_updated: '2026-07-06'
+
+- id: 117
+  uid: C87
+  title: 'CG-NeRF: Conditional Generative Neural Radiance Fields for 3D-aware Image Synthesis'
+  url: https://arxiv.org/abs/2112.03517
+  authors: Kyungmin Jo,* Gyumin Shim,* Sanghun Jung, Soyoung Yang, and Jaegul Choo
+  venue: WACV
+  venue_fullname: Winter Conference on Applications of Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 26
+  citations_updated: '2026-07-06'
+
+- id: 116
+  uid: C85
+  title: 'Rethinking Style Transformer by Energy-based Interpretation: Adversarial Unsupervised Style Transfer using Pretrained Model'
+  url: https://openreview.net/forum?id=rqONayCTQKl
+  authors: Hojun Cho, Dohee Kim, Seungwoo Ryu, ChaeHun Park, Hyungjong Noh, Jeong-in Hwang, Minseok Choi, Edward Choi, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Long Paper
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 115
+  uid: C84
+  title: 'PNEG: Prompt-based Negative Response Generation for Dialogue Response Selection Task'
+  url: https://arxiv.org/abs/2210.17238
+  authors: Nyoungwoo Lee, ChaeHun Park, Ho-Jin Choi, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Short Paper
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 6
+  citations_updated: '2026-07-06'
+
+- id: 114
+  uid: C83
+  title: 'WaveBound: Dynamic Error Bounds for Stable Time Series Forecasting'
+  url: https://arxiv.org/abs/2210.14303
+  authors: Youngin Cho,* Daejin Kim,* Dongmin Kim, Mohammad Azam Khan, and Jaegul Choo
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2022
+  acceptance_rate: 25.6
+  research_theme: Time-Series & Data Mining
+  citation_count: 4
+  citations_updated: '2026-07-06'
+
+- id: 113
+  uid: C82
+  title: Mining Multi-Label Samples from Single Positive Labels
+  url: https://arxiv.org/abs/2206.05764
+  authors: Youngin Cho,* Daejin Kim,* Mohammad Azam Khan, and Jaegul Choo
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  year: 2022
+  acceptance_rate: 25.6
+  research_theme: Visual Recognition & 3D
+  citation_count: 9
+  citations_updated: '2026-07-06'
+
+- id: 112
+  uid: C81
+  title: 'CEDe: A collection of expert-curated datasets with atom-level entity annotations for Optical Chemical Structure Recognition'
+  url: https://openreview.net/forum?id=9K-8l0WgSK3&referrer=%5Bthe%20profile%20of%20Honglak%20Lee%5D(%2Fprofile%3Fid%3D~Honglak_Lee2)
+  authors: Rodrigo Hormazabal, Changyoung Park, Soonyoung Lee, Sehui Han, Yeonsik Jo, Jaewan Lee, Ahra Jo, Seung Hwan Kim, Jaegul Choo, Moontae Lee, and Honglak Lee
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  details: Datasets and Benchmarks Track
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 10
+  citations_updated: '2026-07-06'
+
+- id: 111
+  uid: C86
+  title: 'iColoriT: Towards Propagating Local Hint to the Right Region in Interactive Colorization by Leveraging Vision Transformer'
+  url: https://arxiv.org/abs/2207.06831
+  authors: Sanghyeon Lee,* JooYeol Yun,* Minho Park,* and Jaegul Choo
+  venue: WACV
+  venue_fullname: Winter Conference on Applications of Computer Vision
+  year: 2023
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 110
+  uid: C80
+  title: Reweighting Strategy based on Synthetic Data Identification for Sentence Similarity
+  url: https://arxiv.org/abs/2208.13376
+  authors: TaeHee Kim,* ChaeHun Park,* Jimin Hong, Radhika Dua, Edward Choi, and Jaegul Choo
+  venue: COLING
+  venue_fullname: International Conference on Computational Linguistics
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 109
+  uid: C79
+  title: Residual Correction in Real-Time Traffic Forecasting
+  url: https://arxiv.org/abs/2209.05406
+  authors: Daejin Kim,* Youngin Cho,* Dongmin Kim, Cheonbok Park, and Jaegul Choo
+  venue: CIKM
+  venue_fullname: ACM International Conference on Information and Knowledge Management
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 16
+  citations_updated: '2026-07-06'
+
+- id: 108
+  uid: J30
+  title: A Visual Analytics System for Improving Traffic Forecasting Models
+  url: https://arxiv.org/abs/2208.04350
+  authors: Seungmin Jin, Hyunwook Lee, Cheonbok Park, Hyeshin Chu, Yunwon Tae, Jaegul Choo, and Sungahn Ko
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  year: 2023
+  acceptance_rate: 26.5
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 22
+  citations_updated: '2026-07-06'
+
+- id: 107
+  uid: C78
+  title: 'AnimeCeleb: Large-Scale Animation CelebHeads Dataset for Head Reenactment'
+  url: https://arxiv.org/abs/2111.07640
+  authors: Kangyeol Kim,* Sunghyun Park,* Jaeseong Lee,* Sunghyo Chung, Junsoo Lee, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 16
+  citations_updated: '2026-07-06'
+
+- id: 106
+  uid: C77
+  title: 'Style Your Hair: Latent Optimization for Pose-Invariant Hairstyle Transfer via Local-Style-Aware Hair Alignment'
+  url: https://arxiv.org/abs/2208.07765
+  authors: Taewoo Kim,* Chaeyeon Chung,* Yoonseo Kim,* Sunghyun Park, Kangyeol Kim, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 31
+  citations_updated: '2026-07-06'
+
+- id: 105
+  uid: C76
+  title: High-Resolution Virtual Try-On with Misalignment and Occlusion-Handled Conditions
+  url: https://arxiv.org/abs/2206.14180
+  authors: SangYun Lee,* Gyojung Gu,* Sunghyun Park, Seunghwan Choi, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2022
+  acceptance_rate: 0.0
+  image: research_105.jpg
+  research_theme: Generative Models & Diffusion
+  citation_count: 212
+  citations_updated: '2026-07-06'
+
+- id: 104
+  uid: C75
+  title: Towards Accurate Open-Set Recognition via Background-Class Regularization
+  url: https://arxiv.org/abs/2207.10287
+  authors: Wonwoo Cho and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 24
+  citations_updated: '2026-07-06'
+
+- id: 103
+  uid: C74
+  title: 'ReFu: Refine and Fuse the Unobserved View for Detail-Preserving Single-Image 3D Human Reconstruction'
+  url: https://arxiv.org/abs/2211.04753
+  authors: Gyumin Shim,* Minsoo Lee,* and Jaegul Choo
+  venue: MM
+  venue_fullname: ACM International Conference on Multimedia
+  year: 2022
+  acceptance_rate: 27.9
+  research_theme: Visual Recognition & 3D
+  citation_count: 7
+  citations_updated: '2026-07-06'
+
+- id: 102
+  uid: C73
+  title: Morphology-Aware Interactive Keypoint Estimation
+  url: https://arxiv.org/abs/2209.07163
+  authors: Jinhee Kim,* Taesung Kim,* Taewoo Kim, Jaegul Choo, Dong-Wook Kim, Byungduk Ahn, In-Seok Song, and Yoon-Ji Kim
+  venue: MICCAI
+  venue_fullname: International Conference on Medical Image Computing and Computer Assisted Intervention
+  details2: (13% first-round provisional acceptance rate)
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 5
+  citations_updated: '2026-07-06'
+
+- id: 101
+  uid: C72
+  title: 'Enemy Spotted: In-game Gun Sound Dataset for Gunshot Classification and Localization'
+  url: https://arxiv.org/abs/2210.05917
+  authors: Junwoo Park, Youngwoo Cho, Gyuhyeon Sim, Hojoon Lee, and Jaegul Choo
+  venue: CoG
+  venue_fullname: IEEE Conference on Games
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 14
+  citations_updated: '2026-07-06'
+
+- id: 100
+  uid: C71
+  title: 'DASH: Visual Analytics for Debiasing Image Classification via User-Driven Synthetic Data Augmentation'
+  url: https://research.ibm.com/publications/dash-visual-analytics-for-debiasing-image-classification-via-user-driven-synthetic-data-augmentation
+  authors: Bum Chul Kwon, Jungsoo Lee, Chaeyeon Chung, Nyoungwoo Lee, Ho-Jin Choi, and Jaegul Choo
+  venue: EuroVis
+  venue_fullname: EG/VGTC Conference on Visualization
+  details: Short Paper
+  details2: Honorable Mention Award
+  year: 2022
+  acceptance_rate: 0.0
+  award: Honorable Mention
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 11
+  citations_updated: '2026-07-06'
+
+- id: 99
+  uid: C70
+  title: Towards Validating Long-Term User Feedbacks in Interactive Recommendation Systems
+  url: https://dl.acm.org/doi/abs/10.1145/3477495.3531869
+  authors: Hojoon Lee, Dongyoon Hwang, Kyushik Min, and Jaegul Choo
+  venue: SIGIR
+  venue_fullname: International ACM SIGIR Conference on Research and Development in Information Retrieval
+  details: Short Paper
+  details2: Best Short Paper Honorable Mention Award
+  year: 2022
+  acceptance_rate: 0.3
+  award: Honorable Mention
+  research_theme: Time-Series & Data Mining
+  citation_count: 6
+  citations_updated: '2026-07-06'
+
+- id: 98
+  uid: C69
+  title: 'DraftRec: Personalized Draft Recommendation for Victory in Multi-Player Online Battle Arena Games'
+  url: https://arxiv.org/abs/2204.12750
+  authors: Hojoon Lee,* Dongyoon Hwang,* Hyunseung Kim, Byungkun Lee, and Jaegul Choo
+  venue: WWW
+  venue_fullname: International World Wide Web Conference
+  year: 2022
+  acceptance_rate: 0.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 18
+  citations_updated: '2026-07-06'
+
+- id: 97
+  uid: C68
+  title: Reversible Instance Normalization for Accurate Time-Series Forecasting against Distribution Shift
+  url: https://openreview.net/forum?id=cGDAkQo1C0p
+  authors: Taesung Kim,* Jinhee Kim,* Yunwon Tae, Cheonbok Park, Jang-Ho Choi, and Jaegul Choo
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2022
+  acceptance_rate: 0.0
+  image: research_97.png
+  research_theme: Time-Series & Data Mining
+  citation_count: 1146
+  citations_updated: '2026-07-06'
+
+- id: 96
+  uid: C67
+  title: 'PASTA: Parallel Spatio-Temporal Attention with Spatial Auto-Correlation Gating for Fine-Grained Crowd Flows Prediction'
+  url: https://link.springer.com/chapter/10.1007/978-3-031-05933-9_28
+  authors: Chung Park, Junui Hong, Cheonbok Park, Taesan Kim, Minsung Choi, and Jaegul Choo
+  venue: PAKDD
+  venue_fullname: Pacific-Asia Conference on Knowledge Discovery and Data Mining
+  year: 2022
+  acceptance_rate: 19.3
+  research_theme: Time-Series & Data Mining
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 95
+  uid: C66
+  title: 'HairFIT: Pose-Invariant Hairstyle Transfer via Flow-based Hair Alignment and Semantic-Region-Aware Inpainting'
+  url: https://www.bmvc2021-virtualconference.com/assets/papers/0579.pdf
+  authors: Chaeyeon Chung,* Taewoo Kim,* Hyelin Nam,* Seunghwan Choi, Gyojung Gu, Sunghyun Park, and Jaegul Choo
+  venue: BMVC
+  venue_fullname: British Machine Vision Conference
+  details2: Accepted as Oral Presentation (3.6% acceptance rate)
+  year: 2021
+  acceptance_rate: 0.0
+  image: research_95.png
+  award: Oral
+  research_theme: Generative Models & Diffusion
+  citation_count: 13
+  citations_updated: '2026-07-06'
+
+- id: 94
+  uid: C65
+  title: Improving Face Recognition with Large Age Gaps by Learning to Distinguish Children
+  url: https://arxiv.org/abs/2110.11630
+  authors: Jungsoo Lee,* Jooyeol Yun,* Sunghyun Park, Yonggyu Kim, and Jaegul Choo
+  venue: BMVC
+  venue_fullname: British Machine Vision Conference
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 7
+  citations_updated: '2026-07-06'
+
+- id: 93
+  uid: C64
+  title: Continuous-Time Video Generation via Learning Motion Dynamics with Neural ODE
+  url: https://arxiv.org/abs/2112.10960
+  authors: Kangyeol Kim,* Sunghyun Park,* Junsoo Lee, Joonseok Lee, Sookyung Kim, Jaegul Choo, and Edward Choi
+  venue: BMVC
+  venue_fullname: British Machine Vision Conference
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 92
+  uid: J1
+  title: 'iVisClustering: An Interactive Visual Clustering for Documents via Topic Modeling'
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2012.03108.x
+  authors: Hanseung Lee, Jaeyeon Kihm, Jaegul Choo, John Stasko, and Haesun Park
+  venue: CGF
+  venue_fullname: Computer Graphics Forum
+  details: Volume 31, Issue 3pt3, pages 1155-1164
+  year: 2012
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+
+- id: 91
+  uid: J2
+  title: Combining Computational Analyses and Interactive Visualization for Document Exploration and Sensemaking in Jigsaw
+  url: https://ieeexplore.ieee.org/document/6392833
+  authors: Carsten Görg, Zhicheng Liu, Jaeyeon Kihm, Jaegul Choo, Haesun Park, and John Stasko
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  details: Volume 19, Number 10, pages 1646-1663
+  year: 2013
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 102
+  citations_updated: '2026-07-06'
+
+- id: 90
+  uid: J3
+  title: Customizing Computational Methods for Visual Analytics with Big Data
+  url: https://ieeexplore.ieee.org/document/6506085
+  authors: Jaegul Choo and Haesun Park
+  venue: CG&A
+  venue_fullname: IEEE Computer Graphics and Applications
+  details: Volume 33, Issue 4, pages 22-28
+  year: 2013
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 66
+  citations_updated: '2026-07-06'
+
+- id: 89
+  uid: J4
+  title: 'UTOPIAN: User-driven Topic Modeling Based on Interactive Nonnegative Matrix Factorization'
+  url: https://ieeexplore.ieee.org/abstract/document/6634167
+  authors: Jaegul Choo, Changhyun Lee, Chandan K. Reddy, and Haesun Park
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  details: Volume 19, Number 12, pages 1992-2001
+  year: 2013
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 305
+  citations_updated: '2026-07-06'
+
+- id: 88
+  uid: J5
+  title: Weakly Supervised Nonnegative Matrix Factorization for User-driven Clustering
+  url: https://dl.acm.org/doi/10.1007/s10618-014-0384-8
+  authors: Jaegul Choo, Changhyun Lee, Chandan K. Reddy, and Haesun Park
+  venue: DMKD
+  venue_fullname: Data Mining and Knowledge Discovery
+  details: Volume 29, Number 6, pages 1598-1621
+  year: 2015
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 32
+  citations_updated: '2026-07-06'
+
+- id: 87
+  uid: J6
+  title: Doubly Supervised Embedding based on Class Labels and Intrinsic Clusters for High-Dimensional Data Visualization
+  url: https://www.semanticscholar.org/paper/Doubly-supervised-embedding-based-on-class-labels-Kim-Choo/cdbed8856cec7c94af684becc7be714ff843e73d
+  authors: Hannah Kim, Jaegul Choo, Chandan K. Reddy, and Haesun Park
+  details: Neurocomputing, Volume 150, Part B, Pages 570-582
+  year: 2015
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 9
+  citations_updated: '2026-07-06'
+
+- id: 86
+  uid: J7
+  title: 'VisOHC: Designing Visual Analytics for Online Health Communities'
+  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4638132/
+  authors: Bum Chul Kwon, Sung-Hee Kim, Sukwon Lee, Jaegul Choo, Jina Huh, and Ji Soo Yi
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  details: Volume 22, Number 1, pages 71-80
+  year: 2016
+  acceptance_rate: 22.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 53
+  citations_updated: '2026-07-06'
+
+- id: 85
+  uid: J8
+  title: 'InterAxis: Steering Scatterplot Axes via Observation-Level Interaction'
+  url: https://ieeexplore.ieee.org/document/7192671
+  authors: Hannah Kim, Jaegul Choo, Haesun Park, and Alex Endert
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  details: Volume 22, Number 1, pages 131-140
+  year: 2016
+  acceptance_rate: 22.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 109
+  citations_updated: '2026-07-06'
+
+- id: 84
+  uid: J9
+  title: Personas in Online Health Communities
+  url: https://pubmed.ncbi.nlm.nih.gov/27568913/
+  authors: Jina Huh, Bum Chul Kwon, Sung-Hee Kim, Sukwon Lee, Jaegul Choo, Jihoon Kim, Min-Je Choi, and Ji Soo Yi
+  venue: JBI
+  venue_fullname: Journal of Biomedical Informatics
+  details: Volume 63, pages 212-225
+  year: 2016
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 89
+  citations_updated: '2026-07-06'
+
+- id: 83
+  uid: J10
+  title: 'TopicLens: Efficient Multi-Level Visual Topic Exploration of Large-Scale Document Collections'
+  url: https://ieeexplore.ieee.org/document/7539597
+  authors: Minjeong Kim, Kyeongpil Kang, Deokgun Park, Jaegul Choo, and Niklas Elmqvist
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  details: Volume 23, Number 1, pages 151-160
+  year: 2017
+  acceptance_rate: 21.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 92
+  citations_updated: '2026-07-06'
+
+- id: 82
+  uid: J11
+  title: 'AxiSketcher: Interactive Nonlinear Axis Mapping of Visualizations through User Drawings'
+  url: https://ieeexplore.ieee.org/document/7534876
+  authors: Bum Chul Kwon, Hannah Kim, Emily Wall, Jaegul Choo, Haesun Park, and Alex Endert
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  details: Volume 23, Number 1, pages 221-230
+  year: 2017
+  acceptance_rate: 21.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 75
+  citations_updated: '2026-07-06'
+
+- id: 81
+  uid: J12
+  title: 'When Bitcoin Encounters Information in an Online Forum: Using Text Mining to Analyse User Opinions and Predict Value Fluctuation'
+  url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0177630
+  authors: Young Bin Kim, Jurim Lee, Nuri Park, Jaegul Choo, Jong-Hyun Kim, and Chang Hun Kim
+  details: PLoS ONE, Volume 12, Number 5, pages 1598-1621
+  year: 2017
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 75
+  citations_updated: '2026-07-06'
+
+- id: 80
+  uid: J13
+  title: Toward Predicting Social Support Needs in Online Health Social Networks
+  url: https://pubmed.ncbi.nlm.nih.gov/28768609/
+  authors: Min-Je Choi, Sung-Hee Kim, Sukwon Lee, Bum Chul Kwon, Ji Soo Yi, Jaegul Choo, and Jina Huh
+  venue: JMIR
+  venue_fullname: 'Journal of Medical Internet Research '
+  details: 'Volume 19, Number 8: e272'
+  year: 2017
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 26
+  citations_updated: '2026-07-06'
+
+- id: 79
+  uid: J14
+  title: Predicting the Currency Market in Online Gaming via Lexicon-Based Analysis on Its Online Forum
+  url: https://www.researchgate.net/publication/322052615_Predicting_the_Currency_Market_in_Online_Gaming_via_Lexicon-Based_Analysis_on_Its_Online_Forum
+  authors: Young Bin Kim, Kyeongpil Kang, Jaegul Choo, Shin Jin Kang, TaeHyeong Kim, JaeHo Im, Jong-Hyun Kim, and Chang Hun Kim
+  details: Complexity (IF=4.621), Volume 2017, Article ID 4152705, 10 pages
+  year: 2017
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 9
+  citations_updated: '2026-07-06'
+
+- id: 78
+  uid: J15
+  title: 'ConceptVector: Text Visual Analytics via Interactive Lexicon Building Using Word Embedding'
+  url: https://ieeexplore.ieee.org/document/8023823
+  authors: Deokgun Park, Seungyeon Kim, Jurim Lee, Jaegul Choo, Nicholas Diakopoulos, and Niklas Elmqvist
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  details: Volume 24, Number 1, pages 361-370
+  year: 2018
+  acceptance_rate: 21.0
+  image: research_78.jpg
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 96
+  citations_updated: '2026-07-06'
+
+- id: 77
+  uid: J16
+  title: Localized User-Driven Topic Discovery via Boosted Ensemble of Nonnegative Matrix Factorization
+  url: https://www.researchgate.net/publication/322316934_Localized_user-driven_topic_discovery_via_boosted_ensemble_of_nonnegative_matrix_factorization
+  authors: Sangho Suh, Sungbok Shin, Joonseok Lee, Chandan K. Reddy, and Jaegul Choo
+  venue: KAIS
+  venue_fullname: Knowledge and Information Systems
+  details: Volume 56, Issue 3, pages 503-531
+  year: 2018
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 7
+  citations_updated: '2026-07-06'
+
+- id: 76
+  uid: J17
+  title: 'VisIRR: A Visual Analytics System for Information Retrieval and Recommendation for Large-Scale Document Data'
+  url: https://dl.acm.org/doi/10.1145/3070616
+  authors: Jaegul Choo, Hannah Kim, Edward Clarkson, Zhiecheng Liu, Changhyun Lee, Fuxin Li, Hanseung Lee, Ramakrishnan Kannan, Charles D. Stolper, John Stasko, and Haesun Park
+  venue: TKDD
+  venue_fullname: ACM Transactions on Knowledge Discovery from Data
+  details: Volume 12, Number 1, pages 8:1-8:20
+  year: 2018
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 8
+  citations_updated: '2026-07-06'
+
+- id: 75
+  uid: J18
+  title: 'PixelSNE: Pixel-Aligned Stochastic Neighbor Embedding for Efficient 2D Visualization with Screen-Resolution Precision'
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13418
+  authors: Minjeong Kim, Minsuk Choi, Sunwoong Lee, Jian Tang, Haesun Park, and Jaegul Choo
+  venue: CGF
+  venue_fullname: Computer Graphics Forum
+  details: Volume 37, Issue 3
+  year: 2018
+  acceptance_rate: 29.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 74
+  uid: J19
+  title: Visual Analytics for Explainable Deep Learning
+  url: https://arxiv.org/abs/1804.02527
+  authors: Jaegul Choo and Shixia Liu
+  venue: CG&A
+  venue_fullname: IEEE Computer Graphics and Applications
+  details: Volume 38, Number 4, pages 84-92
+  year: 2018
+  acceptance_rate: 0.0
+  image: research_74.png
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 256
+  citations_updated: '2026-07-06'
+
+- id: 73
+  uid: J20
+  title: 'RetainVis: Visual Analytics with Interpretable and Interactive Recurrent Neural Networks on Electronic Medical Records'
+  url: https://arxiv.org/abs/1805.10724
+  authors: Bum Chul Kwon, Min-Je Choi, Joanne Taery Kim, Edward Choi, Young Bin Kim, Soonwook Kwon, Jimeng Sun, and Jaegul Choo
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  year: 2019
+  acceptance_rate: 25.6
+  image: research_73.png
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 285
+  citations_updated: '2026-07-06'
+
+- id: 72
+  uid: J21
+  title: Guidance in the human-machine analytics process
+  url: https://www.sciencedirect.com/science/article/pii/S2468502X1830041X
+  authors: Christopher Collins, Natalia Andrienko, Tobias Schreck, Jing Yang, Jaegul Choo, Ulrich Engelke, Amit Jena, and Tim Dwyer
+  details: Visual Informatics
+  year: 2018
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 84
+  citations_updated: '2026-07-06'
+
+- id: 71
+  uid: J22
+  title: End-to-End Partial Discharge Detection in Power Cables via Time-Domain Convolutional Neural Networks
+  url: https://link.springer.com/article/10.1007/s42835-019-00115-y
+  authors: Mohammad Azam Khan, Jaegul Choo, and Yong-Hwa Kim
+  details: Journal of Electrical Engineering & Technology
+  year: 2019
+  acceptance_rate: 0.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 27
+  citations_updated: '2026-07-06'
+
+- id: 70
+  uid: J23
+  title: Whose Opinion Matters? Analyzing Relationships between Bitcoin Prices and User Groups in Online Community
+  url: https://journals.sagepub.com/doi/abs/10.1177/0894439319840716?journalCode=ssce
+  authors: Kyeongpil Kang, Jaegul Choo, and YoungBin Kim
+  details: Social Science Computer Review (IF=3.253)
+  year: 2019
+  acceptance_rate: 0.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 12
+  citations_updated: '2026-07-06'
+
+- id: 69
+  uid: J24
+  title: 'Visualizing for the Non-Visual: Enabling the Visually Impaired to Use Visualization'
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1111/cgf.13686
+  authors: Jinho Choi, SangHun Jung, Deokgun Park, Jaegul Choo, and Niklas Elmqvist
+  venue: CGF
+  venue_fullname: Computer Graphics Forum
+  year: 2019
+  acceptance_rate: 31.0
+  image: research_69.png
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 181
+  citations_updated: '2026-07-06'
+
+- id: 68
+  uid: J25
+  title: Probabilistic Topic Modeling for Comparative Analysis of Document Collections
+  url: https://dl.acm.org/doi/abs/10.1145/3369873
+  authors: Ting Hua, Chang-Tien Lu, Jaegul Choo, and Chandan K. Reddy
+  venue: TKDD
+  venue_fullname: ACM Transactions on Knowledge Discovery from Data
+  year: 2020
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 28
+  citations_updated: '2026-07-06'
+
+- id: 67
+  uid: J26
+  title: Automatic Detection of Tympanic Membrane and Middle Ear Infection from Oto-Endoscopic Images via Convolutional Neural Networks
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0893608020301179
+  authors: Mohammad Azam Khan,* Soonwook Kwon,* Jaegul Choo, Seok Min Hong, Sung Hun Kang, Il-Ho Park, Sung Kyun Kim, and Seok Jin Hong
+  details: Neural Networks (IF=5.875)
+  year: 2020
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 84
+  citations_updated: '2026-07-06'
+
+- id: 66
+  uid: J27
+  title: 'HyperTendril: Visual Analytics for User-Driven Hyperparameter Optimization of Deep Neural Networks'
+  url: https://arxiv.org/abs/2009.02078
+  authors: Heungseok Park, Yoonsoo Nam, Ji-Hoon Kim, and Jaegul Choo
+  venue: TVCG
+  venue_fullname: IEEE Transactions on Visualization and Computer Graphics
+  year: 2021
+  acceptance_rate: 24.8
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 21
+  citations_updated: '2026-07-06'
+
+- id: 65
+  uid: J28
+  title: Development of Artificial Intelligence System for Quality Control of Photo Documentation in Esophagogastroduodenoscopy
+  url: https://link.springer.com/article/10.1007/s00464-020-08236-6
+  authors: Seong Ji Choi,* Mohammad Azam Khan,* Hyuk Soon Choi, Jaegul Choo, Jae Min Lee, and Soonwook Kwon
+  details: Surgical Endoscopy
+  year: 2021
+  acceptance_rate: 0.0
+  image: research_65.png
+  research_theme: Medical & Healthcare AI
+  citation_count: 36
+  citations_updated: '2026-07-06'
+
+- id: 64
+  uid: J29
+  title: Artificial Intelligence-Assisted Analysis of Endoscopic Retrograde Cholangiopancreatography Image for Identifying Ampulla and Difficulty of Selective Cannulation
+  url: https://www.nature.com/articles/s41598-021-87737-3
+  authors: Taesung Kim,* Jinhee Kim,* Hyuk Soon Choi, Eun Sun Kim, Bora Keum, Yoon Tae Jeen, Hong Sik Lee, Hoon Jai Chun, Sung Yong Han, Dong Uk Kim, Soonwook Kwon, Jaegul Choo, and Jae Min Lee
+  details: Scientific Reports
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 25
+  citations_updated: '2026-07-06'
+
+- id: 63
+  uid: C1
+  title: A Comparison of Unsupervised Dimension Reduction Algorithms for Classification
+  url: https://ieeexplore.ieee.org/document/4413039
+  authors: Jaegul Choo, Hyunsoo Kim, Haesun Park, and Hongyuan Zha
+  venue: BIBM
+  venue_fullname: IEEE International Conference on Bioinformatics and Biomedicine
+  year: 2007
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+
+- id: 62
+  uid: C2
+  title: Linear Discriminant Analysis for Data with Subcluster Structure
+  url: https://ieeexplore.ieee.org/document/4761084
+  authors: Haesun Park, Jaegul Choo, Barry L. Drake, and Jinwoo Kang
+  venue: ICPR
+  venue_fullname: International Conference on Pattern Recognition
+  year: 2008
+  acceptance_rate: 0.0
+  research_theme: Visual Recognition & 3D
+  citation_count: 7
+  citations_updated: '2026-07-06'
+
+- id: 61
+  uid: C3
+  title: Two-stage Framework for Visualization of Clustered High-Dimensional Data
+  url: https://ieeexplore.ieee.org/document/5332629
+  authors: Jaegul Choo, Shawn Bohn, and Haesun Park
+  venue: VAST
+  venue_fullname: IEEE Conference on Visual Analytics Science and Technology
+  year: 2009
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 56
+  citations_updated: '2026-07-06'
+
+- id: 60
+  uid: C4
+  title: Hierarchical Linear Discriminant Analysis for Beamforming
+  url: https://www.semanticscholar.org/paper/Hierarchical-Linear-Discriminant-Analysis-for-Choo-Drake/54cd9b380480958e5c3eaffbe032328c976a09bd
+  authors: Jaegul Choo, Barry L. Drake, and Haesun Park
+  venue: SDM
+  venue_fullname: SIAM International Conference on Data Mining
+  details2: Accepted as Oral Presentation (12% acceptance rate)
+  year: 2009
+  acceptance_rate: 0.0
+  award: Oral
+  research_theme: Visual Recognition & 3D
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 59
+  uid: C5
+  title: 'p-ISOMAP: An Efficient Parametric Update for ISOMAP for Visual Analytics'
+  url: https://www.researchgate.net/publication/220906823_P-ISOMAP_An_efficient_parametric_update_for_ISOMAP_for_visual_analytics
+  authors: Jaegul Choo, Chandan K. Reddy, Hanseung Lee, and Haesun Park
+  venue: SDM
+  venue_fullname: SIAM International Conference on Data Mining
+  year: 2010
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 5
+  citations_updated: '2026-07-06'
+
+- id: 58
+  uid: C6
+  title: 'iVisClassifier: An Interactive Visual Analytics System for Classification based on Supervised Dimension Reduction'
+  url: https://ieeexplore.ieee.org/document/5652443
+  authors: Jaegul Choo, Hanseung Lee, Jaeyeon Kihm, and Haesun Park
+  venue: VAST
+  venue_fullname: IEEE Conference on Visual Analytics Science and Technology
+  year: 2010
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 33
+  citations_updated: '2026-07-06'
+
+- id: 57
+  uid: C7
+  title: Heterogeneous Data Fusion via Space Alignment Using Nonmetric Multidimensional Scaling
+  url: https://www.semanticscholar.org/paper/Heterogeneous-Data-Fusion-via-Space-Alignment-Using-Choo-Bohn/fb16f17fb47293003598844cd351130cca245939
+  authors: Jaegul Choo, Shawn Bohn, Grant C. Nakamura, Amanda M. White, and Haesun Park
+  venue: SDM
+  venue_fullname: SIAM International Conference on Data Mining
+  year: 2012
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 26
+  citations_updated: '2026-07-06'
+
+- id: 56
+  uid: C8
+  title: An Interactive Visual Testbed System for Dimension Reduction and Clustering of Large-scale High-dimensional Data
+  url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/8654/865402/An-interactive-visual-testbed-system-for-dimension-reduction-and-clustering/10.1117/12.2007316.short?SSO=1
+  authors: Jaegul Choo, Hanseung Lee, Zhicheng Liu, John Stasko, and Haesun Park
+  venue: VDA
+  venue_fullname: Visualization and Data Analysis
+  year: 2013
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 46
+  citations_updated: '2026-07-06'
+
+- id: 55
+  uid: C9
+  title: Understanding and Promoting Micro-finance Activities in Kiva.org
+  url: https://dl.acm.org/doi/10.1145/2556195.2556253
+  authors: Jaegul Choo, Changhyun Lee, Daniel Lee, Hongyuan Zha, and Haesun Park
+  venue: WSDM
+  venue_fullname: ACM International Conference on Web Search and Data Mining
+  year: 2014
+  acceptance_rate: 18.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 28
+  citations_updated: '2026-07-06'
+
+- id: 54
+  uid: C10
+  title: 'To Gather Together for a Better World: Understanding and Leveraging Communities in Micro-Lending Recommendation'
+  url: https://dl.acm.org/doi/10.1145/2566486.2568020
+  authors: Jaegul Choo, Daniel Lee, Bistra Dilkina, Hongyuan Zha, and Haesun Park
+  venue: WWW
+  venue_fullname: International World Wide Web Conference
+  year: 2014
+  acceptance_rate: 13.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 24
+  citations_updated: '2026-07-06'
+
+- id: 53
+  uid: C11
+  title: Project Recommendation Using Heterogeneous Traits in Crowdfunding
+  url: https://www.researchgate.net/publication/280553953_Project_Recommendation_using_Heterogeneous_Traits_in_Crowdfunding
+  authors: Vineeth Rakesh, Jaegul Choo, and Chandan K. Reddy
+  venue: ICWSM
+  venue_fullname: International AAAI Conference on Web and Social Media
+  year: 2015
+  acceptance_rate: 19.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 62
+  citations_updated: '2026-07-06'
+
+- id: 52
+  uid: C12
+  title: 'DemographicVis: Analyzing Demographic Information Based on User Generated Content'
+  url: https://ieeexplore.ieee.org/document/7347631
+  authors: Wenwen Dou, Isaac Cho, Omar ElTayeby, Jaegul Choo, Derek Xiaoyu Wang, and William Ribarsky
+  venue: VAST
+  venue_fullname: IEEE Conference on Visual Analytics Science and Technology
+  year: 2015
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 23
+  citations_updated: '2026-07-06'
+
+- id: 51
+  uid: C13
+  title: Simultaneous Discovery of Common and Discriminative Topics via Joint Nonnegative Matrix Factorization
+  url: https://dl.acm.org/doi/10.1145/2783258.2783338
+  authors: Hannah Kim, Jaegul Choo, Jingu Kim, Chandan K. Reddy, and Haesun Park
+  venue: KDD
+  venue_fullname: ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+  year: 2015
+  acceptance_rate: 19.0
+  research_theme: Large Language Models & NLP
+  citation_count: 85
+  citations_updated: '2026-07-06'
+
+- id: 50
+  uid: C14
+  title: 'L-EnsNMF: Boosted Local Topic Discovery via Ensemble of Nonnegative Matrix Factorization'
+  url: https://ieeexplore.ieee.org/document/7837872
+  authors: Sangho Suh, Jaegul Choo, Joonseok Lee, and Chandan K. Reddy
+  venue: ICDM
+  venue_fullname: IEEE International Conference on Data Mining
+  details2: Best Student Paper Award
+  year: 2016
+  acceptance_rate: 8.5
+  award: Best Student Paper
+  research_theme: Large Language Models & NLP
+  citation_count: 18
+  citations_updated: '2026-07-06'
+
+- id: 49
+  uid: C15
+  title: 'PIVE: Per-Iteration Visualization Environment for Real-time Interactive Visualizations using Computational Methods'
+  url: https://dmkd.cs.vt.edu/papers/AAAI17.pdf
+  authors: Hannah Kim, Jaegul Choo, Changhyun Lee, Hanseung Lee, Chandan K. Reddy, and Haesun Park
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  year: 2017
+  acceptance_rate: 25.0
+  research_theme: Data Visualization & Visual Analytics
+
+- id: 48
+  uid: C16
+  title: End-to-End Prediction of Buffer Overruns from Raw Source Code via Neural Memory Networks
+  url: https://arxiv.org/abs/1703.02458
+  authors: Min-Je Choi, Sehun Jeong, Hakjoo Oh, and Jaegul Choo
+  venue: IJCAI
+  venue_fullname: International Joint Conference on Artificial Intelligence
+  year: 2017
+  acceptance_rate: 26.0
+  research_theme: Large Language Models & NLP
+  citation_count: 68
+  citations_updated: '2026-07-06'
+
+- id: 47
+  uid: C17
+  title: Local Topic Discovery via Boosted Ensemble of Nonnegative Matrix Factorization
+  url: https://www.ijcai.org/proceedings/2017/699
+  authors: Sangho Suh, Jaegul Choo, Joonseok Lee, and Chandan K. Reddy
+  venue: IJCAI
+  venue_fullname: International Joint Conference on Artificial Intelligence
+  details2: Invited to Best Sister Conferences Paper Track as the ICDM'16 Best Student Paper
+  year: 2017
+  acceptance_rate: 0.0
+  award: Best Student Paper
+  research_theme: Large Language Models & NLP
+  citation_count: 8
+  citations_updated: '2026-07-06'
+
+- id: 46
+  uid: C18
+  title: 'STExNMF: Spatio-Temporally Exclusive Topic Discovery for Anomalous Event Detection'
+  url: https://ieeexplore.ieee.org/document/8215516
+  authors: Sungbok Shin, Minsuk Choi, Jinho Choi, Scott Langevin, Christopher Bethune, Philippe Horne, Nathan Kronenfeld, Ramakrishnan Kannan, Drake Barry, Haesun Park, and Jaegul Choo
+  venue: ICDM
+  venue_fullname: IEEE International Conference on Data Mining
+  year: 2017
+  acceptance_rate: 9.2
+  research_theme: Time-Series & Data Mining
+  citation_count: 17
+  citations_updated: '2026-07-06'
+
+- id: 45
+  uid: C19
+  title: 'TopicOnTiles: Tile-Based Spatio-Temporal Event Analytics via Exclusive Topic Modeling on Social Media'
+  url: https://dl.acm.org/doi/10.1145/3173574.3174157
+  authors: Minsuk Choi, Sungbok Shin, Jinho Choi, Scott Langevin, Christopher Bethune, Philippe Horne, Nathan Kronenfeld, Ramakrishnan Kannan, Barry Drake, Haesun Park, and Jaegul Choo
+  venue: CHI
+  venue_fullname: ACM CHI Conference on Human Factors in Computing Systems
+  year: 2018
+  acceptance_rate: 25.7
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 16
+  citations_updated: '2026-07-06'
+
+- id: 44
+  uid: C20
+  title: Short-Text Topic Modeling via Non-negative Matrix Factorization Enriched with Local Word-Context Correlations
+  url: https://dl.acm.org/doi/10.1145/3178876.3186009
+  authors: Tian Shi, Kyeongpil Kang, Jaegul Choo, and Chandan K. Reddy
+  venue: WWW
+  venue_fullname: International World Wide Web Conference
+  year: 2018
+  acceptance_rate: 15.0
+  image: research_44.png
+  research_theme: Large Language Models & NLP
+  citation_count: 191
+  citations_updated: '2026-07-06'
+
+- id: 43
+  uid: C21
+  title: 'StarGAN: Unified Generative Adversarial Networks for Multi-Domain Image-to-Image Translation'
+  url: https://arxiv.org/abs/1711.09020
+  authors: Yunjey Choi, Minje Choi, Munyoung Kim, Jung-Woo Ha, Sunghun Kim, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  details2: Accepted as Oral Presentation (2.1% acceptance rate)
+  year: 2018
+  acceptance_rate: 0.0
+  image: research_43.jpg
+  code_url: https://github.com/yunjey/stargan
+  award: Oral
+  research_theme: Generative Models & Diffusion
+  citation_count: 3898
+  citations_updated: '2026-07-06'
+
+- id: 42
+  uid: C22
+  title: 'MMGAN: Manifold Matching Generative Adversarial Network for Generating Images'
+  url: https://arxiv.org/abs/1707.08273
+  authors: Noseong Park, Ankesh Anand, Joel Ruben, Antony Moniz, Kookjin Lee, Jaegul Choo, David. K. Park, Tanmoy Chakraborty, Hongkyu Park, and Youngmin Kim
+  venue: ICPR
+  venue_fullname: International Conference on Pattern Recognition
+  year: 2018
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 8
+  citations_updated: '2026-07-06'
+
+- id: 41
+  uid: C23
+  title: 'MEGAN: Mixture of Experts of Generative Adversarial Networks for Multimodal Image Generation'
+  url: https://arxiv.org/abs/1805.02481
+  authors: David K. Park, Seungjoo Yoo, Hyojin Bahng, Jaegul Choo, and Noseong Park
+  venue: IJCAI
+  venue_fullname: International Joint Conference on Artificial Intelligence
+  year: 2018
+  acceptance_rate: 20.5
+  research_theme: Generative Models & Diffusion
+  citation_count: 31
+  citations_updated: '2026-07-06'
+
+- id: 40
+  uid: C24
+  title: 'Coloring with Words: Guiding Image Colorization Through Text-based Palette Generation'
+  url: https://arxiv.org/abs/1804.04128
+  authors: Hyojin Bahng,* Seungjoo Yoo,* Wonwoong Cho,* David K. Park, Ziming Wu, Xiaojuan Ma, and Jaegul Choo
+  venue: ECCV
+  venue_fullname: European Conference on Computer Vision
+  year: 2018
+  acceptance_rate: 31.8
+  research_theme: Generative Models & Diffusion
+  citation_count: 102
+  citations_updated: '2026-07-06'
+
+- id: 39
+  uid: C25
+  title: 'MemoReader: Large-Scale Reading Comprehension through Neural Memory Controller'
+  url: https://aclanthology.org/D18-1237/
+  authors: Seohyun Back, Seunghak Yu, Sathish Reddy Indurthi, Jihie Kim, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  year: 2018
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 13
+  citations_updated: '2026-07-06'
+
+- id: 38
+  uid: C26
+  title: Paraphrase Diversification using Counterfactual Debiasing
+  url: https://ojs.aaai.org/index.php/AAAI/article/view/4665
+  authors: Sunghyun Park, Seung-won Hwang, Fuxiang Chen, Jaegul Choo, Jung-Woo Ha, Sunghun Kim, and Jinyeong Yim
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  year: 2019
+  acceptance_rate: 16.2
+  research_theme: Large Language Models & NLP
+  citation_count: 34
+  citations_updated: '2026-07-06'
+
+- id: 37
+  uid: C27
+  title: 'AILA: Attentive Interactive Labeling Assistant for Document Classification through Attention-Based Deep Neural Networks'
+  url: https://dl.acm.org/doi/10.1145/3290605.3300460
+  authors: Minsuk Choi, Cheonbok Park, Soyoung Yang, Yonggyu Kim, Jaegul Choo, and Sungsoo Ray Hong
+  venue: CHI
+  venue_fullname: ACM CHI Conference on Human Factors in Computing Systems
+  year: 2019
+  acceptance_rate: 23.8
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 53
+  citations_updated: '2026-07-06'
+
+- id: 36
+  uid: C28
+  title: 'Coloring With Limited Data: Few-Shot Colorization via Memory-Augmented Networks'
+  url: https://arxiv.org/abs/1906.11888
+  authors: Seungjoo Yoo, Hyojin Bahng, Sunghyo Chung, Junsoo Lee, Jaehyuk Chang, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2019
+  acceptance_rate: 25.2
+  research_theme: Generative Models & Diffusion
+  citation_count: 134
+  citations_updated: '2026-07-06'
+
+- id: 35
+  uid: C29
+  title: Image-to-Image Translation via Group-wise Deep Whitening and Coloring
+  url: https://arxiv.org/abs/1812.09912
+  authors: Wonwoong Cho, Sungha Choi, David Park, Inkyu Shin, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  details2: Accepted as Oral Presentation (5.5% acceptance rate)
+  year: 2019
+  acceptance_rate: 0.0
+  image: research_35.png
+  award: Oral
+  research_theme: Generative Models & Diffusion
+  citation_count: 150
+  citations_updated: '2026-07-06'
+
+- id: 34
+  uid: C30
+  title: Learning to Focus and Track Extreme Climate Events
+  url: https://bmvc2019.org/wp-content/uploads/papers/0728-paper.pdf
+  authors: Sookyung Kim,* Sunghyun Park,* Sunghyo Chung,* Joonseok Lee, Yunsung Lee, Hyojin Kim, Mr Prabhat, and Jaegul Choo
+  venue: BMVC
+  venue_fullname: British Machine Vision Conference
+  details2: Accepted as Spotlight Presentation (6.9% acceptance rate)
+  year: 2019
+  acceptance_rate: 0.0
+  award: Spotlight
+  research_theme: Visual Recognition & 3D
+  citation_count: 6
+  citations_updated: '2026-07-06'
+
+- id: 33
+  uid: C31
+  title: 'SANVis: Visual Analytics for Understanding Self-Attention Networks'
+  url: https://arxiv.org/abs/1909.09595
+  authors: Cheonbok Park, Inyoup Na, Yongjang Jo, Sungbok Shin, Jaehyo Yoo, Bum Chul Kwon, Jian Zhao, Hyungjong Noh, Yeonsoo Lee, and Jaegul Choo
+  details: IEEE VIS, Short Paper
+  year: 2019
+  acceptance_rate: 31.7
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 45
+  citations_updated: '2026-07-06'
+
+- id: 32
+  uid: C32
+  title: Recommender System Using Sequential and Global Preference via Attention Mechanism and Topic Modeling
+  url: https://dl.acm.org/doi/10.1145/3357384.3358054
+  authors: Kyeongpil Kang, Junwoo Park, Wooyoung Kim, Hojung Choe, and Jaegul Choo
+  venue: CIKM
+  venue_fullname: ACM International Conference on Information and Knowledge Management
+  year: 2019
+  acceptance_rate: 19.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 21
+  citations_updated: '2026-07-06'
+
+- id: 31
+  uid: C33
+  title: 'NL2pSQL: Generating Pseudo-SQL Queries from Under-specified Natural Language Question'
+  url: https://aclanthology.org/D19-1262/
+  authors: Fuxiang Chen, Seung-won Hwang, Jaegul Choo, Jung-Woo Ha, and Sunghun Kim
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  year: 2019
+  acceptance_rate: 23.8
+  research_theme: Large Language Models & NLP
+  citation_count: 2
+  citations_updated: '2026-07-06'
+
+- id: 30
+  uid: C34
+  title: 'NeurQuRI: Neural Question Requirement Inspector for Answerability Prediction in Machine Reading Comprehension'
+  url: https://openreview.net/forum?id=ryxgsCVYPr
+  authors: Seohyun Back, Sai Chetan Chinthakindi, Akhil Kedia, Haejun Lee, and Jaegul Choo
+  venue: ICLR
+  venue_fullname: International Conference on Learning Representations
+  year: 2020
+  acceptance_rate: 26.5
+  research_theme: Large Language Models & NLP
+  citation_count: 23
+  citations_updated: '2026-07-06'
+
+- id: 29
+  uid: C35
+  title: Exploring Unlabeled Faces for Novel Attribute Discovery
+  url: https://arxiv.org/abs/1912.03085
+  authors: Hyojin Bahng, Sunghyo Chung, Seungjoo Yoo, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2020
+  acceptance_rate: 22.1
+  research_theme: Generative Models & Diffusion
+  citation_count: 14
+  citations_updated: '2026-07-06'
+
+- id: 28
+  uid: C36
+  title: Reference-based Sketch Image Colorization using Augmented-Self Reference and Dense Semantic Correspondence
+  url: https://arxiv.org/abs/2005.05207
+  authors: Junsoo Lee, Eungyeup Kim, Yunsung Lee, Dongjun Kim, Jaehyuk Chang, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2020
+  acceptance_rate: 22.1
+  image: research_28.png
+  research_theme: Generative Models & Diffusion
+  citation_count: 179
+  citations_updated: '2026-07-06'
+
+- id: 27
+  uid: C37
+  title: 'Cars Can’t Fly Up in the Sky: Improving Urban-Scene Segmentation via Height-driven Attention Networks'
+  url: https://arxiv.org/abs/2003.05128
+  authors: Sungha Choi, Joanne Kim, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2020
+  acceptance_rate: 22.1
+  image: research_27.png
+  research_theme: Visual Recognition & 3D
+  citation_count: 168
+  citations_updated: '2026-07-06'
+
+- id: 26
+  uid: C38
+  title: Learning De-biased Representations with Biased Representations
+  url: https://arxiv.org/abs/1910.02806
+  authors: Hyojin Bahng, Sanghyuk Chun, Sangdoo Yun, Jaegul Choo, and Seong Joon Oh
+  venue: ICML
+  venue_fullname: International Conference on Machine Learning
+  year: 2020
+  acceptance_rate: 21.8
+  image: research_26.png
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 338
+  citations_updated: '2026-07-06'
+
+- id: 25
+  uid: C39
+  title: 'ST-GRAT: Spatio-Temporal Graph Attention Network for Traffic Forecasting'
+  url: https://arxiv.org/abs/1911.13181
+  authors: Cheonbok Park, Chunggi Lee, Hyojin Bahng, Yunwon Tae, Seungmin Jin, Kihwan Kim, Sungahn Ko, and Jaegul Choo
+  venue: CIKM
+  venue_fullname: ACM International Conference on Information and Knowledge Management
+  year: 2020
+  acceptance_rate: 20.9
+  research_theme: Time-Series & Data Mining
+  citation_count: 39
+  citations_updated: '2026-07-06'
+
+- id: 24
+  uid: C40
+  title: Multimodal Image Translation with Stochastic Style Representations and Mutual Information Loss
+  url: https://arxiv.org/abs/1902.03938
+  authors: Sanghyeon Na, Seungjoo Yoo, and Jaegul Choo
+  venue: BMVC
+  venue_fullname: British Machine Vision Conference
+  year: 2020
+  acceptance_rate: 5.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 17
+  citations_updated: '2026-07-06'
+
+- id: 23
+  uid: C41
+  title: End-To-End Multi-Task Learning of Missing Value Imputation and Forecasting in Time-Series Data
+  url: https://ieeexplore.ieee.org/document/9412112
+  authors: Jinhee Kim,* Taesung Kim,* Jang-Ho Choi, and Jaegul Choo
+  venue: ICPR
+  venue_fullname: International Conference on Pattern Recognition
+  year: 2020
+  acceptance_rate: 0.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 14
+  citations_updated: '2026-07-06'
+
+- id: 22
+  uid: C42
+  title: 'Vid-ODE: Continuous-Time Video Generation with Neural Ordinary Differential Equation'
+  url: https://arxiv.org/abs/2010.08188
+  authors: Sunghyun Park,* Kangyeol Kim,* Junsoo Lee, Jaegul Choo, Joonseok Lee, Sookyung Kim, and Edward Choi
+  venue: AAAI
+  venue_fullname: AAAI Conference on Artificial Intelligence
+  year: 2021
+  acceptance_rate: 21.4
+  research_theme: Generative Models & Diffusion
+  citation_count: 63
+  citations_updated: '2026-07-06'
+
+- id: 21
+  uid: C43
+  title: Efficient Adversarial Audio Synthesis via Progressive Upsampling
+  url: https://ieeexplore.ieee.org/document/9413954
+  authors: Youngwoo Cho, Minwook Chang, Sanghyeon Lee, Hyoungwoo Lee, Gerard Jounghyun Kim, and Jaegul Choo
+  venue: ICASSP
+  venue_fullname: IEEE International Conference on Acoustics, Speech and Signal Processing
+  year: 2021
+  acceptance_rate: 48.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 0
+  citations_updated: '2026-07-06'
+
+- id: 20
+  uid: C44
+  title: An Empirical Experiment on Deep Learning Models for Predicting Traffic Data
+  url: https://arxiv.org/abs/2105.05504
+  authors: Hyunwook Lee, Cheonbok Park, Seungmin Jin, Hyeshin Chu, Jaegul Choo, and Sungahn Ko
+  venue: ICDE
+  venue_fullname: IEEE International Conference on Data Engineering
+  details: Short Paper
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Time-Series & Data Mining
+  citation_count: 19
+  citations_updated: '2026-07-06'
+
+- id: 19
+  uid: C45
+  title: 'Not Just Compete, But Collaborate: Local Image-to-Image Translation via Cooperative Mask Prediction'
+  url: https://openaccess.thecvf.com/content/CVPR2021/html/Kim_Not_Just_Compete_but_Collaborate_Local_Image-to-Image_Translation_via_Cooperative_CVPR_2021_paper.html
+  authors: Daejin Kim, Mohammad Azam Khan, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2021
+  acceptance_rate: 27.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 11
+  citations_updated: '2026-07-06'
+
+- id: 18
+  uid: C46
+  title: 'VITON-HD: High-Resolution Virtual Try-On via Misalignment-Aware Normalization'
+  url: https://arxiv.org/abs/2103.16874
+  authors: Seunghwan Choi,* Sunghyun Park,* Minsoo Lee,* and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  year: 2021
+  acceptance_rate: 27.0
+  image: research_18.png
+  research_theme: Generative Models & Diffusion
+  citation_count: 444
+  citations_updated: '2026-07-06'
+
+- id: 17
+  uid: C47
+  title: 'RobustNet: Improving Domain Generalization in Urban-Scene Segmentation via Instance Selective Whitening'
+  url: https://arxiv.org/abs/2103.15597
+  authors: Sungha Choi,* Sanghun Jung,* Huiwon Yun, Joanne Kim, Seungryong Kim, and Jaegul Choo
+  venue: CVPR
+  venue_fullname: IEEE International Conference on Computer Vision and Pattern Recognition
+  details2: Accepted as Oral Presentation (4.7% acceptance rate)
+  year: 2021
+  acceptance_rate: 0.0
+  image: research_17.png
+  award: Oral
+  research_theme: Visual Recognition & 3D
+  citation_count: 398
+  citations_updated: '2026-07-06'
+
+- id: 16
+  uid: C48
+  title: 3D Cell Instance Segmentation via Point Proposals using Cellular Components
+  url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11647/116471G/3D-cell-instance-segmentation-via-point-proposals-using-cellular-components/10.1117/12.2581796.short?SSO=1
+  authors: Jinho Choi, Junwoo Park, Hyeon-seok Min, Hyungjoo Cho, Sungbin Lim, and Jaegul Choo
+  details: Proc. SPIE 11647, Imaging, Manipulation, and Analysis of Biomolecules, Cells, and Tissues XIX
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Medical & Healthcare AI
+  citation_count: 1
+  citations_updated: '2026-07-06'
+
+- id: 15
+  uid: C49
+  title: Restoring and Mining the Records of the Joseon Dynasty via Neural Language Modeling and Machine Translation
+  url: https://arxiv.org/abs/2104.05964
+  authors: Kyeongpil Kang, Kyohoon Jin, Soyoung Yang, Sujin Jang, Jaegul Choo, and Youngbin Kim
+  venue: NAACL
+  venue_fullname: Annual Conference of the North American Chapter of the Association for Computational Linguistics
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 22
+  citations_updated: '2026-07-06'
+
+- id: 14
+  uid: C50
+  title: Understanding Human-side Impact of Sampling Image Batches in Subjective Attribute Labeling
+  url: https://dl.acm.org/doi/abs/10.1145/3476037
+  authors: 'Chaeyeon Chung,* Jungsoo Lee,* Kyungmin Park, Junsoo Lee, Minjae Kim, Mookyung Song, Yeonwoo Kim, Jaegul Choo, and Sungsoo Ray Hong '
+  venue: CSCW
+  venue_fullname: ACM Conference on Computer-Supported Cooperative Work and Social Computing
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 4
+  citations_updated: '2026-07-06'
+
+- id: 13
+  uid: C51
+  title: 'VATUN: Visual Analytics for Testing and Understanding Convolutional Neural Networks'
+  url: https://diglib.eg.org/handle/10.2312/evs20211047
+  authors: Cheonbok Park,* Soyoung Yang,* Inyoup Na,* Sunghyo Chung, Sungbok Shin, Bum Chul Kwon, Deokgun Park, and Jaegul Choo
+  venue: EuroVis
+  venue_fullname: EG/VGTC Conference on Visualization
+  details: Short Paper
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Data Visualization & Visual Analytics
+  citation_count: 14
+  citations_updated: '2026-07-06'
+
+- id: 12
+  uid: C52
+  title: Learning to Generate Questions by Learning to Recover Answer-containing Sentences
+  url: https://aclanthology.org/2021.findings-acl.132.pdf
+  authors: Seohyun Back, Akhil Kedia, Sai Chetan Chinthakindi, Haejun Lee, and Jaegul Choo
+  venue: ACL-IJCNLP
+  venue_fullname: Joint Conference of the Annual Meeting of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing
+  details: Findings of ACL
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 19
+  citations_updated: '2026-07-06'
+
+- id: 11
+  uid: C53
+  title: Constructing Multi-Modal Dialogue Dataset with Text-to-Image Replacement
+  url: https://arxiv.org/abs/2107.08685
+  authors: Nyoungwoo Lee*, Suwon Shin,* Jaegul Choo, Ho-Jin Choi, and Sung-Hyun Myaeng
+  venue: ACL-IJCNLP
+  venue_fullname: Joint Conference of the Annual Meeting of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing
+  details: Short Paper
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 33
+  citations_updated: '2026-07-06'
+
+- id: 10
+  uid: C54
+  title: Unsupervised Neural Machine Translation for Low-Resource Domains via Meta-Learning
+  url: https://arxiv.org/abs/2010.09046
+  authors: Cheonbok Park,* Yunwon Tae,* Taehee Kim, Soyoung Yang, Mohammad Azam Khan, Eunjeong Park, and Jaegul Choo
+  venue: ACL-IJCNLP
+  venue_fullname: Joint Conference of the Annual Meeting of the Association for Computational Linguistics and the International Joint Conference on Natural Language Processing
+  details: Long Paper
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 20
+  citations_updated: '2026-07-06'
+
+- id: 9
+  uid: C55
+  title: 'K-Hairstyle: A Large-Scale Korean Hairstyle Dataset for Virtual Hair Editing and Hairstyle Classification'
+  url: https://arxiv.org/abs/2102.06288
+  authors: Taewoo Kim, Chaeyeon Chung, Sunghyun Park, Gyojung Gu, Keonmin Nam, Wonzo Choe, Jaesung Lee, and Jaegul Choo
+  venue: ICIP
+  venue_fullname: IEEE International Conference on Image Processing
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Generative Models & Diffusion
+  citation_count: 25
+  citations_updated: '2026-07-06'
+
+- id: 8
+  uid: C56
+  title: Knowledge Graph-based Question Answering with Electronic Health Records
+  url: https://arxiv.org/abs/2010.09394
+  authors: Junwoo Park, Youngwoo Cho, Haneol Lee, Jaegul Choo, and Edward Choi
+  venue: MLHC
+  venue_fullname: Machine Learning for Healthcare
+  year: 2021
+  acceptance_rate: 0.0
+  image: research_8.png
+  research_theme: Medical & Healthcare AI
+  citation_count: 47
+  citations_updated: '2026-07-06'
+
+- id: 7
+  uid: C57
+  title: 'BiaSwap: Removing Dataset Bias with Bias-Tailored Swapping Augmentation'
+  url: https://arxiv.org/abs/2108.10008
+  authors: Eungyeup Kim,* Jihyeon Lee,* and Jaegul Choo
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  year: 2021
+  acceptance_rate: 25.9
+  image: research_7.png
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 99
+  citations_updated: '2026-07-06'
+
+- id: 6
+  uid: C58
+  title: Deep Edge-Aware Interactive Colorization against Color-Bleeding Effects
+  url: https://arxiv.org/abs/2107.01619
+  authors: Eungyeup Kim,* Sanghyeon Lee,* Jeonghoon Park,* Somi Choi, Choonghyun Seo, and Jaegul Choo
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  details2: Accepted as Oral Presentation (3% acceptance rate)
+  year: 2021
+  acceptance_rate: 0.0
+  image: research_6.png
+  award: Oral
+  research_theme: Generative Models & Diffusion
+  citation_count: 34
+  citations_updated: '2026-07-06'
+
+- id: 5
+  uid: C59
+  title: 'Standardized Max Logit: A Simple yet Effective Approach for Identifying Unexpected Road Obstacles in Urban-Scene Segmentation'
+  url: https://arxiv.org/abs/2107.11264
+  authors: Sanghun Jung,* Jungsoo Lee,* Daehoon Gwak, Sungha Choi, and Jaegul Choo
+  venue: ICCV
+  venue_fullname: International Conference on Computer Vision
+  details2: Accepted as Oral Presentation (3% acceptance rate)
+  year: 2021
+  acceptance_rate: 0.0
+  image: research_5.png
+  award: Oral
+  research_theme: Visual Recognition & 3D
+  citation_count: 123
+  citations_updated: '2026-07-06'
+
+- id: 4
+  uid: C60
+  title: Novel Natural Language Summarization of Program Code via Leveraging Multiple Input Representations
+  url: https://aclanthology.org/2021.findings-emnlp.214/
+  authors: Fuxiang Chen, Mijung Kim, and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Findings of EMNLP
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 10
+  citations_updated: '2026-07-06'
+
+- id: 3
+  uid: C63
+  title: Learning Debiased Representation via Disentangled Feature Augmentation
+  url: https://arxiv.org/abs/2107.01372
+  authors: Jungsoo Lee,* Eungyeup Kim,* Juyoung Lee, Jihyeon Lee, and Jaegul Choo
+  venue: NeurIPS
+  venue_fullname: Conference on Neural Information Processing Systems
+  details2: Accepted as Oral Presentation (1% acceptance rate)
+  year: 2021
+  acceptance_rate: 0.0
+  image: research_3.png
+  award: Oral
+  research_theme: Trustworthy & Interpretable AI
+  citation_count: 197
+  citations_updated: '2026-07-06'
+
+- id: 2
+  uid: C62
+  title: Augmenting Imbalanced Time-series Data via Adversarial Perturbation in Latent Space
+  url: https://proceedings.mlr.press/v157/kim21a.html
+  authors: Beomsoo Kim, Jang-Ho Choi, and Jaegul Choo
+  venue: ACML
+  venue_fullname: Asian Conference on Machine Learning
+  year: 2021
+  acceptance_rate: 30.4
+  research_theme: Time-Series & Data Mining
+  citation_count: 6
+  citations_updated: '2026-07-06'
+
+- id: 1
+  uid: C61
+  title: 'AVoCaDo: Strategy for Adapting Vocabulary to Downstream Domain'
+  url: https://arxiv.org/abs/2110.13434
+  authors: Jimin Hong,* Taehee Kim,* Hyesu Lim,* and Jaegul Choo
+  venue: EMNLP
+  venue_fullname: Conference on Empirical Methods in Natural Language Processing
+  details: Short Paper
+  year: 2021
+  acceptance_rate: 0.0
+  research_theme: Large Language Models & NLP
+  citation_count: 33
+  citations_updated: '2026-07-06'

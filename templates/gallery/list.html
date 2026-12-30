@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/common/css/common.css">
+  <link rel="stylesheet" href="/common/css/main.css">
+  <link rel="stylesheet" href="/common/css/sub.css">
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Gallery collage — modern polish (scoped) -->
+  <style>
+    #sub.news .tab_box ul li a { color: #b7aec3; }
+    #sub.news .tab_box ul li.on a { color: #7651a6; }
+    #sub.news .collage img { border-radius: 14px; cursor: pointer;
+      transition: transform .28s, box-shadow .28s; }
+    #sub.news .collage img:hover { transform: scale(1.035);
+      box-shadow: 0 16px 38px rgba(57,28,95,0.22); }
+  </style>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+  <title>GALLERY | DAVIAN</title>
+</head>
+
+<body>
+  {% include "sub_header.html" %}
+  <section id="sub" class="research news">
+    <div class="bg_wrap">
+      <span class="bg01"></span>
+      <span class="bg02"></span>
+      <span class="bg03"></span>
+      <span class="bg04"></span>
+    </div>
+    <div class="tab_box">
+      <ul>
+        <li>
+          <a href="/news">NEWS</a>
+        </li>
+        <li class="on">
+          <a href="/gallery">GALLERY</a>
+        </li>
+      </ul>
+    </div>
+    <div class="inner con0">
+      <div class="sub_title"></div>
+      <div class="con01">
+        <div class="collage">
+          <div class="collage_column">
+            {% for i in range(gal_items|length//4) %}
+            <img src="/image_db/gallery/{{ gal_items[i].img_filename }}" alt="" onclick="currentImage('{{ i }}')">
+            {% endfor %}
+          </div>
+          <div class="collage_column">
+            {% for i in range(gal_items|length//4, gal_items|length//2) %}
+            <img src="/image_db/gallery/{{ gal_items[i].img_filename }}" alt="" onclick="currentImage('{{ i }}')">
+            {% endfor %}
+          </div>
+          <div class="collage_column">
+            {% for i in range(gal_items|length//2, gal_items|length*3//4) %}
+            <img src="/image_db/gallery/{{ gal_items[i].img_filename }}" alt="" onclick="currentImage('{{ i }}')">
+            {% endfor %}
+          </div>
+          <div class="collage_column">
+            {% for i in range(gal_items|length*3//4, gal_items|length) %}
+            <img src="/image_db/gallery/{{ gal_items[i].img_filename }}" alt="" onclick="currentImage('{{ i }}')">
+            {% endfor %}
+          </div>
+        </div>
+        <div id="collage_modal_i" class="collage_modal">
+          <div class="collage_modal_content">
+            {% for gal in gal_items %}
+            <img class="collage_images" src="/image_db/gallery/{{ gal.img_filename }}" alt="">
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  {% include "footer.html" %}
+  <script src="/common/js/sub.js"></script>
+  <script src="/common/js/gallery.js"></script>
+</body>
+
+</html>

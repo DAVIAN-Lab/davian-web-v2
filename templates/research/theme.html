@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/common/css/common.css">
+  <link rel="stylesheet" href="/common/css/main.css">
+  <link rel="stylesheet" href="/common/css/sub.css">
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Research theme detail (scoped) -->
+  <style>
+    #sub.research_hl .inner { max-width: 1280px; }
+    #sub.research_hl .rh_overview { max-width: 1000px; margin: -8px 0 46px; }
+    #sub.research_hl .rh_overview h1 { font-size: 30px; font-weight: 700; color: #222; letter-spacing: -0.6px; margin-bottom: 18px; }
+    #sub.research_hl .rh_overview h1::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #7651a6; margin-right: 14px; vertical-align: middle; }
+    #sub.research_hl .rh_overview p { font-size: 16.5px; line-height: 1.8; color: #666; }
+    #sub.research_hl .rh_pubs_label { font-size: 14px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: #9a8fb0; margin-bottom: 22px; }
+
+    #sub.research_hl .rh_grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+    #sub.research_hl .rh_card { display: flex; flex-direction: column; background: #fff; border: 1px solid #ece7f4; border-radius: 16px; overflow: hidden; transition: transform .25s, box-shadow .25s, border-color .25s; }
+    #sub.research_hl .rh_card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(57,28,95,0.14); border-color: #d9cded; }
+
+    #sub.research_hl .rh_thumb { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; background: #f5f3f9; overflow: hidden; }
+    #sub.research_hl .rh_thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+    #sub.research_hl .rh_card:hover .rh_thumb img { transform: scale(1.045); }
+    #sub.research_hl .rh_thumb.rh_ph { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #7651a6 0%, #a678c9 100%); }
+    #sub.research_hl .rh_thumb.rh_ph span { color: #fff; font-size: 30px; font-weight: 800; letter-spacing: 0.5px; text-shadow: 0 2px 12px rgba(0,0,0,0.18); padding: 0 18px; text-align: center; }
+
+    #sub.research_hl .rh_body { display: flex; flex-direction: column; flex: 1 1 auto; padding: 20px 20px 22px; }
+    #sub.research_hl .rh_meta { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+    #sub.research_hl .rh_meta span { font-size: 12px; line-height: 1; }
+    #sub.research_hl .rh_venue { color: #fff; font-weight: 700; padding: 6px 11px; border-radius: 20px; letter-spacing: 0.3px; background: #868e96; }
+    #sub.research_hl .rh_venue.cat-vision { background: #3b5bdb; }
+    #sub.research_hl .rh_venue.cat-nlp { background: #099268; }
+    #sub.research_hl .rh_venue.cat-ml { background: #6741d9; }
+    #sub.research_hl .rh_venue.cat-rl { background: #e8590c; }
+    #sub.research_hl .rh_venue.cat-robotics { background: #c92a2a; }
+    #sub.research_hl .rh_venue.cat-data { background: #0c8599; }
+    #sub.research_hl .rh_venue.cat-vis { background: #a61e4d; }
+    #sub.research_hl .rh_venue.cat-medical { background: #e64980; }
+    #sub.research_hl .rh_venue.cat-other { background: #868e96; }
+    #sub.research_hl .rh_year { background: #f0edf5; color: #7651a6; font-weight: 600; padding: 6px 10px; border-radius: 20px; }
+    #sub.research_hl .rh_cite { background: #fff4e6; color: #e8590c; font-weight: 700; padding: 6px 10px; border-radius: 20px; }
+    #sub.research_hl .rh_award { background: linear-gradient(135deg, #f59f00, #e8590c); color: #fff;
+      font-weight: 800; padding: 6px 12px; border-radius: 20px; letter-spacing: 0.3px;
+      box-shadow: 0 3px 10px rgba(240,140,0,0.30); }
+    #sub.research_hl .rh_topic_stats { display: flex; gap: 26px; margin-top: 20px; }
+    #sub.research_hl .rh_topic_stats span { font-size: 14px; color: #888; }
+    #sub.research_hl .rh_topic_stats b { font-size: 22px; color: #7651a6; font-weight: 700; margin-right: 6px; }
+    #sub.research_hl .rh_pubs_label em { font-style: normal; color: #b3a9c4; font-weight: 600; text-transform: none; letter-spacing: 0; }
+
+    #sub.research_hl .rh_title { font-size: 16.5px; font-weight: 700; color: #222; line-height: 1.4; letter-spacing: -0.3px; transition: color .2s; }
+    #sub.research_hl a.rh_title:hover { color: #7651a6; }
+    #sub.research_hl .rh_summary { margin-top: 10px; font-size: 14px; color: #666; line-height: 1.6; }
+    #sub.research_hl .rh_links { margin-top: auto; padding-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+    #sub.research_hl .rh_links a { font-size: 12px; font-weight: 600; color: #555; border: 1px solid #cfc9d8; border-radius: 6px; padding: 5px 11px; transition: all .2s; }
+    #sub.research_hl .rh_links a:hover { background: #7651a6; border-color: #7651a6; color: #fff; }
+
+    #sub.research_hl .rh_back { margin-top: 48px; }
+    #sub.research_hl .rh_back a { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; letter-spacing: 0.5px; color: #7651a6; border: 1px solid #d9cded; border-radius: 40px; padding: 12px 24px; transition: all .2s; }
+    #sub.research_hl .rh_back a:hover { background: #7651a6; border-color: #7651a6; color: #fff; }
+
+    @media (max-width: 1024px) { #sub.research_hl .rh_grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px)  { #sub.research_hl .rh_grid { grid-template-columns: 1fr; } }
+  </style>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+  <title>{{ theme.name }} | DAVIAN</title>
+</head>
+
+<body>
+  {% include "sub_header.html" %}
+  <section id="sub" class="research research_hl">
+    <div class="bg_wrap">
+      <span class="bg01"></span>
+      <span class="bg02"></span>
+      <span class="bg03"></span>
+      <span class="bg04"></span>
+      <span class="bg05"></span>
+      <span class="bg06"></span>
+    </div>
+    <div class="inner con0">
+      <div class="sub_title"><strong>Research<i></i></strong></div>
+
+      <div class="rh_overview">
+        <h1>{{ theme.name }}</h1>
+        <p>{{ theme.overview }}</p>
+        <div class="rh_topic_stats">
+          <span><b>{{ theme.count }}</b> publications</span>
+          <span><b>{{ "{:,}".format(theme.citations) }}</b> citations</span>
+        </div>
+      </div>
+
+      <p class="rh_pubs_label">Selected Publications
+        <em>&mdash; {{ theme.papers|length }} most representative of {{ theme.count }}</em></p>
+      <div class="rh_grid">
+        {% for p in theme.papers %}
+        {% set primary = p.project_url or (p.url if p.url and p.url != '#' else '') or p.arxiv_url %}
+        <article class="rh_card">
+          {% if p.img_filename %}
+          <a class="rh_thumb" href="{{ primary or '#' }}" {% if primary %}target="_blank" rel="noopener"{% endif %}>
+            <img src="/image_db/publications/{{ p.img_filename }}" alt="{{ p.title }}" loading="lazy">
+          </a>
+          {% else %}
+          <a class="rh_thumb rh_ph" href="{{ primary or '#' }}" {% if primary %}target="_blank" rel="noopener"{% endif %}>
+            <span>{{ p.venue or 'DAVIAN' }}</span>
+          </a>
+          {% endif %}
+          <div class="rh_body">
+            <div class="rh_meta">
+              {% if p.venue %}<span class="rh_venue cat-{{ venue_category(p.venue) }}" title="{{ p.venue_fullname }}">{{ p.venue }}</span>{% endif %}
+              <span class="rh_year">{{ p.year }}</span>
+              {% if p.citation_count %}<span class="rh_cite" title="citations (Semantic Scholar)">{{ "{:,}".format(p.citation_count) }} cites</span>{% endif %}
+              {% if p.award %}<span class="rh_award">{{ p.award }}</span>{% endif %}
+            </div>
+            {% if primary %}
+            <a class="rh_title" href="{{ primary }}" target="_blank" rel="noopener">{{ p.title }}</a>
+            {% else %}
+            <span class="rh_title">{{ p.title }}</span>
+            {% endif %}
+            {% if p.summary %}<p class="rh_summary">{{ p.summary }}</p>{% endif %}
+            <div class="rh_links">
+              {% if p.arxiv_url %}<a href="{{ p.arxiv_url }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+              {% if p.url and p.url != '#' %}<a href="{{ p.url }}" target="_blank" rel="noopener">Paper</a>{% endif %}
+              {% if p.project_url %}<a href="{{ p.project_url }}" target="_blank" rel="noopener">Project</a>{% endif %}
+              {% if p.code_url %}<a href="{{ p.code_url }}" target="_blank" rel="noopener">Code</a>{% endif %}
+              {% if p.video_url %}<a href="{{ p.video_url }}" target="_blank" rel="noopener">Video</a>{% endif %}
+            </div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+
+      <div class="rh_back"><a href="/research">&larr; ALL TOPICS</a></div>
+    </div>
+  </section>
+  {% include "sub_footer.html" %}
+  <script src="/common/js/sub.js"></script>
+</body>
+
+</html>

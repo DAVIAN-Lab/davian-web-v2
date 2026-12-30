@@ -1,0 +1,51 @@
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # base_path is empty on davian.kaist.ac.kr and /davian-web-v2 on github.io.
+      # Pages can only be read once it is turned on in Settings > Pages.
+      - id: pages
+        if: github.event_name != 'pull_request' && github.event.repository.has_pages
+        uses: actions/configure-pages@v5
+      - run: python build.py --base "${{ steps.pages.outputs.base_path }}"
+      - if: github.event_name != 'pull_request' && github.event.repository.has_pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request' && github.event.repository.has_pages
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

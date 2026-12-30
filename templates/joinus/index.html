@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="주재걸 연구실 지원, DAVIAN 지원, KAIST 인공지능 대학원, DAVIAN Join Us, 연구실 컨택, 대학원 선발">
+  <link rel="stylesheet" href="/common/css/common.css">
+  <link rel="stylesheet" href="/common/css/main.css">
+  <link rel="stylesheet" href="/common/css/sub.css">
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Join Us / FAQ page styling (scoped) -->
+  <style>
+    #sub.joinus .inner { max-width: 960px; }
+    #sub.joinus .sub_title { text-align: center; padding-bottom: 3%; }
+    #sub.joinus .sub_title strong { font-size: 56px; }
+    #sub.joinus .joinus_sub { display: block; margin-top: 18px; font-size: 18px; color: #7651a6; font-weight: 600; letter-spacing: -0.2px; }
+    #sub.joinus .joinus_meta { display: block; margin-top: 8px; font-size: 14px; color: #999; }
+
+    #sub.joinus .joinus_intro { font-size: 17px; line-height: 1.9; color: #444; background: #faf8fd; border: 1px solid #ece7f4; border-radius: 16px; padding: 30px 34px; margin-bottom: 34px; }
+    #sub.joinus .joinus_intro b { color: #7651a6; }
+
+    /* Contact CTA */
+    #sub.joinus .joinus_cta { background: linear-gradient(135deg, #7651a6, #a06fce); border-radius: 18px; padding: 34px 36px; margin-bottom: 44px; color: #fff; box-shadow: 0 12px 30px rgba(118,81,166,0.28); }
+    #sub.joinus .joinus_cta h3 { font-size: 24px; font-weight: 700; margin-bottom: 10px; }
+    #sub.joinus .joinus_cta p { font-size: 16px; line-height: 1.75; opacity: 0.95; margin-bottom: 22px; }
+    #sub.joinus .joinus_cta a.btn { display: inline-block; background: #fff; color: #7651a6; font-weight: 700; font-size: 16px; padding: 15px 34px; border-radius: 40px; transition: transform .2s, box-shadow .2s; }
+    #sub.joinus .joinus_cta a.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.18); }
+
+    /* FAQ items */
+    #sub.joinus .faq_list { border-top: 2px solid #7651a6; }
+    #sub.joinus .faq_item { border-bottom: 1px solid #e4e0ea; padding: 30px 6px; }
+    #sub.joinus .faq_item .faq_q { display: flex; align-items: flex-start; font-size: 21px; font-weight: 700; color: #333; letter-spacing: -0.3px; }
+    #sub.joinus .faq_item .faq_q::before { content: "Q"; flex: 0 0 auto; width: 34px; height: 34px; margin-right: 14px; border-radius: 50%; background: #7651a6; color: #fff; font-size: 17px; text-align: center; line-height: 34px; }
+    #sub.joinus .faq_item .faq_a { margin-top: 16px; padding-left: 48px; font-size: 16px; line-height: 1.9; color: #555; }
+    #sub.joinus .faq_item .faq_a a { color: #7651a6; text-decoration: underline; word-break: break-all; }
+    #sub.joinus .faq_item .faq_a a:hover { color: #e2869b; }
+    #sub.joinus .faq_item .faq_a strong { color: #333; }
+    #sub.joinus .faq_item .faq_a .hl { color: #7651a6; font-weight: 700; }
+
+    #sub.joinus .faq_a h4 { margin: 22px 0 8px; font-size: 16px; font-weight: 700; color: #7651a6; }
+    #sub.joinus .faq_a ul.links { margin: 6px 0 4px; }
+    #sub.joinus .faq_a ul.links > li { position: relative; padding-left: 16px; margin-bottom: 10px; line-height: 1.7; }
+    #sub.joinus .faq_a ul.links > li::before { content: ""; position: absolute; left: 0; top: 11px; width: 6px; height: 6px; border-radius: 50%; background: #e2869b; }
+    #sub.joinus .faq_a ul.links > li span.lec { display: block; color: #333; font-weight: 600; margin-bottom: 2px; }
+
+    #sub.joinus .faq_a .callout { background: #faf8fd; border-left: 4px solid #7651a6; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
+
+    @media (max-width: 768px) {
+      #sub.joinus .sub_title strong { font-size: 36px; }
+      #sub.joinus .joinus_intro, #sub.joinus .joinus_cta { padding: 22px 20px; }
+      #sub.joinus .faq_item .faq_a { padding-left: 0; }
+      #sub.joinus .faq_item .faq_q { font-size: 18px; }
+    }
+  </style>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+  <title>JOIN US | DAVIAN</title>
+</head>
+
+<body>
+  {% include "sub_header.html" %}
+  <section id="sub" class="research joinus">
+    <div class="bg_wrap">
+      <span class="bg01"></span>
+      <span class="bg02"></span>
+      <span class="bg03"></span>
+      <span class="bg04"></span>
+      <span class="bg05"></span>
+      <span class="bg06"></span>
+    </div>
+    <div class="inner">
+      <div class="sub_title">
+        <strong>Join Us<i></i></strong>
+        <span class="joinus_sub">KAIST 김재철AI대학원 주재걸 교수 연구실 (DAVIAN) 지원 FAQ</span>
+        <span class="joinus_meta">최종 수정일: 2026년 1월 16일 · 작성자: 주재걸</span>
+      </div>
+
+      <div class="joinus_intro">
+        저희 <b>DAVIAN (DAta and VIsual ANalytics Lab)</b> 연구실은 Image and video generation,
+        LLM finetuning and retrieval-augmented generation, LLM Agents and their applications,
+        Vision-language-action models in physical AI, Speech and audio quality enhancement,
+        Recommender systems 등에 관한 연구를 폭넓게 수행하고 있습니다.
+        이 분야에 열정있는 지원자들을 환영합니다.
+      </div>
+
+      <!-- Contact CTA -->
+      <div class="joinus_cta">
+        <h3>📮 연구실 컨택 &amp; 지원</h3>
+        <p>연구실 입학을 희망하시는 분은 다음 양식을 작성해주시면, 월 단위로 매달 말에 검토 후 회신드리겠습니다.</p>
+        <a class="btn" href="https://forms.gle/3aXt5ddpC6n6tZ1C8" target="_blank" rel="noopener">지원 양식 작성하기 →</a>
+      </div>
+
+      <!-- FAQ -->
+      <div class="faq_list">
+
+        <div class="faq_item">
+          <div class="faq_q">연구실 위치가 어디인가요?</div>
+          <div class="faq_a">
+            현재 저와 대부분의 연구실 학생들은 분당 정자동 킨스타워에 위치한
+            <a href="http://kko.to/4ifHVZ10B" target="_blank" rel="noopener">KAIST 김재철AI대학원 성남연구센터</a>에서
+            일하고 있습니다. 일부 학생들은 정자동 네이버 1784 사옥 내에 위치한
+            KAIST-네이버 초창의 연구센터 공간에서도 일하고 있습니다.
+          </div>
+        </div>
+
+        <div class="faq_item">
+          <div class="faq_q">대학원 지원 유형이 어떻게 되나요?</div>
+          <div class="faq_a">
+            저희 연구실이 속한 KAIST 김재철AI대학원에서는 <strong>석사, 석박통합, 박사</strong> 과정
+            세 가지로 지원이 가능합니다.
+          </div>
+        </div>
+
+        <div class="faq_item">
+          <div class="faq_q">대학원 학생 선발 기준이 어떻게 되나요?</div>
+          <div class="faq_a">
+            일반적으로는 지원 시점 기준 최소 6개월 전부터 다양한 형태로 연구실 활동에 참여하는 것을 권장합니다.
+            연구실 활동에 참여하는 형태는 (1) <span class="hl">연구실의 기초 과목 스터디</span>,
+            (2) <span class="hl">특정 연구에 참여</span> 등을 포함하고, 이러한 참여 내용에 대한
+            정량적 및 정성적 평가를 통해 학생들을 선발하게 됩니다. 세부 정보는 다음과 같습니다.
+
+            <h4>[ 연구실의 기초 과목 스터디 및 시험 ]</h4>
+            연구실 입학 희망자를 대상으로 열리는 기초 과목 스터디는 매 학기 방학(1월, 7월)에 시작해서
+            약 2달 간 진행됩니다. 내용은 (1) 학부 수준의 선형대수 강의, (2) 스탠포드 머신러닝 강의,
+            (3) 버클리 딥러닝 강의를 바탕으로 진행하고 있습니다. 최근 지원자가 많아지면서,
+            스터디 종료 시점(2월 말 혹은 8월 말)에 위의 강의 및 이에 준하는 내용들에 대한
+            <strong>시험을 보고 이를 대학원생 선발에 반영</strong>하고 있습니다.
+
+            <div class="callout">구체적으로 시험 범위에 들어가는 강의들은 다음과 같습니다.</div>
+
+            <ul class="links">
+              <li>
+                <span class="lec">선형대수 강의</span>
+                <a href="https://www.youtube.com/watch?v=6Kw3EH_BxRo&list=PLVuwEl3g6OcIF-EEcerd5m5-Vw5jDpKN1" target="_blank" rel="noopener">youtube.com/playlist (6Kw3EH_BxRo)</a>
+              </li>
+              <li>
+                <span class="lec">스탠포드 머신러닝 강의 (CS229 2019) — lecture 1–5</span>
+                <a href="https://cs229.stanford.edu/syllabus-summer2019.html" target="_blank" rel="noopener">cs229.stanford.edu/syllabus-summer2019</a>
+              </li>
+              <li>
+                <span class="lec">버클리 딥러닝 강의 (CS282 2021)</span>
+                <a href="https://cs182sp21.github.io/" target="_blank" rel="noopener">cs182sp21.github.io</a>
+              </li>
+            </ul>
+
+            <div class="callout">위의 강의와 더불어, 교재는 조금 다를 수 있지만 과거 교수님이 진행한 다음 강의들도 참조하시기 바랍니다.</div>
+
+            <ul class="links">
+              <li>
+                <span class="lec">주재걸 교수 강의 유튜브 채널</span>
+                <a href="https://www.youtube.com/channel/UCsEQc1-iFbu_yHvMd1vqwFQ/" target="_blank" rel="noopener">youtube.com/channel/UCsEQc1-iFbu_yHvMd1vqwFQ</a>
+              </li>
+              <li>
+                <span class="lec">선형대수 학부 강의 (영어 강의)</span>
+                <a href="https://www.youtube.com/playlist?list=PLep-kTP3NkcOBWLIfjMYymsdagnGi3XS6" target="_blank" rel="noopener">youtube.com/playlist (PLep-kTP3NkcOBWLIfjMYymsdagnGi3XS6)</a>
+              </li>
+              <li>
+                <span class="lec">앤드루 응 교수 유사 강의 (한글, 2018/1학기)</span>
+                <a href="https://www.youtube.com/playlist?list=PLep-kTP3NkcNHkG3Z3dbfOc7MXoi94BGn" target="_blank" rel="noopener">youtube.com/playlist (PLep-kTP3NkcNHkG3Z3dbfOc7MXoi94BGn)</a>
+              </li>
+              <li>
+                <span class="lec">동일 강의 다른 학기 (2018/2학기)</span>
+                <a href="https://www.youtube.com/playlist?list=PLep-kTP3NkcNQ6kVMzAYhp3atuo2kCp2B" target="_blank" rel="noopener">youtube.com/playlist (PLep-kTP3NkcNQ6kVMzAYhp3atuo2kCp2B)</a>
+              </li>
+              <li>
+                <span class="lec">동일 강의 다른 학기 (2017/2학기)</span>
+                <a href="https://www.youtube.com/playlist?list=PLep-kTP3NkcMfN45CFbf6HzqN3QYAOSuC" target="_blank" rel="noopener">youtube.com/playlist (PLep-kTP3NkcMfN45CFbf6HzqN3QYAOSuC)</a>
+              </li>
+              <li>
+                <span class="lec">cs231n 딥러닝 — flipped class 학부 강의 (2017/2학기)</span>
+                <a href="https://www.youtube.com/playlist?list=PLep-kTP3NkcNd2S-vXp3u_TXYbUIZclKl" target="_blank" rel="noopener">youtube.com/playlist (PLep-kTP3NkcNd2S-vXp3u_TXYbUIZclKl)</a>
+              </li>
+              <li>
+                <span class="lec">cs231n 딥러닝 (2018/2학기, 영어 강의 · 일부 최신 내용 커버)</span>
+                <a href="https://www.youtube.com/playlist?list=PLep-kTP3NkcN3yfLLTCaEhZ8K0FmHy2Lh" target="_blank" rel="noopener">youtube.com/playlist (PLep-kTP3NkcN3yfLLTCaEhZ8K0FmHy2Lh)</a>
+              </li>
+              <li>
+                <span class="lec">딥러닝 심화 — GAN 기반 image generation</span>
+                <a href="https://www.youtube.com/playlist?list=PLep-kTP3NkcNbPLz7BxySgcMkd_ufletH" target="_blank" rel="noopener">youtube.com/playlist (PLep-kTP3NkcNbPLz7BxySgcMkd_ufletH)</a>
+              </li>
+              <li>
+                <span class="lec">딥러닝 심화 — memory network &amp; attention models (NLP)</span>
+                <a href="https://www.youtube.com/playlist?list=PLep-kTP3NkcOjOS1a30UNW-tH2FSoGYfg" target="_blank" rel="noopener">youtube.com/playlist (PLep-kTP3NkcOjOS1a30UNW-tH2FSoGYfg)</a>
+              </li>
+            </ul>
+
+            <p style="margin-top:12px;">기초 과목 시험은 매 방학 해당 스터디가 끝나는 시점에 봅니다만, 이 시기를 놓친 경우 개별적으로 시험을 보는 것도 가능합니다.</p>
+
+            <h4>[ 연구 참여 ]</h4>
+            우선, 연구 참여를 위해서는 위에서 언급된 기초 과목에 대한 배경 지식과 더불어 딥러닝 관련 코딩 역량을 필요로 합니다.
+            기초 과목에 대한 배경 지식의 경우, 구체적으로는 위에서 언급된 연구실 기초 과목 스터디 참여 및 기초 과목 시험을 보는 것을 권장하고,
+            이를 따로 공부해두었다면 기초 과목 시험만 보는 것도 물론 가능합니다.
+            위 조건을 만족하여 실제 연구 참여를 논의하는 단계에서는, 연구실에서 진행 중인 연구에 참여하거나, 혹은 본인이 주도적으로
+            주제를 제안하여 해당 연구를 진행할 수 있습니다. 만약 이전에 연구를 주도적으로 수행했거나 공저자로 참여한 경험이 있다면,
+            해당 연구가 어떤 연구인지, 그리고 본인이 어떤 역할을 했는지를 기술해 주시길 바랍니다.
+
+            <h4>[ 그 외 연구실 활동 ]</h4>
+            저희 연구실에서는 랩 세미나와 연구 분야 별로 주간 논문 스터디를 진행하고 있습니다.
+            각 스터디의 자세한 소개는 다음의 링크를 참고하시기 바랍니다:
+            <a href="https://nova-wallaby-430.notion.site/DAVIAN-Study-41ef533a8df940fc968d0b103ac77188" target="_blank" rel="noopener">DAVIAN Study (Notion)</a>.
+            대부분 최신 논문들을 다루고, 해당 분야에 대한 기초 지식을 갖추고 있다는 전제 하에 진행됩니다.
+            따라서 기초 과목 스터디를 통해 기본적인 내용을 숙지한 후 참여하는 것을 권장합니다.
+            주간 논문 스터디에 관한 문의나 참여 의사가 있는 경우, 위 링크의 각 스터디장 이메일로 연락주시면 감사하겠습니다.
+          </div>
+        </div>
+
+        <div class="faq_item">
+          <div class="faq_q">(중요) 연구실 컨택은 어떻게 하나요?</div>
+          <div class="faq_a">
+            연구실 입학을 희망하시는 분은 다음 양식을 작성해주시면, <strong>월 단위로 매달 말에 검토 후 회신</strong>드리겠습니다:
+            <a href="https://forms.gle/3aXt5ddpC6n6tZ1C8" target="_blank" rel="noopener">https://forms.gle/3aXt5ddpC6n6tZ1C8</a>
+          </div>
+        </div>
+
+        <div class="faq_item">
+          <div class="faq_q">연구실 컨택을 통한 인턴십 외 다른 인턴 / 학부연구생 프로그램이 있나요?</div>
+          <div class="faq_a">
+            현재 김재철AI대학원에서 운영 중인
+            <a href="https://gsai.kaist.ac.kr/korean-only-2023%eb%85%84-%ed%95%98%ea%b3%84-kaist-ai-research-internship-kairi-%eb%aa%a8%ec%a7%91%ec%9d%bc%ec%a0%95-%eb%b0%8f-%eb%aa%a8%ec%a7%91%eb%8c%80%ec%83%81-%ec%95%88%eb%82%b4-4%ec%9b%94-2/?lang=ko" target="_blank" rel="noopener">KAIRI 인턴 프로그램</a>이 있고,
+            KAIST 학부생의 경우 “개별연구”라는 Pass/Fail 형태의 학점 이수 형태로 인턴십을 수행할 수 있습니다.
+          </div>
+        </div>
+
+        <div class="faq_item">
+          <div class="faq_q">현재 연구실의 규모 및 매 학기 선발 인원은 대략 어떻게 되나요?</div>
+          <div class="faq_a">
+            현재 연구실 인원이 <strong>50명</strong> 남짓 정도이고, 매 학기 평균 <strong>3–4명</strong> 정도의 학생을 선발하고 있습니다.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  {% include "sub_footer.html" %}
+  <script src="/common/js/sub.js"></script>
+</body>
+
+</html>

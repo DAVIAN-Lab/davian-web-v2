@@ -1,0 +1,445 @@
+# 갤러리 사진.
+- id: 89
+  image: photo_089.jpg
+  title: 신입생 OT
+  date: '2024-09-07'
+
+- id: 88
+  image: photo_088.jpg
+  title: MT 4
+  date: '2024-06-27'
+
+- id: 87
+  image: photo_087.jpg
+  title: MT 3
+  date: '2024-06-26'
+
+- id: 86
+  image: photo_086.jpg
+  title: MT 2
+  date: '2024-06-26'
+
+- id: 85
+  image: photo_085.jpg
+  title: MT 1
+  date: '2024-06-26'
+
+- id: 84
+  image: photo_084.jpg
+  title: 스승의날
+  date: '2024-05-16'
+
+- id: 83
+  image: photo_083.jpg
+  title: 딸기파티
+  date: '2024-04-17'
+
+- id: 82
+  image: photo_082.jpeg
+  title: EMNLP 2023 3
+  date: '2023-12-06'
+
+- id: 81
+  image: photo_081.jpeg
+  title: EMNLP 2023 2
+  date: '2023-12-06'
+
+- id: 80
+  image: photo_080.jpeg
+  title: EMNLP 2023 1
+  date: '2023-12-06'
+
+- id: 79
+  image: photo_079.jpg
+  title: NeurIPS 2023 6
+  date: '2023-12-16'
+
+- id: 78
+  image: photo_078.jpg
+  title: NeurIPS 2023 5
+  date: '2023-12-16'
+
+- id: 77
+  image: photo_077.jpg
+  title: NeurIPS 2023 4
+  date: '2023-12-16'
+
+- id: 76
+  image: photo_076.jpeg
+  title: NeurIPS 2023 3
+  date: '2023-12-16'
+
+- id: 75
+  image: photo_075.jpeg
+  title: NeurIPS 2023 2
+  date: '2023-12-16'
+
+- id: 74
+  image: photo_074.jpeg
+  title: NeurIPS 2023 1
+  date: '2023-12-16'
+
+- id: 73
+  image: photo_073.jpg
+  title: 재친소 배드민턴
+  date: '2023-12-01'
+
+- id: 72
+  image: photo_072.jpg
+  title: AACL 2023
+  date: '2023-11-02'
+
+- id: 71
+  image: photo_071.jpg
+  title: 2023 11월생일 2
+  date: '2023-11-02'
+
+- id: 70
+  image: photo_070.jpg
+  title: 2023 11월생일 1
+  date: '2023-11-02'
+
+- id: 69
+  image: photo_069.jpg
+  title: 2023 10월생일
+  date: '2023-10-19'
+
+- id: 68
+  image: photo_068.jpg
+  title: ICCV 2023 3
+  date: '2023-10-06'
+
+- id: 67
+  image: photo_067.jpg
+  title: ICCV 2023 1
+  date: '2023-10-05'
+
+- id: 66
+  image: photo_066.jpg
+  title: ICCV 2023 2
+  date: '2023-10-04'
+
+- id: 65
+  image: photo_065.jpg
+  title: ICML 2023
+  date: '2023-07-23'
+
+- id: 64
+  image: photo_064.jpeg
+  title: ACL 2023
+  date: '2023-07-09'
+
+- id: 63
+  image: photo_063.jpg
+  title: 2023 5월생일
+  date: '2023-05-20'
+
+- id: 62
+  image: photo_062.jpg
+  title: 2023 스승의 날 3
+  date: '2023-05-19'
+
+- id: 61
+  image: photo_061.jpg
+  title: 2023 스승의 날 2
+  date: '2023-05-19'
+
+- id: 60
+  image: photo_060.jpg
+  title: 2023 스승의날 1
+  date: '2023-05-19'
+
+- id: 59
+  image: photo_059.jpeg
+  title: 재친소 남산 벚꽃
+  date: '2023-04-09'
+
+- id: 58
+  image: photo_058.jpg
+  title: 2023 4월생일
+  date: '2023-04-06'
+
+- id: 57
+  image: photo_057.jpg
+  title: 2023 2월생일 3
+  date: '2023-02-09'
+
+- id: 56
+  image: photo_056.jpg
+  title: 2023 2월생일 2
+  date: '2023-02-09'
+
+- id: 55
+  image: photo_055.jpg
+  title: 2023 2월생일 1
+  date: '2023-02-09'
+
+- id: 54
+  image: photo_054.jpg
+  title: 2022 EMNLP 2
+  date: '2022-12-09'
+
+- id: 53
+  image: photo_053.jpg
+  title: EMNLP 2022 1
+  date: '2022-12-09'
+
+- id: 52
+  image: photo_052.jpg
+  title: 재친소 태백산 2
+  date: '2022-05-21'
+
+- id: 51
+  image: photo_051.jpg
+  title: 재친소 태백산 1
+  date: '2022-05-21'
+
+- id: 50
+  image: photo_050.jpg
+  title: 여름MT 단체4
+  date: '2022-07-01'
+
+- id: 49
+  image: photo_049.jpg
+  title: 여름MT 단체3
+  date: '2022-07-01'
+
+- id: 48
+  image: photo_048.jpg
+  title: 여름MT 단체2
+  date: '2022-07-01'
+
+- id: 47
+  image: photo_047.jpg
+  title: 여름MT 단체1
+  date: '2022-07-01'
+
+- id: 46
+  image: photo_046.jpg
+  title: 여름MT 동민관호
+  date: '2022-06-30'
+
+- id: 45
+  image: photo_045.jpg
+  title: 재친소 자전거
+  date: '2022-04-25'
+
+- id: 44
+  image: photo_044.jpg
+  title: 여름MT 실탄사격
+  date: '2022-07-01'
+
+- id: 43
+  image: photo_043.jpg
+  title: 여름MT
+  date: '2022-06-30'
+
+- id: 42
+  image: photo_042.jpg
+  title: 예비군 ㅠㅠ
+  date: '2022-09-15'
+
+- id: 41
+  image: photo_041.jpg
+  title: 9월생일 소열님
+  date: '2022-09-01'
+
+- id: 40
+  image: photo_040.jpg
+  title: 8월생일 성현님
+  date: '2022-08-11'
+
+- id: 39
+  image: photo_039.jpg
+  title: 8월생일 교수님
+  date: '2022-08-11'
+
+- id: 38
+  image: photo_038.jpg
+  title: 인공지능학회 하계학술대회 2
+  date: '2022-08-02'
+
+- id: 37
+  image: photo_037.jpg
+  title: 인공지능학회 하계학술대회 1
+  date: '2022-08-02'
+
+- id: 36
+  image: photo_036.jpg
+  title: 7월 생일
+  date: '2022-07-14'
+
+- id: 35
+  image: photo_035.jpg
+  title: SIGIR 이호준님
+  date: '2022-07-13'
+
+- id: 34
+  image: photo_034.jpg
+  title: 6월 생일
+  date: '2022-06-02'
+
+- id: 33
+  image: photo_033.jpg
+  title: 스승의날 3
+  date: '2022-05-15'
+
+- id: 32
+  image: photo_032.jpg
+  title: 스승의날 2
+  date: '2022-05-15'
+
+- id: 31
+  image: photo_031.jpg
+  title: 스승의날 1
+  date: '2022-05-15'
+
+- id: 30
+  image: photo_030.jpg
+  title: 상현님 콘서트 단체
+  date: '2022-05-10'
+
+- id: 29
+  image: photo_029.jpg
+  title: 상현님 콘서트 단독
+  date: '2022-05-10'
+
+- id: 28
+  image: photo_028.jpg
+  title: 5월 생일
+  date: '2022-05-04'
+
+- id: 27
+  image: photo_027.jpg
+  title: 보드게임
+  date: '2022-04-27'
+
+- id: 26
+  image: photo_026.jpg
+  title: 4월 생일
+  date: '2022-04-06'
+
+- id: 25
+  image: photo_025.jpg
+  title: 네이버입주자
+  date: '2022-04-05'
+
+- id: 24
+  image: photo_024.jpg
+  title: 현승님 생일
+  date: '2022-03-18'
+
+- id: 23
+  image: photo_023.jpg
+  title: 태우님 생일
+  date: '2022-03-16'
+
+- id: 22
+  image: photo_022.jpg
+  title: 교수님 테뉴어 단체
+  date: '2022-03-16'
+
+- id: 21
+  image: photo_021.jpg
+  title: 교수님 테뉴어 단독
+  date: '2022-03-16'
+
+- id: 20
+  image: photo_020.jpg
+  title: 영우님 생일
+  date: '2022-03-14'
+
+- id: 19
+  image: photo_019.jpg
+  title: 민수님 채연님 생일
+  date: '2022-02-23'
+
+- id: 18
+  image: photo_018.jpg
+  title: 승환님 생일
+  date: '2022-01-17'
+
+- id: 17
+  image: photo_017.jpg
+  title: 준우님 결혼식
+  date: '2021-11-21'
+
+- id: 16
+  image: photo_016.jpeg
+  title: EMNLP 2021 6
+  date: '2021-11-05'
+
+- id: 15
+  image: photo_015.jpeg
+  title: EMNLP 2021 5
+  date: '2021-11-05'
+
+- id: 14
+  image: photo_014.jpeg
+  title: EMNLP 2021 4
+  date: '2021-11-05'
+
+- id: 13
+  image: photo_013.jpeg
+  title: EMNLP 2021 3
+  date: '2021-11-05'
+
+- id: 12
+  image: photo_012.jpeg
+  title: EMNLP 2021 2
+  date: '2021-11-05'
+
+- id: 11
+  image: photo_011.jpeg
+  title: EMNLP 2021 1
+  date: '2021-11-05'
+
+- id: 10
+  image: photo_010.jpg
+  title: 2018 속초 MT 2
+  date: '2018-07-07'
+
+- id: 9
+  image: photo_009.jpg
+  title: 2018 속초 MT
+  date: '2018-07-07'
+
+- id: 8
+  image: photo_008.jpg
+  title: 현대차 이화여대 세미나 단체
+  date: '2020-06-26'
+
+- id: 7
+  image: photo_007.jpeg
+  title: EMNLP 2021 교수님 단독 멋짐뿜뿜
+  date: '2021-11-05'
+
+- id: 6
+  image: photo_006.jpg
+  title: 현대차 이화여대 세미나
+  date: '2020-06-26'
+
+- id: 5
+  image: photo_005.jpg
+  title: 교수님 생일 단독 2021
+  date: '2021-08-20'
+
+- id: 4
+  image: photo_004.jpg
+  title: 교수님 생일 단체 2021
+  date: '2021-08-20'
+
+- id: 3
+  image: photo_003.jpg
+  title: 2022 KAIST AI workshop 2
+  date: '2022-01-11'
+
+- id: 2
+  image: photo_002.jpg
+  title: 상헌님 생일
+  date: '2021-12-29'
+
+- id: 1
+  image: photo_001.jpg
+  title: 2022 KAIST AI workshop 1
+  date: '2022-01-11'

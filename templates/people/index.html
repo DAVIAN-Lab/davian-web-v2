@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/common/css/common.css">
+  <link rel="stylesheet" href="/common/css/main.css">
+  <link rel="stylesheet" href="/common/css/sub.css">
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/favicon/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- People page — modern polish (scoped) -->
+  <style>
+    /* Professor card */
+    #sub.people .box_wrap { background: #fff; border: 1px solid #ece7f4; border-radius: 24px;
+      box-shadow: 0 22px 54px rgba(57,28,95,0.08); }
+    #sub.people .box_wrap .profile_i img { border-radius: 18px;
+      box-shadow: 0 20px 44px rgba(57,28,95,0.20); }
+    #sub.people .box_wrap .text_box span { color: #7651a6; letter-spacing: 1.5px; text-transform: uppercase; font-size: 14px; }
+
+    /* Tabs */
+    #sub.people .tab_box ul li a { color: #b7aec3; }
+    #sub.people .tab_box ul li.on a { color: #7651a6; }
+
+    /* Section header with accent dot */
+    #sub.people .list_wrap .list_w > strong::before { content: ""; display: inline-block;
+      width: 13px; height: 13px; border-radius: 50%; background: #7651a6; margin-right: 16px; vertical-align: middle; }
+
+    /* Member cards */
+    #sub.people .list_wrap .list_w > .ppl_box > .person_box { height: auto; margin: 0 1.4% 44px;
+      transition: transform .25s; }
+    #sub.people .list_wrap .list_w > .ppl_box > .person_box:hover { transform: translateY(-8px); }
+    #sub.people .list_wrap .list_w > .ppl_box > .person_box img { border-radius: 16px;
+      object-fit: cover; box-shadow: 0 12px 30px rgba(0,0,0,0.12); transition: box-shadow .25s, transform .3s; }
+    #sub.people .list_wrap .list_w > .ppl_box > .person_box:hover img { box-shadow: 0 22px 46px rgba(57,28,95,0.22); transform: scale(1.02); }
+    #sub.people .list_wrap .list_w > .ppl_box .text_box strong { font-weight: 700; }
+    #sub.people .list_wrap .list_w > .ppl_box .text_box p { border-bottom: none; color: #7651a6;
+      font-weight: 600; font-size: 13.5px; }
+
+    /* Social icons -> soft chips */
+    #sub.people .list_wrap .list_w > .ppl_box .text_box .sns_w li { background: #f3effa; border-radius: 50%; transition: background .2s, transform .2s; }
+    #sub.people .list_wrap .list_w > .ppl_box .text_box .sns_w li:hover { transform: translateY(-2px); }
+
+    /* Alumni — card grid */
+    #sub.people .list_wrap .alumni > div { margin-bottom: 44px; }
+    #sub.people .list_wrap .alumni > div > .alumni_degree { display: inline-block; color: #7651a6;
+      font-weight: 700; background: #f3effa; border: 1px solid #e7dff5; border-radius: 40px;
+      padding: 7px 18px; font-size: 16px; margin: 0 0 20px; }
+    #sub.people .list_wrap .alumni > div > ul { display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; list-style: none; padding: 0; margin: 0; }
+    #sub.people .list_wrap .alumni > div > ul > li { font-size: 14px; background: #fff;
+      border: 1px solid #ece7f4; border-radius: 14px; padding: 18px 20px;
+      transition: transform .2s, box-shadow .2s, border-color .2s; }
+    #sub.people .list_wrap .alumni > div > ul > li:hover { transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(57,28,95,0.12); border-color: #d9cded; }
+    #sub.people .list_wrap .alumni > div > ul > li strong { display: block; font-size: 17px;
+      font-weight: 700; color: #222; margin-bottom: 6px; }
+    #sub.people .list_wrap .alumni > div > ul > li span { display: block; font-size: 13px; color: #8a8397; line-height: 1.5; }
+    #sub.people .list_wrap .alumni > div > ul > li span + span { color: #7651a6; font-weight: 600; margin-top: 2px; }
+
+    /* Alumni network overview */
+    #sub.people .list_wrap .alumni > .alumni_intro { max-width: 780px; font-size: 16px; color: #666; line-height: 1.7; margin-bottom: 26px; }
+    #sub.people .list_wrap .alumni > .alumni_stats { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 48px; }
+    #sub.people .list_wrap .alumni > .alumni_stats > .al_stat { flex: 1 1 160px; background: #faf8fd;
+      border: 1px solid #ece7f4; border-radius: 18px; padding: 26px 20px; text-align: center; }
+    #sub.people .list_wrap .alumni > .alumni_stats > .al_stat strong { display: block; font-size: 42px;
+      font-weight: 700; color: #7651a6; line-height: 1; letter-spacing: -1.5px; }
+    #sub.people .list_wrap .alumni > .alumni_stats > .al_stat span { display: block; margin-top: 10px; font-size: 14px; color: #888; }
+    #sub.people .list_wrap .alumni > .alumni_stats > .al_stat span em { display: inline-block; font-style: normal;
+      font-size: 12.5px; font-weight: 700; color: #7651a6; background: #f3effa; border: 1px solid #e7dff5;
+      border-radius: 20px; padding: 4px 12px; margin-top: 10px; }
+
+    /* Alumni contact/site icons */
+    #sub.people .list_wrap .alumni .alumni_sns { display: flex; gap: 8px; margin-top: 12px; padding: 0; list-style: none; }
+    #sub.people .list_wrap .alumni .alumni_sns li { background: #f3effa; border-radius: 50%; padding: 6px;
+      margin: 0; transition: transform .2s, background .2s; }
+    #sub.people .list_wrap .alumni .alumni_sns li:hover { transform: translateY(-2px); background: #e7dff5; }
+    #sub.people .list_wrap .alumni .alumni_sns img { width: 20px; height: 20px; display: block; }
+  </style>
+
+  <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+  <title>PEOPLE | DAVIAN</title>
+</head>
+
+<body>
+  {% include "sub_header.html" %}
+  <section id="sub" class="research people">
+    <div class="bg_wrap">
+      <span class="bg01"></span>
+      <span class="bg02"></span>
+      <span class="bg03"></span>
+      <span class="bg04"></span>
+    </div>
+    <div class="inner con0">
+      <div class="sub_title"></div>
+      <div class="con_wrap con01">
+        <div class="box_wrap">
+          <div class="profile_i">
+            <img src="/image_db/profiles/{{ prof_item.img_filename }}" alt="">
+          </div>
+          <div class="text_box">
+            <span>Professor</span>
+            <strong>{{ prof_item.name }}</strong>
+            <ul>
+              <li>
+                <dl>
+                  <dt><i></i>Office Phone.</dt>
+                  <dd>{{ prof_item.phone_number }}</dd>
+                </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><i></i>E-mail.</dt>
+                  <dd>
+                    <a href="mailto:{{ prof_item.email }}">{{ prof_item.email }}</a>
+                  </dd>
+                </dl>
+              </li>
+              <li>
+                <dl>
+                  <dt><i></i>Website.</dt>
+                  <dd>
+                    <a href="{{ prof_item.personal_url }}" target="_blank">{{ prof_item.personal_url
+                      }}</a>
+                  </dd>
+                </dl>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="list_wrap">
+        <div class="tab_box">
+          <ul>
+            <li class="on">
+              <a href="#postdoc">PostDoc</a>
+            </li>
+            <li>
+              <a href="#phd">Ph.D.</a>
+            </li>
+            <li>
+              <a href="#ms">M.S.</a>
+            </li>
+            <!-- <li>
+              <a href="#staff">Staff</a>
+            </li> -->
+            <li>
+              <a href="#alumni">Alumni</a>
+            </li>
+          </ul>
+        </div>
+        <div class="list_w postdoc" id="postdoc">
+          <strong>PostDoc</strong>
+          <div class="ppl_box">
+            {% for sem in semlist_postdoc %}
+            {% for x in prfdict_postdoc[sem] %}
+            <div class="person_box">
+              <img src="/image_db/profiles/{{ x.img_filename }}" alt="">
+              <div class="text_box">
+                <strong>{{ x.name }}</strong>
+                <p>{{ x.interests }}</p>
+                <ul class="sns_w">
+                  {% if x.email %}
+                  <li>
+                    <a href="mailto:{{ x.email }}">
+                      <img src="/img/sub/people_icon01.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                  {% if x.personal_url %}
+                  <li>
+                    <a href="{{ x.personal_url }}" target="_blank">
+                      <img src="/img/sub/people_icon02.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                  {% if x.github_url %}
+                  <li>
+                    <a href="{{ x.github_url }}" target="_blank">
+                      <img src="/img/sub/people_github.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                  {% if x.linkedin_url %}
+                  <li>
+                    <a href="{{ x.linkedin_url }}" target="_blank">
+                      <img src="/img/sub/people_linkedin.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                </ul>
+              </div>
+            </div>
+            {% endfor %}
+            {% endfor %}
+          </div>
+        </div>
+        <div class="list_w phd" id="phd">
+          <strong>Ph.D.</strong>
+          <!-- <ul> -->
+          <div class="ppl_box">
+            {% for sem in semlist_phd %}
+            {% for x in prfdict_phd[sem] %}
+            <!-- <li> -->
+            <div class="person_box">
+              <img src="/image_db/profiles/{{ x.img_filename }}" alt="">
+              <div class="text_box">
+                <strong>{{ x.name }}</strong>
+                <p>{{ x.interests }}</p>
+                <ul class="sns_w">
+                  {% if x.email %}
+                  <li>
+                    <a href="mailto:{{ x.email }}">
+                      <img src="/img/sub/people_icon01.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                  {% if x.personal_url %}
+                  <li>
+                    <a href="{{ x.personal_url }}" target="_blank">
+                      <img src="/img/sub/people_icon02.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                  {% if x.github_url %}
+                  <li>
+                    <a href="{{ x.github_url }}" target="_blank">
+                      <img src="/img/sub/people_github.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                  {% if x.linkedin_url %}
+                  <li>
+                    <a href="{{ x.linkedin_url }}" target="_blank">
+                      <img src="/img/sub/people_linkedin.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                </ul>
+              </div>
+            </div>
+            <!-- </li> -->
+            {% endfor %}
+            {% endfor %}
+            <!-- </ul> -->
+          </div>
+        </div>
+        <div class="list_w ms" id="ms">
+          <strong>M.S.</strong>
+          <!-- <ul> -->
+          <div class="ppl_box">
+            {% for sem in semlist_ms %}
+            {% for x in prfdict_ms[sem] %}
+            <!-- <li> -->
+            <div class="person_box">
+              <img src="/image_db/profiles/{{ x.img_filename }}" alt="">
+              <div class="text_box">
+                <strong>{{ x.name }}</strong>
+                <p>{{ x.interests }}</p>
+                <ul class="sns_w">
+                  {% if x.email %}
+                  <li>
+                    <a href="mailto:{{ x.email }}">
+                      <img src="/img/sub/people_icon01.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                  {% if x.personal_url %}
+                  <li>
+                    <a href="{{ x.personal_url }}" target="_blank">
+                      <img src="/img/sub/people_icon02.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                  {% if x.github_url %}
+                  <li>
+                    <a href="{{ x.github_url }}" target="_blank">
+                      <img src="/img/sub/people_github.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                  {% if x.linkedin_url %}
+                  <li>
+                    <a href="{{ x.linkedin_url }}" target="_blank">
+                      <img src="/img/sub/people_linkedin.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                </ul>
+              </div>
+              <!-- </li> -->
+            </div>
+            {% endfor %}
+            {% endfor %}
+            <!-- </ul> -->
+          </div>
+        </div>
+        <!-- <div class="list_w staff" id="staff">
+          <strong>Administrative Staff</strong>
+          <ul>
+          <div class="ppl_box">
+            {% for x in staff_items %}
+            <li>
+            <div class="person_box">
+              <img src="/image_db/profiles/{{ x.img_filename }}" alt="">
+              <div class="text_box">
+                <strong>{{ x.name }}</strong>
+                <p>{{ x.note }}</p>
+                <ul class="sns_w">
+                  {% if x.email %}
+                  <li>
+                    <a href="mailto:{{ x.email }}">
+                      <img src="/img/sub/people_icon01.png" alt="">
+                    </a>
+                  </li>
+                  {% endif %}
+                </ul>
+              </div>
+            </div>
+            </li>
+            {% endfor %}
+            </ul>
+          </div>
+        </div> -->
+        <div class="list_w alumni" id="alumni">
+          <strong>Alumni</strong>
+          {% if alumni_stats and alumni_stats.total %}
+          <p class="alumni_intro">Where DAVIAN graduates are now, across academia and industry worldwide.</p>
+          <div class="alumni_stats">
+            <div class="al_stat"><strong>{{ alumni_stats.total }}</strong><span>Alumni</span></div>
+            <div class="al_stat"><strong>{{ alumni_stats.academia }}</strong><span>In Academia{% if alumni_stats.professors %}<em>incl. {{ alumni_stats.professors }} professor{{ 's' if alumni_stats.professors != 1 else '' }}</em>{% endif %}</span></div>
+            <div class="al_stat"><strong>{{ alumni_stats.industry }}</strong><span>In Industry</span></div>
+          </div>
+          {% endif %}
+          {% for label, degree, people in alumni_sections %}
+          <div>
+            <p class="alumni_degree">{{ label }}</p>
+            <ul>
+              {% for x, grad_view in people %}
+              {% set dest = x.note.split(',', 1)[1].strip() if ',' in x.note else '' %}
+              <li>
+                <strong>{{ x.name }}</strong>
+                <span>({{ label }}, Graduated on {{ grad_view }})</span>
+                {% if dest %}<span> - {{ dest }}</span>{% endif %}
+                {% set has_links = x.email or (x.personal_url and x.personal_url != '#') or (x.github_url and x.github_url != '#') or (x.linkedin_url and x.linkedin_url != '#') %}
+                {% if has_links %}
+                <ul class="alumni_sns">
+                  {% if x.email %}<li><a href="mailto:{{ x.email }}" title="Email"><img src="/img/sub/people_icon01.png" alt="email"></a></li>{% endif %}
+                  {% if x.personal_url and x.personal_url != '#' %}<li><a href="{{ x.personal_url }}" target="_blank" rel="noopener" title="Website"><img src="/img/sub/people_icon02.png" alt="website"></a></li>{% endif %}
+                  {% if x.github_url and x.github_url != '#' %}<li><a href="{{ x.github_url }}" target="_blank" rel="noopener" title="GitHub"><img src="/img/sub/people_github.png" alt="github"></a></li>{% endif %}
+                  {% if x.linkedin_url and x.linkedin_url != '#' %}<li><a href="{{ x.linkedin_url }}" target="_blank" rel="noopener" title="LinkedIn"><img src="/img/sub/people_linkedin.png" alt="linkedin"></a></li>{% endif %}
+                </ul>
+                {% endif %}
+              </li>
+              {% endfor %}
+            </ul>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+  {% include "sub_footer.html" %}
+  <script src="/common/js/sub.js"></script>
+  <script>
+    // Tab view: show one degree section at a time (PostDoc / Ph.D. / M.S. / Alumni).
+    // On mobile the tab bar is hidden (see sub.css) and every section is stacked and
+    // shown together, so the tab hide/show must NOT run — otherwise only the default
+    // (PostDoc) section is ever visible.
+    $(function () {
+      var sections = ['#postdoc', '#phd', '#ms', '#alumni'];
+      var $tabs = $('#sub.people .tab_box ul li');
+      function tabsActive() { return $('#sub.people .tab_box').is(':visible'); }
+      function show(i) {
+        if (!tabsActive()) { $('#sub.people .list_wrap .list_w').show(); return; }
+        $('#sub.people .list_wrap .list_w').hide();
+        $(sections[i]).show();
+        $tabs.removeClass('on').eq(i).addClass('on');
+      }
+      $tabs.each(function (i) {
+        $(this).off('click').on('click', function (e) { e.preventDefault(); show(i); location.hash = sections[i]; });
+      });
+      function render() {
+        if (!tabsActive()) { $('#sub.people .list_wrap .list_w').show(); return; }
+        var start = sections.indexOf(location.hash);
+        show(start >= 0 ? start : 0);
+      }
+      render();
+      // Re-evaluate when crossing the mobile/desktop breakpoint (rotation, resize).
+      $(window).on('resize', render);
+    });
+  </script>
+</body>
+
+</html>
